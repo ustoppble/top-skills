@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Top Skills da Semana · GitHub</title>
+<meta name="description" content="Ranking semanal das skills de IA (SKILL.md) mais populares criadas no GitHub, com ganho de estrelas por dia e por semana." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0b0c10; --panel: #12141a; --panel-2: #181b23; --line: #242833;
+    --text: #e8eaf0; --muted: #8b91a1; --accent: #ff7a1a; --accent-soft: rgba(255,122,26,.12);
+    --gold: #f5c542; --silver: #c9d1dc; --bronze: #d08b5b; --green: #3ddc97; --red: #ff6b6b;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { font-family: Inter, system-ui, -apple-system, sans-serif; font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  code { font-family: "JetBrains Mono", monospace; font-size: .92em; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+  header { padding: 52px 0 24px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 6px 12px; border-radius: 999px; }
+  .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(255,122,26,.18); }
+  select { font: inherit; font-size: 14px; font-weight: 600; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; cursor: pointer; }
+  select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.05; letter-spacing: -0.03em; margin: 18px 0 12px; font-weight: 800; }
+  h1 span { color: var(--accent); }
+  .sub { color: var(--muted); max-width: 660px; margin: 0; font-size: 16px; }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 26px 0 6px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .stat b { display: block; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .stat small { color: var(--muted); font-size: 13px; }
+
+  .toolbar { position: sticky; top: 0; z-index: 5; display: grid; gap: 10px; padding: 14px 0; background: linear-gradient(var(--bg) 85%, transparent); }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .search { flex: 1 1 260px; display: flex; align-items: center; gap: 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 0 12px; }
+  .search input { flex: 1; background: none; border: 0; color: var(--text); font: inherit; padding: 10px 0; outline: none; }
+  .search:focus-within { border-color: var(--accent); }
+  .seg { display: flex; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 3px; flex-wrap: wrap; }
+  .seg button { background: none; border: 0; color: var(--muted); font: inherit; font-size: 13px; font-weight: 600; padding: 7px 11px; border-radius: 7px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--panel-2); color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
+  .seg button:focus-visible, .copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .label { color: var(--muted); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+
+  ol.rank { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; }
+  .item { display: grid; grid-template-columns: 52px 1fr auto; gap: 16px; align-items: start; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; transition: border-color .15s; }
+  .item:hover { border-color: #353a48; }
+  .pos { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; font-size: 16px; background: var(--panel-2); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .pos.p1 { background: rgba(245,197,66,.14); color: var(--gold); }
+  .pos.p2 { background: rgba(201,209,220,.12); color: var(--silver); }
+  .pos.p3 { background: rgba(208,139,91,.14); color: var(--bronze); }
+  .head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .head img { width: 22px; height: 22px; border-radius: 6px; }
+  .name { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; }
+  .name .owner { color: var(--muted); font-weight: 500; }
+  .name:hover { color: var(--accent); }
+  .badge { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: rgba(61,220,151,.12); color: var(--green); }
+  .desc { color: #c2c7d2; margin: 6px 0 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-family: "JetBrains Mono", monospace; font-size: 12px; color: #d6dae3; background: var(--panel-2); border: 1px solid var(--line); padding: 3px 8px; border-radius: 6px; }
+  .chip.more { color: var(--muted); }
+  .meta { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; color: var(--muted); font-size: 13px; }
+  .side { text-align: right; min-width: 170px; }
+  .stars { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .stars span { color: var(--gold); }
+  .rate { color: var(--muted); font-size: 13px; }
+  .growth { margin: 8px 0 10px; display: grid; gap: 2px; font-size: 13px; font-variant-numeric: tabular-nums; }
+  .growth .up { color: var(--green); font-weight: 700; }
+  .growth .down { color: var(--red); font-weight: 700; }
+  .growth .prev { color: var(--muted); }
+  .copy { font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(255,122,26,.3); padding: 7px 10px; border-radius: 8px; white-space: nowrap; }
+  .copy:hover { background: rgba(255,122,26,.2); }
+  .empty { text-align: center; color: var(--muted); padding: 60px 0; }
+  .more-btn { display: block; margin: 18px auto 0; font: inherit; font-weight: 600; cursor: pointer; background: var(--panel); color: var(--text); border: 1px solid var(--line); padding: 12px 20px; border-radius: 10px; }
+  footer { color: var(--muted); font-size: 13px; padding: 48px 0 60px; }
+  footer code { color: var(--text); }
+
+  @media (max-width: 760px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .item { grid-template-columns: 38px 1fr; }
+    .pos { width: 32px; height: 32px; font-size: 14px; }
+    .side { grid-column: 2; text-align: left; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="top">
+      <div class="eyebrow"><span class="dot"></span><span id="periodo">Carregando…</span></div>
+      <label><span class="label" style="margin-right:8px">Semana</span><select id="semana" aria-label="Escolher semana"></select></label>
+    </div>
+    <h1>Top Skills <span>da Semana</span></h1>
+    <p class="sub">As skills de IA (repositórios com <code>SKILL.md</code>) criadas no GitHub em cada semana, ordenadas por estrelas, com quanto cada uma ganhou hoje e na semana. Para não ficar para trás.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="toolbar" role="search">
+    <div class="row">
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8b91a1" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Buscar por nome, descrição, skill ou tópico…" aria-label="Buscar skills" />
+      </label>
+      <div class="seg" role="group" aria-label="Mínimo de estrelas" id="min">
+        <button data-v="100" aria-pressed="true">100+ ★</button>
+        <button data-v="250" aria-pressed="false">250+ ★</button>
+        <button data-v="500" aria-pressed="false">500+ ★</button>
+      </div>
+    </div>
+    <div class="row">
+      <div class="seg" role="group" aria-label="Ordenar ranking" id="sort">
+        <button data-v="estrelas" aria-pressed="true">Mais estrelas</button>
+        <button data-v="estrelas_por_dia" aria-pressed="false">Subindo rápido</button>
+        <button data-v="ganho_hoje" aria-pressed="false">Em alta hoje</button>
+        <button data-v="ganho_semana" aria-pressed="false">Ganho na semana</button>
+        <button data-v="criado_em" aria-pressed="false">Mais novas</button>
+        <button data-v="qtd_skills" aria-pressed="false">Mais skills</button>
+      </div>
+    </div>
+  </div>
+
+  <ol class="rank" id="rank"></ol>
+  <button class="more-btn" id="more" hidden>Mostrar mais</button>
+
+  <footer>
+    <p id="fonte"></p>
+    <p>Como funciona: buscas no GitHub por repositórios criados na semana (tópicos como <code>claude-skills</code> e <code>agent-skills</code>, e textos como “SKILL.md”), mantendo só os que têm ao menos 1 arquivo <code>SKILL.md</code>. O ranking mostra a partir de 100 estrelas. A coleta roda 1 vez por dia e guarda as estrelas de cada repositório; o ganho de hoje e da semana sai da diferença entre essas fotos. “Subindo rápido” = estrelas ÷ dias de vida.</p>
+  </footer>
+</div>
+
+<script>
+  const fmt = new Intl.NumberFormat("pt-BR");
+  const dm = (iso) => new Date(iso.length === 10 ? iso + "T12:00:00" : iso).toLocaleDateString("pt-BR", { day: "2-digit", month: "short" }).replace(".", "");
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const sinal = (n) => (n > 0 ? "+" : "") + fmt.format(n);
+  const PASSO = 50;
+
+  const st = { ordem: "estrelas", busca: "", min: 100, limite: PASSO, dados: null, indice: null };
+
+  async function json(url) {
+    const r = await fetch(url, { cache: "no-store" });
+    if (!r.ok) throw new Error(url);
+    return r.json();
+  }
+
+  function rotulo(w) {
+    return `${dm(w.inicio)} – ${dm(w.fim)}${w.em_andamento ? " · em andamento" : ""}`;
+  }
+
+  async function carregarSemana(id) {
+    st.dados = await json(`data/semanas/${id}.json`);
+    [...st.dados.skills].sort((a, b) => b.estrelas - a.estrelas).forEach((s, i) => (s.pos = i + 1));
+    const w = st.indice.semanas.find((x) => x.id === id);
+    document.getElementById("periodo").textContent = w.em_andamento ? `Esta semana · ${rotulo(w)}` : rotulo(w);
+    const u = new URL(location.href);
+    u.searchParams.set("semana", id);
+    history.replaceState(null, "", u);
+    st.limite = PASSO;
+    render();
+  }
+
+  function filtrados() {
+    const q = st.busca.trim().toLowerCase();
+    const l = st.dados.skills.filter(
+      (s) => s.estrelas >= st.min &&
+        (!q || [s.repo, s.descricao, ...s.skills, ...s.topicos].join(" ").toLowerCase().includes(q))
+    );
+    const v = (s) => s[st.ordem] ?? -Infinity;
+    return l.sort((a, b) =>
+      st.ordem === "criado_em" ? b.criado_em.localeCompare(a.criado_em) : v(b) - v(a) || b.estrelas - a.estrelas
+    );
+  }
+
+  function linhaGanho(rot, atual, ant, rotAnt) {
+    if (atual === null || atual === undefined) return `<div class="prev">${rot}: sem dado ainda</div>`;
+    const cls = atual > 0 ? "up" : atual < 0 ? "down" : "prev";
+    const comp = ant === null || ant === undefined ? "" : ` <span class="prev">· ${rotAnt} ${sinal(ant)}</span>`;
+    return `<div><span class="prev">${rot}</span> <span class="${cls}">${sinal(atual)}</span>${comp}</div>`;
+  }
+
+  function card(s) {
+    const cls = s.pos <= 3 ? ` p${s.pos}` : "";
+    const chips = s.skills.slice(0, 8).map((n) => `<span class="chip">${esc(n)}</span>`).join("");
+    const resto = s.qtd_skills - Math.min(s.skills.length, 8);
+    const novo = (Date.now() - new Date(s.criado_em)) / 864e5 < 2 ? `<span class="badge">NOVA</span>` : "";
+    const desc = s.descricao;
+    return `<li class="item">
+      <div class="pos${cls}" title="Posição por estrelas na semana">${s.pos}</div>
+      <div>
+        <div class="head">
+          <img src="${esc(s.avatar)}&s=44" alt="" loading="lazy" />
+          <a class="name" href="${esc(s.url)}" target="_blank" rel="noopener"><span class="owner">${esc(s.dono)}/</span>${esc(s.nome)}</a>
+          ${novo}
+        </div>
+        ${desc ? `<p class="desc">${esc(desc)}</p>` : `<div style="height:8px"></div>`}
+        <div class="chips">${chips}${resto > 0 ? `<span class="chip more">+${resto}</span>` : ""}</div>
+        <div class="meta">
+          <span>${s.qtd_skills} ${s.qtd_skills === 1 ? "skill" : "skills"}</span>
+          ${s.linguagem ? `<span>${esc(s.linguagem)}</span>` : ""}
+          <span>${fmt.format(s.forks)} forks</span>
+          <span>criado em ${dm(s.criado_em)}</span>
+        </div>
+      </div>
+      <div class="side">
+        <div class="stars"><span>★</span> ${fmt.format(s.estrelas)}</div>
+        <div class="rate">${fmt.format(s.estrelas_por_dia)} ★/dia</div>
+        <div class="growth">
+          ${linhaGanho("Hoje", s.ganho_hoje, s.ganho_ontem, "ontem")}
+          ${linhaGanho("Semana", s.ganho_semana, s.ganho_semana_anterior, "anterior")}
+        </div>
+        <button class="copy" data-cmd="npx skills add ${esc(s.repo)}" title="Copiar comando de instalação">Copiar instalação</button>
+      </div>
+    </li>`;
+  }
+
+  function render() {
+    if (!st.dados) return;
+    const todos = st.dados.skills.filter((s) => s.estrelas >= st.min);
+    const soma = (k) => todos.reduce((n, s) => n + (s[k] || 0), 0);
+    document.getElementById("stats").innerHTML = [
+      [fmt.format(todos.length), `repositórios com ${st.min}+ estrelas`],
+      [fmt.format(soma("qtd_skills")), "skills publicadas"],
+      [fmt.format(soma("estrelas")), "estrelas somadas"],
+      st.indice.fotos > 1 ? [sinal(soma("ganho_hoje")), "estrelas ganhas hoje"] : ["—", "ganho diário começa na 2ª coleta"],
+    ].map(([v, l]) => `<div class="stat"><b>${v}</b><small>${l}</small></div>`).join("");
+
+    const l = filtrados();
+    document.getElementById("rank").innerHTML = l.length
+      ? l.slice(0, st.limite).map(card).join("")
+      : `<li class="empty">Nenhuma skill encontrada com esses filtros.</li>`;
+    const more = document.getElementById("more");
+    more.hidden = l.length <= st.limite;
+    more.textContent = `Mostrar mais (${l.length - st.limite} restantes)`;
+
+    const g = new Date(st.dados.gerado_em).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
+    const fotos = st.indice.fotos;
+    document.getElementById("fonte").textContent =
+      `Dados do GitHub atualizados em ${g} · ${st.dados.candidatos} repositórios avaliados nesta semana, ${st.dados.total} com SKILL.md e ${st.dados.min_estrelas}+ estrelas · ` +
+      `${fotos} ${fotos === 1 ? "dia" : "dias"} de histórico de estrelas desde ${dm(st.indice.primeira_foto)}.`;
+  }
+
+  function grupo(id, chave, conv = (x) => x) {
+    document.querySelectorAll(`#${id} button`).forEach((b) =>
+      b.addEventListener("click", () => {
+        st[chave] = conv(b.dataset.v);
+        st.limite = PASSO;
+        document.querySelectorAll(`#${id} button`).forEach((x) => x.setAttribute("aria-pressed", x === b));
+        render();
+      })
+    );
+  }
+  grupo("sort", "ordem");
+  grupo("min", "min", Number);
+  document.getElementById("q").addEventListener("input", (e) => { st.busca = e.target.value; st.limite = PASSO; render(); });
+  document.getElementById("more").addEventListener("click", () => { st.limite += PASSO; render(); });
+  document.getElementById("semana").addEventListener("change", (e) => carregarSemana(e.target.value));
+  document.getElementById("rank").addEventListener("click", async (e) => {
+    const b = e.target.closest(".copy");
+    if (!b) return;
+    await navigator.clipboard.writeText(b.dataset.cmd).catch(() => {});
+    const t = b.textContent; b.textContent = "Copiado ✓";
+    setTimeout(() => (b.textContent = t), 1400);
+  });
+
+  (async () => {
+    try {
+      st.indice = await json("data/semanas.json");
+      const sel = document.getElementById("semana");
+      sel.innerHTML = st.indice.semanas.map((w) => `<option value="${w.id}">${rotulo(w)}</option>`).join("");
+      const pedida = new URL(location.href).searchParams.get("semana");
+      const id = st.indice.semanas.some((w) => w.id === pedida) ? pedida : st.indice.semanas[0].id;
+      sel.value = id;
+      await carregarSemana(id);
+    } catch (e) {
+      document.getElementById("rank").innerHTML = `<li class="empty">Não consegui carregar os dados. Rode <code>node scripts/coletar.mjs</code> e abra pelo servidor (<code>node scripts/servir.mjs</code>).</li>`;
+    }
+  })();
+</script>
+</body>
+</html>
