@@ -521,6 +521,7 @@
     return feito;
   }
 
+  const timersCopia = new WeakMap();
   $("rank").addEventListener("click", async (e) => {
     if (e.target.closest("#limpar")) {
       st.busca = ""; $("q").value = ""; st.min = 100; st.limite = PASSO; marcar("min", 100); render(); $("q").focus();
@@ -528,11 +529,12 @@
     }
     const b = e.target.closest(".copy");
     if (!b || b.classList.contains("ok")) return;
+    if (b.dataset.rotulo === undefined) b.dataset.rotulo = b.innerHTML; // rótulo original, gravado 1 vez
+    clearTimeout(timersCopia.get(b));
     const feito = await copiar(b.dataset.cmd);
-    const antes = b.innerHTML;
     b.classList.toggle("ok", feito);
     b.innerHTML = feito ? `${ICONE_OK}<span>Copiado</span>` : `<span>Copie: ${esc(b.dataset.cmd)}</span>`;
-    setTimeout(() => { b.innerHTML = antes; b.classList.remove("ok"); }, feito ? 1400 : 4000);
+    timersCopia.set(b, setTimeout(() => { b.innerHTML = b.dataset.rotulo; b.classList.remove("ok"); }, feito ? 1400 : 4000));
   });
 
   function erro() {
@@ -540,6 +542,10 @@
     $("stats").setAttribute("aria-busy", "false");
     $("rank").setAttribute("aria-busy", "false");
     $("periodo").innerHTML = `<span class="dot" aria-hidden="true"></span><span>Dados indisponíveis</span>`;
+    $("resumo").innerHTML = "";
+    $("avisos").innerHTML = "";
+    $("avisos").hidden = true;
+    $("more").hidden = true;
     $("rank").innerHTML = vazio("Não consegui carregar os dados.",
       `Rode <code>node scripts/coletar.mjs</code> e abra pelo servidor (<code>node scripts/servir.mjs</code>).`);
   }
