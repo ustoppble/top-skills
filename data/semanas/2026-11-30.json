@@ -12,7 +12,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
    "url": "https://github.com/wrong-nebula/sculta",
    "descricao": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "estrelas": 31863,
+   "estrelas": 31868,
    "forks": 2428,
    "linguagem": "Rust",
    "topicos": [
@@ -34,7 +34,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2024.3
+   "estrelas_por_dia": 2024.1
   },
   {
    "repo": "LewisOrton/tailremote",
@@ -43,8 +43,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/9100561?v=4",
    "url": "https://github.com/LewisOrton/tailremote",
    "descricao": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "estrelas": 10793,
-   "forks": 917,
+   "estrelas": 10797,
+   "forks": 918,
    "linguagem": "C",
    "topicos": [
     "hevc",
@@ -70,7 +70,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 673.9
+   "estrelas_por_dia": 674
   },
   {
    "repo": "ibelick/skills",
@@ -114,8 +114,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/368850227?v=4",
    "url": "https://github.com/doorlessai/explainer-video",
    "descricao": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-   "estrelas": 3424,
-   "forks": 518,
+   "estrelas": 3425,
+   "forks": 519,
    "linguagem": "HTML",
    "topicos": [
     "agent-skills",
@@ -170,7 +170,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 220.4
+   "estrelas_por_dia": 220.3
   },
   {
    "repo": "datawhalechina/how-agentic",
@@ -238,7 +238,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/290039323?v=4",
    "url": "https://github.com/markmini1234/ARTEX-Ultra",
    "descricao": "",
-   "estrelas": 1147,
+   "estrelas": 1148,
    "forks": 643,
    "linguagem": "Go",
    "topicos": [],
@@ -253,7 +253,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 93.5
+   "estrelas_por_dia": 93.6
   },
   {
    "repo": "roboterax/Fast-RUA",
@@ -544,7 +544,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/267882003?v=4",
    "url": "https://github.com/shuo4476-ship-it/muse-active-learning",
    "descricao": "Muse 主动学习 skill：让 Muse 遇到不会的事主动去 GitHub 学习、经用户确认后使用，并沉淀为记忆和技能",
-   "estrelas": 460,
+   "estrelas": 461,
    "forks": 53,
    "linguagem": null,
    "topicos": [],
@@ -557,7 +557,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 37.2
+   "estrelas_por_dia": 37.3
   },
   {
    "repo": "limin112/paperX",
@@ -608,7 +608,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 22.5
+   "estrelas_por_dia": 22.4
   },
   {
    "repo": "DeadInternetStudios/unslop-godot",
@@ -731,7 +731,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 26.9
+   "estrelas_por_dia": 26.8
   },
   {
    "repo": "ethanplusai/designtaste",
@@ -1041,6 +1041,28 @@
    "estrelas_por_dia": 22.6
   },
   {
+   "repo": "wrong-nebula/jolteon",
+   "nome": "jolteon",
+   "dono": "wrong-nebula",
+   "avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+   "url": "https://github.com/wrong-nebula/jolteon",
+   "descricao": "Pure-Rust/WASM zero-dependency headless 3D renderer with opt-in Apple Metal 3 HW-BVH + MetalSR/MetalRR",
+   "estrelas": 270,
+   "forks": 31,
+   "linguagem": "Rust",
+   "topicos": [],
+   "criado_em": "2026-12-04T09:38:19Z",
+   "qtd_skills": 1,
+   "skills": [
+    "jolteon"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": null,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 19.2
+  },
+  {
    "repo": "Ryze-AI-Adgent/reddit-ads-mcp",
    "nome": "reddit-ads-mcp",
    "dono": "Ryze-AI-Adgent",
@@ -1065,28 +1087,6 @@
    "ganho_semana": null,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 17.4
-  },
-  {
-   "repo": "wrong-nebula/jolteon",
-   "nome": "jolteon",
-   "dono": "wrong-nebula",
-   "avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
-   "url": "https://github.com/wrong-nebula/jolteon",
-   "descricao": "Pure-Rust/WASM zero-dependency headless 3D renderer with opt-in Apple Metal 3 HW-BVH + MetalSR/MetalRR",
-   "estrelas": 269,
-   "forks": 31,
-   "linguagem": "Rust",
-   "topicos": [],
-   "criado_em": "2026-12-04T09:38:19Z",
-   "qtd_skills": 1,
-   "skills": [
-    "jolteon"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 19.1
   },
   {
    "repo": "liangdabiao/glm-image-skills",
@@ -1714,6 +1714,28 @@
    "estrelas_por_dia": 11.7
   },
   {
+   "repo": "wrong-nebula/bonedry",
+   "nome": "bonedry",
+   "dono": "wrong-nebula",
+   "avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+   "url": "https://github.com/wrong-nebula/bonedry",
+   "descricao": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
+   "estrelas": 170,
+   "forks": 28,
+   "linguagem": "Rust",
+   "topicos": [],
+   "criado_em": "2026-12-04T20:06:18Z",
+   "qtd_skills": 1,
+   "skills": [
+    "bonedry"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": null,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 12.4
+  },
+  {
    "repo": "alchaincyf/huashu-douyin-kit",
    "nome": "huashu-douyin-kit",
    "dono": "alchaincyf",
@@ -1734,28 +1756,6 @@
    "ganho_semana": null,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 11.8
-  },
-  {
-   "repo": "wrong-nebula/bonedry",
-   "nome": "bonedry",
-   "dono": "wrong-nebula",
-   "avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
-   "url": "https://github.com/wrong-nebula/bonedry",
-   "descricao": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
-   "estrelas": 169,
-   "forks": 28,
-   "linguagem": "Rust",
-   "topicos": [],
-   "criado_em": "2026-12-04T20:06:18Z",
-   "qtd_skills": 1,
-   "skills": [
-    "bonedry"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 12.4
   },
   {
    "repo": "yoorrard/hangeul-gosu",
@@ -1873,7 +1873,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 9.7
+   "estrelas_por_dia": 9.6
   },
   {
    "repo": "Ryze-AI-Adgent/google-analytics-mcp",
@@ -2268,6 +2268,28 @@
    "estrelas_por_dia": 8
   },
   {
+   "repo": "AidenZhao/QuadLoom",
+   "nome": "QuadLoom",
+   "dono": "AidenZhao",
+   "avatar": "https://avatars.githubusercontent.com/u/53130891?v=4",
+   "url": "https://github.com/AidenZhao/QuadLoom",
+   "descricao": "",
+   "estrelas": 136,
+   "forks": 11,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-12-06T03:40:16Z",
+   "qtd_skills": 1,
+   "skills": [
+    "quadloom"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": null,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 11
+  },
+  {
    "repo": "Ryze-AI-Adgent/microsoft-ads-mcp",
    "nome": "microsoft-ads-mcp",
    "dono": "Ryze-AI-Adgent",
@@ -2292,28 +2314,6 @@
    "ganho_semana": null,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 8.7
-  },
-  {
-   "repo": "AidenZhao/QuadLoom",
-   "nome": "QuadLoom",
-   "dono": "AidenZhao",
-   "avatar": "https://avatars.githubusercontent.com/u/53130891?v=4",
-   "url": "https://github.com/AidenZhao/QuadLoom",
-   "descricao": "",
-   "estrelas": 135,
-   "forks": 11,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-12-06T03:40:16Z",
-   "qtd_skills": 1,
-   "skills": [
-    "quadloom"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 10.9
   },
   {
    "repo": "watchingyourback1/ai-video-pricing-index",
@@ -3504,6 +3504,33 @@
    "estrelas_por_dia": 5.9
   },
   {
+   "repo": "Cai-aa/EngiAxis-Connector",
+   "nome": "EngiAxis-Connector",
+   "dono": "Cai-aa",
+   "avatar": "https://avatars.githubusercontent.com/u/59631766?v=4",
+   "url": "https://github.com/Cai-aa/EngiAxis-Connector",
+   "descricao": "EngiAxis Connector — Unified 4-Platform Commercial CAD / CAE / EDA Plugin Distribution (ChatGPT Desktop, DeepSeek Harness, Antigravity 2.0, WorkBuddy)",
+   "estrelas": 92,
+   "forks": 16,
+   "linguagem": "JavaScript",
+   "topicos": [],
+   "criado_em": "2026-12-01T13:14:55Z",
+   "qtd_skills": 66,
+   "skills": [
+    "fluent-aircraft-cfd",
+    "cad-connector",
+    "connector-setup",
+    "cae-connector",
+    "eda-connector",
+    "ia-connector"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": null,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 5.4
+  },
+  {
    "repo": "Ryze-AI-Adgent/social-media-claude-skills",
    "nome": "social-media-claude-skills",
    "dono": "Ryze-AI-Adgent",
@@ -3602,33 +3629,6 @@
    "ganho_semana": null,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 6.1
-  },
-  {
-   "repo": "Cai-aa/EngiAxis-Connector",
-   "nome": "EngiAxis-Connector",
-   "dono": "Cai-aa",
-   "avatar": "https://avatars.githubusercontent.com/u/59631766?v=4",
-   "url": "https://github.com/Cai-aa/EngiAxis-Connector",
-   "descricao": "EngiAxis Connector — Unified 4-Platform Commercial CAD / CAE / EDA Plugin Distribution (ChatGPT Desktop, DeepSeek Harness, Antigravity 2.0, WorkBuddy)",
-   "estrelas": 91,
-   "forks": 16,
-   "linguagem": "JavaScript",
-   "topicos": [],
-   "criado_em": "2026-12-01T13:14:55Z",
-   "qtd_skills": 66,
-   "skills": [
-    "fluent-aircraft-cfd",
-    "cad-connector",
-    "connector-setup",
-    "cae-connector",
-    "eda-connector",
-    "ia-connector"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.4
   },
   {
    "repo": "Ryze-AI-Adgent/conversion-tracking-skills",
@@ -9831,7 +9831,7 @@
    "estrelas_por_dia": 0.8
   }
  ],
- "gerado_em": "2026-12-18T11:55:38.363Z",
+ "gerado_em": "2026-12-18T12:00:22.927Z",
  "min_estrelas": 10,
  "total": 322
 }

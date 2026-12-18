@@ -32,7 +32,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 475.5
+   "estrelas_por_dia": 475.3
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
@@ -73,7 +73,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 404.5
+   "estrelas_por_dia": 404.3
   },
   {
    "repo": "petergpt/cpp-3d-styles",
@@ -95,7 +95,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 330.2
+   "estrelas_por_dia": 330
   },
   {
    "repo": "anomalyco/tear",
@@ -117,7 +117,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 258.8
+   "estrelas_por_dia": 258.7
   },
   {
    "repo": "future-agi/omega",
@@ -126,7 +126,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
    "url": "https://github.com/future-agi/omega",
    "descricao": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-   "estrelas": 1943,
+   "estrelas": 1944,
    "forks": 66,
    "linguagem": "TypeScript",
    "topicos": [
@@ -168,7 +168,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/88654853?v=4",
    "url": "https://github.com/mikutyan4/P-Accept",
    "descricao": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-   "estrelas": 1350,
+   "estrelas": 1352,
    "forks": 84,
    "linguagem": "Python",
    "topicos": [
@@ -190,7 +190,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 133
+   "estrelas_por_dia": 133.2
   },
   {
    "repo": "maobao-ai/banana3-25d-parallax",
@@ -268,7 +268,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 177.4
+   "estrelas_por_dia": 177.3
   },
   {
    "repo": "cayden970207/nb3-pixel-character-craft",
@@ -301,7 +301,7 @@
    "ganho_ontem": null,
    "ganho_semana": 1135,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 211.3
+   "estrelas_por_dia": 211.2
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
@@ -323,7 +323,7 @@
    "ganho_ontem": null,
    "ganho_semana": 1104,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 179.2
+   "estrelas_por_dia": 179.1
   },
   {
    "repo": "erick-hj010/vpngate-auto-sub",
@@ -419,7 +419,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 129.9
+   "estrelas_por_dia": 129.8
   },
   {
    "repo": "papapitufo/atlas",
@@ -448,7 +448,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 84.3
+   "estrelas_por_dia": 84.2
   },
   {
    "repo": "hejingzhouai/geminidock",
@@ -483,7 +483,7 @@
    "ganho_ontem": null,
    "ganho_semana": 899,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 141.9
+   "estrelas_por_dia": 141.8
   },
   {
    "repo": "JJordan0C/owlr-ai",
@@ -585,7 +585,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 82.1
+   "estrelas_por_dia": 82
   },
   {
    "repo": "Dgkncn/antigravity-breakarmor",
@@ -607,7 +607,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 87.2
+   "estrelas_por_dia": 87.1
   },
   {
    "repo": "HyunSeob/droidpod",
@@ -616,7 +616,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/6940487?v=4",
    "url": "https://github.com/HyunSeob/droidpod",
    "descricao": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-   "estrelas": 552,
+   "estrelas": 553,
    "forks": 90,
    "linguagem": "Java",
    "topicos": [
@@ -644,7 +644,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 66
+   "estrelas_por_dia": 66.1
   },
   {
    "repo": "Jonnyhlkw/muse-xkit",
@@ -653,7 +653,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/349172121?v=4",
    "url": "https://github.com/Jonnyhlkw/muse-xkit",
    "descricao": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-   "estrelas": 512,
+   "estrelas": 513,
    "forks": 58,
    "linguagem": "Python",
    "topicos": [
@@ -678,7 +678,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 62.3
+   "estrelas_por_dia": 62.4
   },
   {
    "repo": "VoiceStudio-Labs/VoiceStudio",
@@ -958,7 +958,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 36.7
+   "estrelas_por_dia": 36.6
   },
   {
    "repo": "machina-exm/machinas-ugc-studio",
@@ -1058,7 +1058,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8387791?v=4",
    "url": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
    "descricao": "Build your own native apps for Home Assistant: 100% custom dashboards on iPhone, Android, Mac, Apple TV and Apple Watch, with Claude Code. Not an HA plugin or card pack.",
-   "estrelas": 266,
+   "estrelas": 267,
    "forks": 28,
    "linguagem": "Python",
    "topicos": [],
@@ -1080,9 +1080,9 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 266,
+   "ganho_semana": 267,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 53.8
+   "estrelas_por_dia": 54
   },
   {
    "repo": "lurkar/just-add-z",
@@ -1159,7 +1159,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 35.9
+   "estrelas_por_dia": 35.8
   },
   {
    "repo": "grahamhelton/atel",
@@ -1192,7 +1192,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/349172121?v=4",
    "url": "https://github.com/Jonnyhlkw/free-home-line",
    "descricao": "家宽自由 · Free home-broadband lines, zero budget — screened residential exits, relay entries, one subscription with speed/account split and self-healing patrols",
-   "estrelas": 234,
+   "estrelas": 235,
    "forks": 51,
    "linguagem": "Python",
    "topicos": [
@@ -1214,7 +1214,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 25.1
+   "estrelas_por_dia": 25.2
   },
   {
    "repo": "amElnagdy/design-hillclimb",
@@ -1289,7 +1289,7 @@
    "ganho_ontem": null,
    "ganho_semana": 224,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 40.8
+   "estrelas_por_dia": 40.7
   },
   {
    "repo": "waterdolphinkiller/sao-100-floors",
@@ -1433,7 +1433,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 22.2
+   "estrelas_por_dia": 22.1
   },
   {
    "repo": "EH-bitcoin/true-story-video",
@@ -1515,7 +1515,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 22.7
+   "estrelas_por_dia": 22.6
   },
   {
    "repo": "erick-hj010/muse-self-guide",
@@ -1543,7 +1543,7 @@
    "ganho_ontem": null,
    "ganho_semana": 180,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 34.5
+   "estrelas_por_dia": 34.4
   },
   {
    "repo": "Trip-com-Group/trip-deals-plugin",
@@ -2053,7 +2053,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 13.6
+   "estrelas_por_dia": 13.5
   },
   {
    "repo": "staystrongluo-eng/lceda-layout-skill",
@@ -4348,7 +4348,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.3
+   "estrelas_por_dia": 5.2
   },
   {
    "repo": "thuandylqw1993/follow-podcast",
@@ -5206,7 +5206,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4
+   "estrelas_por_dia": 3.9
   },
   {
    "repo": "99phx/estilo-zelva",
@@ -7101,7 +7101,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.2
+   "estrelas_por_dia": 2.1
   },
   {
    "repo": "bozhouDev/ipqc-toolkit",
@@ -9099,7 +9099,7 @@
    "estrelas_por_dia": 1.3
   }
  ],
- "gerado_em": "2026-12-18T11:55:38.365Z",
+ "gerado_em": "2026-12-18T12:00:22.931Z",
  "min_estrelas": 10,
  "total": 293
 }

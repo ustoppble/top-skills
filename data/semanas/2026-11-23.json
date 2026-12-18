@@ -12,7 +12,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/132347856?v=4",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "descricao": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-   "estrelas": 7767,
+   "estrelas": 7768,
    "forks": 552,
    "linguagem": "JavaScript",
    "topicos": [
@@ -111,7 +111,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 311.6
+   "estrelas_por_dia": 311.5
   },
   {
    "repo": "google/anneal",
@@ -145,7 +145,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 198.7
+   "estrelas_por_dia": 198.6
   },
   {
    "repo": "beautifulrem/tdl-next",
@@ -191,7 +191,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/128750819?v=4",
    "url": "https://github.com/sol1560/Captae",
    "descricao": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-   "estrelas": 2534,
+   "estrelas": 2535,
    "forks": 301,
    "linguagem": "Rust",
    "topicos": [
@@ -222,8 +222,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/357903575?v=4",
    "url": "https://github.com/sfumato-ai/tela",
    "descricao": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-   "estrelas": 2385,
-   "forks": 263,
+   "estrelas": 2386,
+   "forks": 264,
    "linguagem": "C++",
    "topicos": [],
    "criado_em": "2026-11-29T20:33:26Z",
@@ -235,7 +235,7 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 127.9
+   "estrelas_por_dia": 128
   },
   {
    "repo": "wespreadjam/openaeo",
@@ -244,7 +244,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/227276087?v=4",
    "url": "https://github.com/wespreadjam/openaeo",
    "descricao": "",
-   "estrelas": 1624,
+   "estrelas": 1625,
    "forks": 160,
    "linguagem": "Python",
    "topicos": [],
@@ -2311,6 +2311,45 @@
    "estrelas_por_dia": 6.6
   },
   {
+   "repo": "fan-ziqi/anymotion",
+   "nome": "anymotion",
+   "dono": "fan-ziqi",
+   "avatar": "https://avatars.githubusercontent.com/u/62320343?v=4",
+   "url": "https://github.com/fan-ziqi/anymotion",
+   "descricao": "AnyMotion: Declarative whole-body trajectory optimization (AnyTO) and differentiable world-model tracking (BlinkMimic 2) across 8 robots, 489 acrobatic stunts (AnyFlip), and 15 3D parkour, apparatus & multi-body arenas (AnyTask).",
+   "estrelas": 169,
+   "forks": 10,
+   "linguagem": "Python",
+   "topicos": [
+    "casadi",
+    "humanoid-robot",
+    "imitation-learning",
+    "legged-robots",
+    "mujoco",
+    "onnx",
+    "optimal-control",
+    "pytorch",
+    "quadruped-robot",
+    "reinforcement-learning",
+    "robotics",
+    "trajectory-optimization",
+    "webassembly",
+    "wheel-legged-robot",
+    "whole-body-control",
+    "world-models"
+   ],
+   "criado_em": "2026-11-27T08:42:08Z",
+   "qtd_skills": 1,
+   "skills": [
+    "anymotion"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": null,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 8
+  },
+  {
    "repo": "Firmable/firmable-mcp-gtm-skills",
    "nome": "firmable-mcp-gtm-skills",
    "dono": "Firmable",
@@ -2351,45 +2390,6 @@
    "ganho_semana": null,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 7
-  },
-  {
-   "repo": "fan-ziqi/anymotion",
-   "nome": "anymotion",
-   "dono": "fan-ziqi",
-   "avatar": "https://avatars.githubusercontent.com/u/62320343?v=4",
-   "url": "https://github.com/fan-ziqi/anymotion",
-   "descricao": "AnyMotion: Declarative whole-body trajectory optimization (AnyTO) and differentiable world-model tracking (BlinkMimic 2) across 8 robots, 489 acrobatic stunts (AnyFlip), and 15 3D parkour, apparatus & multi-body arenas (AnyTask).",
-   "estrelas": 168,
-   "forks": 10,
-   "linguagem": "Python",
-   "topicos": [
-    "casadi",
-    "humanoid-robot",
-    "imitation-learning",
-    "legged-robots",
-    "mujoco",
-    "onnx",
-    "optimal-control",
-    "pytorch",
-    "quadruped-robot",
-    "reinforcement-learning",
-    "robotics",
-    "trajectory-optimization",
-    "webassembly",
-    "wheel-legged-robot",
-    "whole-body-control",
-    "world-models"
-   ],
-   "criado_em": "2026-11-27T08:42:08Z",
-   "qtd_skills": 1,
-   "skills": [
-    "anymotion"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.9
   },
   {
    "repo": "pengzhangzhi/Fig1-Atlas",
@@ -5532,7 +5532,7 @@
    "url": "https://github.com/playlikemen/roblox-reels-skill",
    "descricao": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
    "estrelas": 55,
-   "forks": 12,
+   "forks": 13,
    "linguagem": "TypeScript",
    "topicos": [
     "agent-skills",
@@ -9330,50 +9330,13 @@
    "estrelas_por_dia": 0.5
   },
   {
-   "repo": "uvallie/claude-easy-video-skills",
-   "nome": "claude-easy-video-skills",
-   "dono": "uvallie",
-   "avatar": "https://avatars.githubusercontent.com/u/205673392?v=4",
-   "url": "https://github.com/uvallie/claude-easy-video-skills",
-   "descricao": "Claude Easy Video Skills by Alina Runs Agents: free Claude Code skills for animation in code and video editing — explainers, how-to reels, captions, reframing. FFmpeg + Whisper, no paid services.",
-   "estrelas": 11,
-   "forks": 1,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "agent-skills",
-    "animation",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-skills",
-    "claude-video-skills",
-    "explainer-video",
-    "ffmpeg",
-    "motion-graphics",
-    "reels",
-    "subtitles",
-    "video-editing",
-    "whisper"
-   ],
-   "criado_em": "2026-11-24T20:33:18Z",
-   "qtd_skills": 2,
-   "skills": [
-    "animation",
-    "video-editing"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.5
-  },
-  {
    "repo": "Virlo-AI/openshortform",
    "nome": "openshortform",
    "dono": "Virlo-AI",
    "avatar": "https://avatars.githubusercontent.com/u/192146055?v=4",
    "url": "https://github.com/Virlo-AI/openshortform",
    "descricao": "OpenShortForm: free, open-source short-form video intelligence for Claude Code, Cursor and AI agents. Audit any TikTok, YouTube Shorts or Instagram Reels account for free (every post measured against the creator's own typical views), plus 17 Virlo-powered skills for what's breaking out across a niche.",
-   "estrelas": 11,
+   "estrelas": 12,
    "forks": 0,
    "linguagem": "JavaScript",
    "topicos": [
@@ -9418,7 +9381,44 @@
    "ganho_ontem": null,
    "ganho_semana": null,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.4
+   "estrelas_por_dia": 0.5
+  },
+  {
+   "repo": "uvallie/claude-easy-video-skills",
+   "nome": "claude-easy-video-skills",
+   "dono": "uvallie",
+   "avatar": "https://avatars.githubusercontent.com/u/205673392?v=4",
+   "url": "https://github.com/uvallie/claude-easy-video-skills",
+   "descricao": "Claude Easy Video Skills by Alina Runs Agents: free Claude Code skills for animation in code and video editing — explainers, how-to reels, captions, reframing. FFmpeg + Whisper, no paid services.",
+   "estrelas": 11,
+   "forks": 1,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "claude-video-skills",
+    "explainer-video",
+    "ffmpeg",
+    "motion-graphics",
+    "reels",
+    "subtitles",
+    "video-editing",
+    "whisper"
+   ],
+   "criado_em": "2026-11-24T20:33:18Z",
+   "qtd_skills": 2,
+   "skills": [
+    "animation",
+    "video-editing"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": null,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.5
   },
   {
    "repo": "AKJ7/cortex",
@@ -9958,7 +9958,7 @@
    "estrelas_por_dia": 0.5
   }
  ],
- "gerado_em": "2026-12-18T11:55:38.359Z",
+ "gerado_em": "2026-12-18T12:00:22.922Z",
  "min_estrelas": 10,
  "total": 309
 }

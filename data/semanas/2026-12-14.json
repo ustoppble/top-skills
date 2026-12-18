@@ -12,7 +12,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/198450792?v=4",
    "url": "https://github.com/lymvista/DeskDive",
    "descricao": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "estrelas": 2680,
+   "estrelas": 2683,
    "forks": 320,
    "linguagem": "Rust",
    "topicos": [
@@ -42,7 +42,7 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 2680,
+   "ganho_semana": 2683,
    "ganho_semana_anterior": 0,
    "estrelas_por_dia": 867.3
   },
@@ -54,7 +54,7 @@
    "url": "https://github.com/nexu-io/opentv",
    "descricao": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
    "estrelas": 1314,
-   "forks": 258,
+   "forks": 260,
    "linguagem": "TypeScript",
    "topicos": [
     "agent-skills",
@@ -98,7 +98,7 @@
    "ganho_ontem": null,
    "ganho_semana": 1314,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 345.3
+   "estrelas_por_dia": 345
   },
   {
    "repo": "TiElixir/blender-anything",
@@ -107,7 +107,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/78042195?v=4",
    "url": "https://github.com/TiElixir/blender-anything",
    "descricao": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "estrelas": 752,
+   "estrelas": 753,
    "forks": 51,
    "linguagem": "Python",
    "topicos": [
@@ -125,9 +125,9 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 752,
+   "ganho_semana": 753,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 384.1
+   "estrelas_por_dia": 384
   },
   {
    "repo": "IdentityCop/car-negotiation-skill",
@@ -149,7 +149,7 @@
    "ganho_ontem": null,
    "ganho_semana": 703,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 202.8
+   "estrelas_por_dia": 202.6
   },
   {
    "repo": "51bodila/101-percent-of-astra-6.3",
@@ -158,7 +158,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
    "descricao": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-   "estrelas": 653,
+   "estrelas": 655,
    "forks": 24,
    "linguagem": "PowerShell",
    "topicos": [],
@@ -180,9 +180,9 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 653,
+   "ganho_semana": 655,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 860.7
+   "estrelas_por_dia": 859.6
   },
   {
    "repo": "huizhi-ai/AI-IAM",
@@ -191,7 +191,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/369330504?v=4",
    "url": "https://github.com/huizhi-ai/AI-IAM",
    "descricao": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-   "estrelas": 537,
+   "estrelas": 538,
    "forks": 19,
    "linguagem": "Java",
    "topicos": [
@@ -213,9 +213,9 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 537,
+   "ganho_semana": 538,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 253
+   "estrelas_por_dia": 253.1
   },
   {
    "repo": "xuliang2024/lowb",
@@ -224,7 +224,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3852922?v=4",
    "url": "https://github.com/xuliang2024/lowb",
    "descricao": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-   "estrelas": 455,
+   "estrelas": 457,
    "forks": 44,
    "linguagem": "TypeScript",
    "topicos": [
@@ -256,9 +256,9 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 455,
+   "ganho_semana": 457,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 241.8
+   "estrelas_por_dia": 242.5
   },
   {
    "repo": "CharlieDreemur/Anyone3D",
@@ -286,7 +286,7 @@
    "ganho_ontem": null,
    "ganho_semana": 294,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 97.9
+   "estrelas_por_dia": 97.8
   },
   {
    "repo": "Prithvi-Web/cinematic-city-blender",
@@ -308,7 +308,7 @@
    "ganho_ontem": null,
    "ganho_semana": 293,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 128.7
+   "estrelas_por_dia": 128.5
   },
   {
    "repo": "openwaka/openwaka",
@@ -381,7 +381,7 @@
    "ganho_ontem": null,
    "ganho_semana": 193,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 70.5
+   "estrelas_por_dia": 70.4
   },
   {
    "repo": "MiG-NJU/MiniSkydive",
@@ -403,7 +403,7 @@
    "ganho_ontem": null,
    "ganho_semana": 187,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 84.1
+   "estrelas_por_dia": 83.9
   },
   {
    "repo": "DrHazemAli/well-architected",
@@ -479,7 +479,7 @@
    "ganho_ontem": null,
    "ganho_semana": 182,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 60.7
+   "estrelas_por_dia": 60.6
   },
   {
    "repo": "oil-oil/xhs-check",
@@ -638,7 +638,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/201381760?v=4",
    "url": "https://github.com/Atharvsinh-codez/REA-Web",
    "descricao": "reverse engineer any website",
-   "estrelas": 143,
+   "estrelas": 144,
    "forks": 19,
    "linguagem": "JavaScript",
    "topicos": [],
@@ -660,9 +660,9 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 143,
+   "ganho_semana": 144,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 63.4
+   "estrelas_por_dia": 63.8
   },
   {
    "repo": "n4wmachine/creator-distill",
@@ -715,7 +715,7 @@
    "ganho_ontem": null,
    "ganho_semana": 125,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 91.4
+   "estrelas_por_dia": 91.2
   },
   {
    "repo": "cayden970207/nb3-pixel-scene-craft",
@@ -744,7 +744,7 @@
    "ganho_ontem": null,
    "ganho_semana": 121,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 153.1
+   "estrelas_por_dia": 152.5
   },
   {
    "repo": "liliMozi/pathfinder",
@@ -766,7 +766,7 @@
    "ganho_ontem": null,
    "ganho_semana": 113,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 122.9
+   "estrelas_por_dia": 122.4
   },
   {
    "repo": "free-dam-man/cf-borrowed-exit",
@@ -857,45 +857,13 @@
    "estrelas_por_dia": 34
   },
   {
-   "repo": "Mars-CRM-Agent/OpenSkydive",
-   "nome": "OpenSkydive",
-   "dono": "Mars-CRM-Agent",
-   "avatar": "https://avatars.githubusercontent.com/u/297587227?v=4",
-   "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
-   "descricao": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
-   "estrelas": 104,
-   "forks": 17,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "ai-agents",
-    "automation",
-    "claude-code",
-    "computer-use",
-    "macos",
-    "mcp",
-    "mcp-server",
-    "windows"
-   ],
-   "criado_em": "2026-12-15T12:05:46Z",
-   "qtd_skills": 2,
-   "skills": [
-    "christmas-tree",
-    "jianying-rebuild"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": 104,
-   "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 34.7
-  },
-  {
    "repo": "ndragun92/gamedev-craft",
    "nome": "gamedev-craft",
    "dono": "ndragun92",
    "avatar": "https://avatars.githubusercontent.com/u/39500267?v=4",
    "url": "https://github.com/ndragun92/gamedev-craft",
    "descricao": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
-   "estrelas": 103,
+   "estrelas": 104,
    "forks": 11,
    "linguagem": "Python",
    "topicos": [
@@ -930,9 +898,41 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 103,
+   "ganho_semana": 104,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 162.8
+   "estrelas_por_dia": 163.5
+  },
+  {
+   "repo": "Mars-CRM-Agent/OpenSkydive",
+   "nome": "OpenSkydive",
+   "dono": "Mars-CRM-Agent",
+   "avatar": "https://avatars.githubusercontent.com/u/297587227?v=4",
+   "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+   "descricao": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
+   "estrelas": 104,
+   "forks": 17,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "computer-use",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "windows"
+   ],
+   "criado_em": "2026-12-15T12:05:46Z",
+   "qtd_skills": 2,
+   "skills": [
+    "christmas-tree",
+    "jianying-rebuild"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": 104,
+   "ganho_semana_anterior": 0,
+   "estrelas_por_dia": 34.7
   },
   {
    "repo": "tonyzedginidze/svgdiagram",
@@ -996,7 +996,7 @@
    "ganho_ontem": null,
    "ganho_semana": 95,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 44.3
+   "estrelas_por_dia": 44.2
   },
   {
    "repo": "vbc-official/vn-tmdt-compliance",
@@ -1029,7 +1029,7 @@
    "ganho_ontem": null,
    "ganho_semana": 90,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 80.9
+   "estrelas_por_dia": 80.6
   },
   {
    "repo": "ZeeMaicee/project-blueprint",
@@ -1070,7 +1070,7 @@
    "ganho_ontem": null,
    "ganho_semana": 89,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 65.5
+   "estrelas_por_dia": 65.4
   },
   {
    "repo": "amirmushichge/anime-game-builder",
@@ -1100,7 +1100,40 @@
    "ganho_ontem": null,
    "ganho_semana": 79,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 21.6
+   "estrelas_por_dia": 21.5
+  },
+  {
+   "repo": "chuongmep/bim-skills",
+   "nome": "bim-skills",
+   "dono": "chuongmep",
+   "avatar": "https://avatars.githubusercontent.com/u/31106432?v=4",
+   "url": "https://github.com/chuongmep/bim-skills",
+   "descricao": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+   "estrelas": 78,
+   "forks": 32,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-12-16T13:36:31Z",
+   "qtd_skills": 145,
+   "skills": [
+    "daylight-solar",
+    "embodied-carbon",
+    "energy-modeling",
+    "green-certification",
+    "mep-calculations",
+    "structural-analysis-exchange",
+    "alignment-corridor",
+    "bridge-bim",
+    "earthworks",
+    "gis-bim",
+    "ifc-infrastructure",
+    "4d-scheduling"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": 78,
+   "ganho_semana_anterior": 0,
+   "estrelas_por_dia": 40.3
   },
   {
    "repo": "phannho1232/bct-compliance",
@@ -1132,40 +1165,7 @@
    "ganho_ontem": null,
    "ganho_semana": 78,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 35.5
-  },
-  {
-   "repo": "chuongmep/bim-skills",
-   "nome": "bim-skills",
-   "dono": "chuongmep",
-   "avatar": "https://avatars.githubusercontent.com/u/31106432?v=4",
-   "url": "https://github.com/chuongmep/bim-skills",
-   "descricao": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-   "estrelas": 77,
-   "forks": 31,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-12-16T13:36:31Z",
-   "qtd_skills": 145,
-   "skills": [
-    "daylight-solar",
-    "embodied-carbon",
-    "energy-modeling",
-    "green-certification",
-    "mep-calculations",
-    "structural-analysis-exchange",
-    "alignment-corridor",
-    "bridge-bim",
-    "earthworks",
-    "gis-bim",
-    "ifc-infrastructure",
-    "4d-scheduling"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": 77,
-   "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 39.9
+   "estrelas_por_dia": 35.4
   },
   {
    "repo": "Yuxin7z/yx-amazon-amc",
@@ -1226,7 +1226,7 @@
    "ganho_ontem": null,
    "ganho_semana": 76,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 47.9
+   "estrelas_por_dia": 47.8
   },
   {
    "repo": "Somiona/OpenVibeModel",
@@ -1353,7 +1353,7 @@
    "ganho_ontem": null,
    "ganho_semana": 60,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 20.7
+   "estrelas_por_dia": 20.6
   },
   {
    "repo": "vdd3/umbraloom",
@@ -1751,7 +1751,7 @@
    "url": "https://github.com/JoasASantos/artex-arsenal-kit",
    "descricao": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
    "estrelas": 47,
-   "forks": 15,
+   "forks": 16,
    "linguagem": "Python",
    "topicos": [
     "ai-redteam",
@@ -1828,7 +1828,7 @@
    "ganho_ontem": null,
    "ganho_semana": 47,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 16.1
+   "estrelas_por_dia": 16
   },
   {
    "repo": "mvrks-inc/image-to-live2d",
@@ -1860,7 +1860,7 @@
    "url": "https://github.com/hiwise/qm-muse-skill",
    "descricao": "",
    "estrelas": 45,
-   "forks": 8,
+   "forks": 9,
    "linguagem": null,
    "topicos": [],
    "criado_em": "2026-12-17T06:06:47Z",
@@ -1874,7 +1874,7 @@
    "ganho_ontem": null,
    "ganho_semana": 45,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 36.2
+   "estrelas_por_dia": 36.1
   },
   {
    "repo": "liangdabiao/xianyu-assistant",
@@ -1946,7 +1946,7 @@
    "ganho_ontem": null,
    "ganho_semana": 43,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 46.7
+   "estrelas_por_dia": 46.6
   },
   {
    "repo": "hone1er/orbitscan-studio",
@@ -2435,7 +2435,7 @@
    "ganho_ontem": null,
    "ganho_semana": 30,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 30.1
+   "estrelas_por_dia": 30
   },
   {
    "repo": "elourenco/legion-orca-bots",
@@ -2542,7 +2542,7 @@
    "ganho_ontem": null,
    "ganho_semana": 29,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 8.5
+   "estrelas_por_dia": 8.4
   },
   {
    "repo": "3lmglow/cookie-tin",
@@ -2598,7 +2598,7 @@
    "ganho_ontem": null,
    "ganho_semana": 28,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 9.5
+   "estrelas_por_dia": 9.4
   },
   {
    "repo": "fornhere/edit-motoru",
@@ -2729,6 +2729,36 @@
    "estrelas_por_dia": 6.6
   },
   {
+   "repo": "o-dev-oculto/volktra-editor",
+   "nome": "volktra-editor",
+   "dono": "o-dev-oculto",
+   "avatar": "https://avatars.githubusercontent.com/u/368272792?v=4",
+   "url": "https://github.com/o-dev-oculto/volktra-editor",
+   "descricao": "",
+   "estrelas": 27,
+   "forks": 17,
+   "linguagem": "JavaScript",
+   "topicos": [],
+   "criado_em": "2026-12-16T13:54:00Z",
+   "qtd_skills": 9,
+   "skills": [
+    "audio",
+    "carrossel",
+    "conferir-video",
+    "cortes",
+    "editar-video",
+    "escutar-fala",
+    "motion-graphics",
+    "video-animado",
+    "video-tutorial"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": 27,
+   "ganho_semana_anterior": 0,
+   "estrelas_por_dia": 14.1
+  },
+  {
    "repo": "DiabeloDev/BypassFuzzer-Burp",
    "nome": "BypassFuzzer-Burp",
    "dono": "DiabeloDev",
@@ -2766,37 +2796,7 @@
    "ganho_ontem": null,
    "ganho_semana": 27,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 9.3
-  },
-  {
-   "repo": "o-dev-oculto/volktra-editor",
-   "nome": "volktra-editor",
-   "dono": "o-dev-oculto",
-   "avatar": "https://avatars.githubusercontent.com/u/368272792?v=4",
-   "url": "https://github.com/o-dev-oculto/volktra-editor",
-   "descricao": "",
-   "estrelas": 27,
-   "forks": 17,
-   "linguagem": "JavaScript",
-   "topicos": [],
-   "criado_em": "2026-12-16T13:54:00Z",
-   "qtd_skills": 9,
-   "skills": [
-    "audio",
-    "carrossel",
-    "conferir-video",
-    "cortes",
-    "editar-video",
-    "escutar-fala",
-    "motion-graphics",
-    "video-animado",
-    "video-tutorial"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": 27,
-   "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 14.1
+   "estrelas_por_dia": 9.2
   },
   {
    "repo": "Waddah0-0/gemini-pc-mcp",
@@ -2805,7 +2805,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/207382160?v=4",
    "url": "https://github.com/Waddah0-0/gemini-pc-mcp",
    "descricao": "Single-binary Go MCP server giving the Gemini app (and any MCP client) full control over your Windows PC: shell, files, screen capture, mouse/keyboard, UI Automation, and window management.",
-   "estrelas": 26,
+   "estrelas": 27,
    "forks": 0,
    "linguagem": "Go",
    "topicos": [
@@ -2825,9 +2825,9 @@
    ],
    "ganho_hoje": null,
    "ganho_ontem": null,
-   "ganho_semana": 26,
+   "ganho_semana": 27,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 9.6
+   "estrelas_por_dia": 9.9
   },
   {
    "repo": "vibe-motion/dance",
@@ -2923,7 +2923,7 @@
    "ganho_ontem": null,
    "ganho_semana": 24,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 6.1
+   "estrelas_por_dia": 6
   },
   {
    "repo": "komako-workshop/awesome-tested-design-skills",
@@ -3034,7 +3034,7 @@
    "ganho_ontem": null,
    "ganho_semana": 23,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 34.1
+   "estrelas_por_dia": 33.9
   },
   {
    "repo": "infinigence/EvoInf-EvoKernel",
@@ -3124,7 +3124,7 @@
    "ganho_ontem": null,
    "ganho_semana": 22,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 14
+   "estrelas_por_dia": 13.9
   },
   {
    "repo": "LARK-AI-Lab/Recurva",
@@ -3300,7 +3300,7 @@
    "ganho_ontem": null,
    "ganho_semana": 20,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 13.2
+   "estrelas_por_dia": 13.1
   },
   {
    "repo": "gmidave/ai-motion-studio",
@@ -3335,7 +3335,7 @@
    "ganho_ontem": null,
    "ganho_semana": 20,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 33.4
+   "estrelas_por_dia": 33.2
   },
   {
    "repo": "infinigence/EvoInf-EvoInfer",
@@ -3360,7 +3360,7 @@
    "ganho_ontem": null,
    "ganho_semana": 20,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 9.8
+   "estrelas_por_dia": 9.7
   },
   {
    "repo": "yiboTvT/ok-spa",
@@ -3515,7 +3515,7 @@
    "ganho_ontem": null,
    "ganho_semana": 19,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 20.2
+   "estrelas_por_dia": 20.1
   },
   {
    "repo": "yuyuan13/hike-3d-map",
@@ -3667,7 +3667,7 @@
    "ganho_ontem": null,
    "ganho_semana": 18,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 18.8
+   "estrelas_por_dia": 18.7
   },
   {
    "repo": "AaronGrity/DFT-Harness",
@@ -3741,7 +3741,7 @@
    "ganho_ontem": null,
    "ganho_semana": 17,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 12.9
+   "estrelas_por_dia": 12.8
   },
   {
    "repo": "nik1t7n/overtone",
@@ -4341,6 +4341,45 @@
    "estrelas_por_dia": 3.5
   },
   {
+   "repo": "JaviCKP/greenlight",
+   "nome": "greenlight",
+   "dono": "JaviCKP",
+   "avatar": "https://avatars.githubusercontent.com/u/70239302?v=4",
+   "url": "https://github.com/JaviCKP/greenlight",
+   "descricao": "Fast tests and fast CI without weakened assertions. Zero-dep Python CLI (uvx greenlight-ci), GitHub Action, and agent skills + anti-cheat hook.",
+   "estrelas": 13,
+   "forks": 0,
+   "linguagem": "Python",
+   "topicos": [
+    "agent-skills",
+    "antigravity",
+    "ci-cd",
+    "claude-code",
+    "codex",
+    "cursor",
+    "github-actions",
+    "golang",
+    "performance",
+    "playwright",
+    "pytest",
+    "rust",
+    "testing",
+    "vitest"
+   ],
+   "criado_em": "2026-12-15T09:16:26Z",
+   "qtd_skills": 3,
+   "skills": [
+    "ci-turbo",
+    "high-signal-tests",
+    "test-speed-audit"
+   ],
+   "ganho_hoje": null,
+   "ganho_ontem": null,
+   "ganho_semana": 13,
+   "ganho_semana_anterior": 0,
+   "estrelas_por_dia": 4.2
+  },
+  {
    "repo": "code-frames/codeframes-anime-25d-character",
    "nome": "codeframes-anime-25d-character",
    "dono": "code-frames",
@@ -4610,45 +4649,6 @@
    "estrelas_por_dia": 4.5
   },
   {
-   "repo": "JaviCKP/greenlight",
-   "nome": "greenlight",
-   "dono": "JaviCKP",
-   "avatar": "https://avatars.githubusercontent.com/u/70239302?v=4",
-   "url": "https://github.com/JaviCKP/greenlight",
-   "descricao": "Fast tests and fast CI without weakened assertions. Zero-dep Python CLI (uvx greenlight-ci), GitHub Action, and agent skills + anti-cheat hook.",
-   "estrelas": 12,
-   "forks": 0,
-   "linguagem": "Python",
-   "topicos": [
-    "agent-skills",
-    "antigravity",
-    "ci-cd",
-    "claude-code",
-    "codex",
-    "cursor",
-    "github-actions",
-    "golang",
-    "performance",
-    "playwright",
-    "pytest",
-    "rust",
-    "testing",
-    "vitest"
-   ],
-   "criado_em": "2026-12-15T09:16:26Z",
-   "qtd_skills": 3,
-   "skills": [
-    "ci-turbo",
-    "high-signal-tests",
-    "test-speed-audit"
-   ],
-   "ganho_hoje": null,
-   "ganho_ontem": null,
-   "ganho_semana": 12,
-   "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 3.9
-  },
-  {
    "repo": "saddamalsalfi/document-software-release",
    "nome": "document-software-release",
    "dono": "saddamalsalfi",
@@ -4702,7 +4702,7 @@
    "ganho_ontem": null,
    "ganho_semana": 12,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 14.1
+   "estrelas_por_dia": 14
   },
   {
    "repo": "dongguanting/DAG",
@@ -5120,7 +5120,7 @@
    "ganho_ontem": null,
    "ganho_semana": 11,
    "ganho_semana_anterior": 0,
-   "estrelas_por_dia": 3.9
+   "estrelas_por_dia": 3.8
   },
   {
    "repo": "shalenchanka/Tyaicoon",
@@ -5311,7 +5311,7 @@
    "estrelas_por_dia": 3.3
   }
  ],
- "gerado_em": "2026-12-18T11:55:38.366Z",
+ "gerado_em": "2026-12-18T12:00:22.933Z",
  "min_estrelas": 10,
  "total": 174
 }
