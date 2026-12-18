@@ -159,9 +159,6 @@
     [...st.dados.skills].sort((a, b) => b.estrelas - a.estrelas).forEach((s, i) => (s.pos = i + 1));
     const w = st.indice.semanas.find((x) => x.id === id);
     document.getElementById("periodo").textContent = w.em_andamento ? `Esta semana · ${rotulo(w)}` : rotulo(w);
-    const u = new URL(location.href);
-    u.searchParams.set("semana", id);
-    history.replaceState(null, "", u);
     st.limite = PASSO;
     render();
   }
@@ -274,8 +271,7 @@
       st.indice = await json("data/semanas.json");
       const sel = document.getElementById("semana");
       sel.innerHTML = st.indice.semanas.map((w) => `<option value="${w.id}">${rotulo(w)}</option>`).join("");
-      const pedida = new URL(location.href).searchParams.get("semana");
-      const id = st.indice.semanas.some((w) => w.id === pedida) ? pedida : st.indice.semanas[0].id;
+      const id = st.indice.semanas[0].id; // sempre abre na semana atual
       sel.value = id;
       await carregarSemana(id);
     } catch (e) {
