@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-24T09:08:54.193Z",
- "fotos": 7,
+ "gerado_em": "2026-12-25T09:08:36.703Z",
+ "fotos": 8,
  "primeira_foto": "2026-12-18",
  "semanas": [
   {
@@ -8,14 +8,14 @@
    "inicio": "2026-12-21",
    "fim": "2026-12-27",
    "em_andamento": true,
-   "total": 123
+   "total": 170
   },
   {
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
    "em_andamento": false,
-   "total": 321
+   "total": 334
   },
   {
    "id": "2026-12-07",

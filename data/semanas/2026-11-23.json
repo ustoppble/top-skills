@@ -12,8 +12,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/132347856?v=4",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "descricao": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-   "estrelas": 9453,
-   "forks": 620,
+   "estrelas": 9760,
+   "forks": 629,
    "linguagem": "JavaScript",
    "topicos": [
     "agent-skill",
@@ -53,11 +53,11 @@
     "100x-status",
     "100x-wrapup"
    ],
-   "ganho_hoje": 212,
-   "ganho_ontem": 255,
-   "ganho_semana": null,
+   "ganho_hoje": 307,
+   "ganho_ontem": 212,
+   "ganho_semana": 1992,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 305.7
+   "estrelas_por_dia": 305.8
   },
   {
    "repo": "nexu-io/opengame",
@@ -66,8 +66,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
    "url": "https://github.com/nexu-io/opengame",
    "descricao": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-   "estrelas": 7579,
-   "forks": 1141,
+   "estrelas": 7703,
+   "forks": 1153,
    "linguagem": "TypeScript",
    "topicos": [
     "agent-skills",
@@ -107,11 +107,11 @@
     "web-perf-review",
     "onboarding"
    ],
-   "ganho_hoje": 48,
-   "ganho_ontem": 72,
-   "ganho_semana": null,
+   "ganho_hoje": 124,
+   "ganho_ontem": 48,
+   "ganho_semana": 520,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 261.9
+   "estrelas_por_dia": 257.3
   },
   {
    "repo": "google/anneal",
@@ -120,7 +120,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
    "url": "https://github.com/google/anneal",
    "descricao": "Formal verification for Rust programs in Lean 4",
-   "estrelas": 4850,
+   "estrelas": 4865,
    "forks": 165,
    "linguagem": "Lean",
    "topicos": [
@@ -141,11 +141,11 @@
     "trust-review",
     "cargo-anneal"
    ],
-   "ganho_hoje": 9,
-   "ganho_ontem": 28,
-   "ganho_semana": null,
+   "ganho_hoje": 15,
+   "ganho_ontem": 9,
+   "ganho_semana": 151,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 163.8
+   "estrelas_por_dia": 158.9
   },
   {
    "repo": "beautifulrem/tdl-next",
@@ -154,7 +154,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/98527099?v=4",
    "url": "https://github.com/beautifulrem/tdl-next",
    "descricao": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-   "estrelas": 3082,
+   "estrelas": 3092,
    "forks": 69,
    "linguagem": "Rust",
    "topicos": [
@@ -178,11 +178,11 @@
    "skills": [
     "tdl-next"
    ],
-   "ganho_hoje": 23,
-   "ganho_ontem": 12,
-   "ganho_semana": null,
+   "ganho_hoje": 10,
+   "ganho_ontem": 23,
+   "ganho_semana": 68,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 111.4
+   "estrelas_por_dia": 107.8
   },
   {
    "repo": "sfumato-ai/tela",
@@ -191,8 +191,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/357903575?v=4",
    "url": "https://github.com/sfumato-ai/tela",
    "descricao": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-   "estrelas": 2902,
-   "forks": 316,
+   "estrelas": 3009,
+   "forks": 332,
    "linguagem": "C++",
    "topicos": [],
    "criado_em": "2026-11-29T20:33:26Z",
@@ -200,11 +200,11 @@
    "skills": [
     "tela"
    ],
-   "ganho_hoje": 43,
-   "ganho_ontem": 63,
-   "ganho_semana": null,
+   "ganho_hoje": 107,
+   "ganho_ontem": 43,
+   "ganho_semana": 623,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 118.3
+   "estrelas_por_dia": 117.9
   },
   {
    "repo": "sol1560/Captae",
@@ -213,7 +213,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/128750819?v=4",
    "url": "https://github.com/sol1560/Captae",
    "descricao": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-   "estrelas": 2620,
+   "estrelas": 2634,
    "forks": 307,
    "linguagem": "Rust",
    "topicos": [
@@ -231,11 +231,11 @@
    "skills": [
     "captae"
    ],
-   "ganho_hoje": 10,
-   "ganho_ontem": 25,
-   "ganho_semana": null,
+   "ganho_hoje": 14,
+   "ganho_ontem": 10,
+   "ganho_semana": 99,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 94.7
+   "estrelas_por_dia": 91.9
   },
   {
    "repo": "wespreadjam/openaeo",
@@ -244,8 +244,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/227276087?v=4",
    "url": "https://github.com/wespreadjam/openaeo",
    "descricao": "",
-   "estrelas": 1900,
-   "forks": 186,
+   "estrelas": 1917,
+   "forks": 189,
    "linguagem": "Python",
    "topicos": [],
    "criado_em": "2026-11-29T19:24:32Z",
@@ -253,11 +253,11 @@
    "skills": [
     "openaeo"
    ],
-   "ganho_hoje": 15,
-   "ganho_ontem": 26,
-   "ganho_semana": null,
+   "ganho_hoje": 17,
+   "ganho_ontem": 15,
+   "ganho_semana": 292,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 77.3
+   "estrelas_por_dia": 75
   },
   {
    "repo": "scrolltide/ai-studio-skill",
@@ -266,8 +266,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/360290262?v=4",
    "url": "https://github.com/scrolltide/ai-studio-skill",
    "descricao": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-   "estrelas": 1843,
-   "forks": 207,
+   "estrelas": 1889,
+   "forks": 211,
    "linguagem": "JavaScript",
    "topicos": [
     "agent-skills",
@@ -294,11 +294,11 @@
    "skills": [
     "scrolltide-ai-studio"
    ],
-   "ganho_hoje": 26,
-   "ganho_ontem": 42,
-   "ganho_semana": null,
+   "ganho_hoje": 46,
+   "ganho_ontem": 26,
+   "ganho_semana": 333,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 60
+   "estrelas_por_dia": 59.5
   },
   {
    "repo": "sherwinvishesh/clara",
@@ -307,8 +307,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/60791187?v=4",
    "url": "https://github.com/sherwinvishesh/clara",
    "descricao": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-   "estrelas": 1223,
-   "forks": 167,
+   "estrelas": 1436,
+   "forks": 168,
    "linguagem": "TypeScript",
    "topicos": [
     "agile",
@@ -335,11 +335,11 @@
     "review",
     "standup"
    ],
-   "ganho_hoje": 147,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 213,
+   "ganho_ontem": 147,
+   "ganho_semana": 373,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 44.6
+   "estrelas_por_dia": 50.6
   },
   {
    "repo": "StanislavV01/pdfctx",
@@ -348,7 +348,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/83041246?v=4",
    "url": "https://github.com/StanislavV01/pdfctx",
    "descricao": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-   "estrelas": 1217,
+   "estrelas": 1223,
    "forks": 12,
    "linguagem": "Python",
    "topicos": [
@@ -373,11 +373,40 @@
    "skills": [
     "pdfctx"
    ],
-   "ganho_hoje": 56,
-   "ganho_ontem": 59,
-   "ganho_semana": null,
+   "ganho_hoje": 6,
+   "ganho_ontem": 56,
+   "ganho_semana": 494,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 44.5
+   "estrelas_por_dia": 43.2
+  },
+  {
+   "repo": "Moh4696/inkworks-skill",
+   "nome": "inkworks-skill",
+   "dono": "Moh4696",
+   "avatar": "https://avatars.githubusercontent.com/u/110087282?v=4",
+   "url": "https://github.com/Moh4696/inkworks-skill",
+   "descricao": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+   "estrelas": 1179,
+   "forks": 146,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "3d",
+    "agent-skills",
+    "claude-code",
+    "education",
+    "explainer",
+    "threejs"
+   ],
+   "criado_em": "2026-11-25T09:26:33Z",
+   "qtd_skills": 1,
+   "skills": [
+    "inkworks"
+   ],
+   "ganho_hoje": 12,
+   "ganho_ontem": 10,
+   "ganho_semana": 125,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 39.3
   },
   {
    "repo": "dazacode/vilauncher",
@@ -387,7 +416,7 @@
    "url": "https://github.com/dazacode/vilauncher",
    "descricao": "VILauncher: install, update and play community game projects. You bring your own game build.",
    "estrelas": 1173,
-   "forks": 114,
+   "forks": 116,
    "linguagem": "Rust",
    "topicos": [
     "game-tools",
@@ -405,40 +434,11 @@
    "skills": [
     "vilauncher"
    ],
-   "ganho_hoje": 9,
-   "ganho_ontem": 4,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 9,
+   "ganho_semana": 31,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 42.9
-  },
-  {
-   "repo": "Moh4696/inkworks-skill",
-   "nome": "inkworks-skill",
-   "dono": "Moh4696",
-   "avatar": "https://avatars.githubusercontent.com/u/110087282?v=4",
-   "url": "https://github.com/Moh4696/inkworks-skill",
-   "descricao": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "estrelas": 1167,
-   "forks": 143,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "3d",
-    "agent-skills",
-    "claude-code",
-    "education",
-    "explainer",
-    "threejs"
-   ],
-   "criado_em": "2026-11-25T09:26:33Z",
-   "qtd_skills": 1,
-   "skills": [
-    "inkworks"
-   ],
-   "ganho_hoje": 10,
-   "ganho_ontem": 16,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 40.3
+   "estrelas_por_dia": 41.4
   },
   {
    "repo": "sherwinvishesh/Intelligent-Model-Router",
@@ -447,7 +447,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/60791187?v=4",
    "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
    "descricao": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
-   "estrelas": 1106,
+   "estrelas": 1103,
    "forks": 157,
    "linguagem": "Python",
    "topicos": [
@@ -472,11 +472,11 @@
    "skills": [
     "routing-settings"
    ],
-   "ganho_hoje": -1,
-   "ganho_ontem": -3,
-   "ganho_semana": null,
+   "ganho_hoje": -3,
+   "ganho_ontem": -1,
+   "ganho_semana": 190,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 38.8
+   "estrelas_por_dia": 37.4
   },
   {
    "repo": "forguse/ref-to-pptx-skill",
@@ -485,7 +485,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/209728771?v=4",
    "url": "https://github.com/forguse/ref-to-pptx-skill",
    "descricao": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
-   "estrelas": 1050,
+   "estrelas": 1076,
    "forks": 128,
    "linguagem": "Python",
    "topicos": [],
@@ -495,11 +495,11 @@
     "ref-to-pptx-skill",
     "font-index"
    ],
-   "ganho_hoje": 44,
-   "ganho_ontem": 27,
-   "ganho_semana": null,
+   "ganho_hoje": 26,
+   "ganho_ontem": 44,
+   "ganho_semana": 138,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 39.9
+   "estrelas_por_dia": 39.4
   },
   {
    "repo": "JamesDimachkie/make-the-film",
@@ -508,8 +508,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/319213054?v=4",
    "url": "https://github.com/JamesDimachkie/make-the-film",
    "descricao": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
-   "estrelas": 998,
-   "forks": 102,
+   "estrelas": 1010,
+   "forks": 105,
    "linguagem": null,
    "topicos": [
     "agent-skills",
@@ -529,11 +529,11 @@
    "skills": [
     "make-the-film"
    ],
-   "ganho_hoje": 6,
-   "ganho_ontem": 15,
-   "ganho_semana": null,
+   "ganho_hoje": 12,
+   "ganho_ontem": 6,
+   "ganho_semana": 93,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 39.8
+   "estrelas_por_dia": 38.7
   },
   {
    "repo": "nolan2628/ZVE10-Plugin",
@@ -542,8 +542,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/344297919?v=4",
    "url": "https://github.com/nolan2628/ZVE10-Plugin",
    "descricao": "Camera enhancement plugin for Sony ZV-E10: live LUT drawer, screen calibration, focus/film bracketing, double exposure, pose overlays & gesture controls.",
-   "estrelas": 933,
-   "forks": 134,
+   "estrelas": 949,
+   "forks": 142,
    "linguagem": "C",
    "topicos": [
     "lvgl",
@@ -556,11 +556,11 @@
     "zve10-plugin-install",
     "zve10-pose-pack"
    ],
-   "ganho_hoje": 7,
-   "ganho_ontem": 27,
-   "ganho_semana": null,
+   "ganho_hoje": 16,
+   "ganho_ontem": 7,
+   "ganho_semana": 167,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 31.8
+   "estrelas_por_dia": 31.2
   },
   {
    "repo": "erkamyaman/rea-games",
@@ -569,8 +569,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
    "url": "https://github.com/erkamyaman/rea-games",
    "descricao": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
-   "estrelas": 931,
-   "forks": 198,
+   "estrelas": 940,
+   "forks": 199,
    "linguagem": "JavaScript",
    "topicos": [
     "2048",
@@ -601,9 +601,9 @@
    ],
    "ganho_hoje": 9,
    "ganho_ontem": 9,
-   "ganho_semana": null,
+   "ganho_semana": 65,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 32
+   "estrelas_por_dia": 31.2
   },
   {
    "repo": "mocasus/unprompted",
@@ -612,7 +612,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/137678581?v=4",
    "url": "https://github.com/mocasus/unprompted",
    "descricao": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-   "estrelas": 743,
+   "estrelas": 746,
    "forks": 36,
    "linguagem": "JavaScript",
    "topicos": [
@@ -648,11 +648,11 @@
     "unprompted-ui",
     "unprompted"
    ],
-   "ganho_hoje": 2,
+   "ganho_hoje": 3,
    "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_semana": 10,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 30
+   "estrelas_por_dia": 29
   },
   {
    "repo": "EL4CTEO/shrink-anything",
@@ -661,7 +661,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
    "url": "https://github.com/EL4CTEO/shrink-anything",
    "descricao": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
-   "estrelas": 648,
+   "estrelas": 651,
    "forks": 53,
    "linguagem": "Rust",
    "topicos": [
@@ -681,11 +681,11 @@
    "skills": [
     "shrink-anything"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 3,
+   "ganho_ontem": 1,
+   "ganho_semana": 19,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 21.1
+   "estrelas_por_dia": 20.5
   },
   {
    "repo": "itsthecsguy/ratchet",
@@ -694,7 +694,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/344173356?v=4",
    "url": "https://github.com/itsthecsguy/ratchet",
    "descricao": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-   "estrelas": 612,
+   "estrelas": 613,
    "forks": 40,
    "linguagem": "Rust",
    "topicos": [
@@ -713,11 +713,11 @@
     "repo-conventions",
     "ts-service"
    ],
-   "ganho_hoje": 3,
-   "ganho_ontem": 5,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 3,
+   "ganho_semana": 27,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 23.3
+   "estrelas_por_dia": 22.5
   },
   {
    "repo": "CybeDefend/cybedefend",
@@ -726,7 +726,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/182770010?v=4",
    "url": "https://github.com/CybeDefend/cybedefend",
    "descricao": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
-   "estrelas": 599,
+   "estrelas": 602,
    "forks": 70,
    "linguagem": "TypeScript",
    "topicos": [
@@ -751,11 +751,11 @@
     "cybedefend-setup",
     "cybedefend"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 4,
-   "ganho_semana": null,
+   "ganho_hoje": 3,
+   "ganho_ontem": 1,
+   "ganho_semana": 19,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 19.5
+   "estrelas_por_dia": 19
   },
   {
    "repo": "Nyxera0x/blueprint",
@@ -764,7 +764,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/353267750?v=4",
    "url": "https://github.com/Nyxera0x/blueprint",
    "descricao": "A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every part in Blender as code.",
-   "estrelas": 557,
+   "estrelas": 564,
    "forks": 74,
    "linguagem": "Python",
    "topicos": [],
@@ -773,11 +773,11 @@
    "skills": [
     "blueprint"
    ],
-   "ganho_hoje": 3,
-   "ganho_ontem": 5,
-   "ganho_semana": null,
+   "ganho_hoje": 7,
+   "ganho_ontem": 3,
+   "ganho_semana": 43,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 18.7
+   "estrelas_por_dia": 18.3
   },
   {
    "repo": "matheusmongarde/garimpo",
@@ -786,7 +786,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/215304812?v=4",
    "url": "https://github.com/matheusmongarde/garimpo",
    "descricao": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
-   "estrelas": 544,
+   "estrelas": 545,
    "forks": 172,
    "linguagem": "TypeScript",
    "topicos": [
@@ -813,11 +813,11 @@
     "07-psicologia-por-perfil",
     "08-arquitetura-operacao-24-7"
    ],
-   "ganho_hoje": 2,
+   "ganho_hoje": 1,
    "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_semana": 15,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 18.5
+   "estrelas_por_dia": 17.9
   },
   {
    "repo": "MirroS-Lab/EmbodiVerse",
@@ -826,7 +826,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/314831110?v=4",
    "url": "https://github.com/MirroS-Lab/EmbodiVerse",
    "descricao": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-   "estrelas": 502,
+   "estrelas": 511,
    "forks": 6,
    "linguagem": "Python",
    "topicos": [
@@ -841,11 +841,39 @@
    "skills": [
     "embodiverse-quickstart"
    ],
-   "ganho_hoje": 14,
-   "ganho_ontem": 19,
-   "ganho_semana": null,
+   "ganho_hoje": 9,
+   "ganho_ontem": 14,
+   "ganho_semana": 126,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 17.3
+   "estrelas_por_dia": 17
+  },
+  {
+   "repo": "minghe36/OctSum-app",
+   "nome": "OctSum-app",
+   "dono": "minghe36",
+   "avatar": "https://avatars.githubusercontent.com/u/119509940?v=4",
+   "url": "https://github.com/minghe36/OctSum-app",
+   "descricao": "章鱼总结是开箱即用的AI 视频总结、AI 视频笔记、视频下载软件，电脑端软件免费使用，一键下载与总结B站视频，总结youtube视频，批量总结收藏夹视频，Download video and audio from 500+ sites, transcribe  and summarize, translate, or chat with your media",
+   "estrelas": 427,
+   "forks": 57,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "ai-video-summarizer",
+    "bilibili-video-summarizer",
+    "video-summarizer",
+    "video-to-notes",
+    "youtube-summarizer"
+   ],
+   "criado_em": "2026-11-25T23:26:27Z",
+   "qtd_skills": 1,
+   "skills": [
+    "octsum-skill"
+   ],
+   "ganho_hoje": 22,
+   "ganho_ontem": 15,
+   "ganho_semana": 124,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 14.5
   },
   {
    "repo": "lifan-builds/poe2brain",
@@ -854,8 +882,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/10275582?v=4",
    "url": "https://github.com/lifan-builds/poe2brain",
    "descricao": "Agent-native Path of Exile 2 (1.0) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
-   "estrelas": 414,
-   "forks": 35,
+   "estrelas": 420,
+   "forks": 37,
    "linguagem": "Python",
    "topicos": [
     "ai-agent",
@@ -874,11 +902,11 @@
     "poe2brain",
     "verify-poe2brain"
    ],
-   "ganho_hoje": 3,
-   "ganho_ontem": 10,
-   "ganho_semana": null,
+   "ganho_hoje": 6,
+   "ganho_ontem": 3,
+   "ganho_semana": 55,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 14.5
+   "estrelas_por_dia": 14.2
   },
   {
    "repo": "superj0107/dsh-pojia",
@@ -887,7 +915,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/71868993?v=4",
    "url": "https://github.com/superj0107/dsh-pojia",
    "descricao": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
-   "estrelas": 405,
+   "estrelas": 412,
    "forks": 103,
    "linguagem": "JavaScript",
    "topicos": [
@@ -918,39 +946,36 @@
     "hunt-cors",
     "hunt-csrf"
    ],
-   "ganho_hoje": 5,
-   "ganho_ontem": 7,
-   "ganho_semana": null,
+   "ganho_hoje": 7,
+   "ganho_ontem": 5,
+   "ganho_semana": 59,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 14.4
+   "estrelas_por_dia": 14.1
   },
   {
-   "repo": "minghe36/OctSum-app",
-   "nome": "OctSum-app",
-   "dono": "minghe36",
-   "avatar": "https://avatars.githubusercontent.com/u/119509940?v=4",
-   "url": "https://github.com/minghe36/OctSum-app",
-   "descricao": "章鱼总结是开箱即用的AI 视频总结、AI 视频笔记、视频下载软件，电脑端软件免费使用，一键下载与总结B站视频，总结youtube视频，批量总结收藏夹视频，Download video and audio from 500+ sites, transcribe  and summarize, translate, or chat with your media",
-   "estrelas": 405,
-   "forks": 56,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "ai-video-summarizer",
-    "bilibili-video-summarizer",
-    "video-summarizer",
-    "video-to-notes",
-    "youtube-summarizer"
-   ],
-   "criado_em": "2026-11-25T23:26:27Z",
-   "qtd_skills": 1,
+   "repo": "CocajolaOffical/town-story-engine",
+   "nome": "town-story-engine",
+   "dono": "CocajolaOffical",
+   "avatar": "https://avatars.githubusercontent.com/u/362146923?v=4",
+   "url": "https://github.com/CocajolaOffical/town-story-engine",
+   "descricao": "Make 'In this town...' Roblox-style story Shorts with Claude: free voices, bundled characters, beginner setup.",
+   "estrelas": 406,
+   "forks": 146,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-27T23:43:25Z",
+   "qtd_skills": 4,
    "skills": [
-    "octsum-skill"
+    "make-town-video",
+    "new-character",
+    "setup",
+    "town-story-scripts"
    ],
-   "ganho_hoje": 15,
-   "ganho_ontem": 18,
-   "ganho_semana": null,
+   "ganho_hoje": 21,
+   "ganho_ontem": 15,
+   "ganho_semana": 163,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 14.3
+   "estrelas_por_dia": 14.8
   },
   {
    "repo": "sergiobanhos/generate-icons",
@@ -959,8 +984,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/71034184?v=4",
    "url": "https://github.com/sergiobanhos/generate-icons",
    "descricao": "Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG).",
-   "estrelas": 386,
-   "forks": 33,
+   "estrelas": 390,
+   "forks": 35,
    "linguagem": "Python",
    "topicos": [
     "agent-skills",
@@ -976,35 +1001,10 @@
     "generate-icons"
    ],
    "ganho_hoje": 4,
-   "ganho_ontem": 8,
-   "ganho_semana": null,
+   "ganho_ontem": 4,
+   "ganho_semana": 58,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 13.9
-  },
-  {
-   "repo": "CocajolaOffical/town-story-engine",
-   "nome": "town-story-engine",
-   "dono": "CocajolaOffical",
-   "avatar": "https://avatars.githubusercontent.com/u/362146923?v=4",
-   "url": "https://github.com/CocajolaOffical/town-story-engine",
-   "descricao": "Make 'In this town...' Roblox-style story Shorts with Claude: free voices, bundled characters, beginner setup.",
-   "estrelas": 385,
-   "forks": 139,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-27T23:43:25Z",
-   "qtd_skills": 4,
-   "skills": [
-    "make-town-video",
-    "new-character",
-    "setup",
-    "town-story-scripts"
-   ],
-   "ganho_hoje": 15,
-   "ganho_ontem": 32,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 14.6
+   "estrelas_por_dia": 13.5
   },
   {
    "repo": "real2worlds2real/real2worlds2real",
@@ -1013,8 +1013,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/360022315?v=4",
    "url": "https://github.com/real2worlds2real/real2worlds2real",
    "descricao": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-   "estrelas": 384,
-   "forks": 24,
+   "estrelas": 389,
+   "forks": 25,
    "linguagem": "Python",
    "topicos": [
     "agentic-robotics",
@@ -1041,10 +1041,10 @@
     "improve-visual-realism"
    ],
    "ganho_hoje": 5,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 5,
+   "ganho_semana": 26,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 13.7
+   "estrelas_por_dia": 13.4
   },
   {
    "repo": "f/family-migration-story",
@@ -1053,7 +1053,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/196477?v=4",
    "url": "https://github.com/f/family-migration-story",
    "descricao": "Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i",
-   "estrelas": 370,
+   "estrelas": 373,
    "forks": 40,
    "linguagem": "Python",
    "topicos": [
@@ -1071,10 +1071,10 @@
     "family-migration-story"
    ],
    "ganho_hoje": 3,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_ontem": 3,
+   "ganho_semana": 21,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 13.3
+   "estrelas_por_dia": 13
   },
   {
    "repo": "andylizf/open-daytona",
@@ -1106,11 +1106,11 @@
     "connect-sdk",
     "deploy-pool"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": -4,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 14.1
+   "estrelas_por_dia": 13.6
   },
   {
    "repo": "oil-oil/oil-slide",
@@ -1119,7 +1119,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/57465570?v=4",
    "url": "https://github.com/oil-oil/oil-slide",
    "descricao": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
-   "estrelas": 353,
+   "estrelas": 354,
    "forks": 36,
    "linguagem": "Python",
    "topicos": [
@@ -1152,9 +1152,9 @@
    ],
    "ganho_hoje": 1,
    "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_semana": 10,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 13.2
+   "estrelas_por_dia": 12.8
   },
   {
    "repo": "eust-w/open-robotics-plugin",
@@ -1194,10 +1194,10 @@
     "mujoco-playground-rl"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 11.7
+   "estrelas_por_dia": 11.3
   },
   {
    "repo": "es-ine/mcp",
@@ -1217,9 +1217,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 5,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 11.6
+   "estrelas_por_dia": 11.2
   },
   {
    "repo": "Mingo07-dev/Clean_your_phone",
@@ -1228,7 +1228,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/57068725?v=4",
    "url": "https://github.com/Mingo07-dev/Clean_your_phone",
    "descricao": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
-   "estrelas": 309,
+   "estrelas": 310,
    "forks": 25,
    "linguagem": "Shell",
    "topicos": [
@@ -1252,11 +1252,11 @@
    "skills": [
     "clean-your-phone"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 13,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 12.6
+   "estrelas_por_dia": 12.2
   },
   {
    "repo": "nagisanzenin/nonhuman",
@@ -1282,11 +1282,11 @@
    "skills": [
     "nonhuman"
    ],
-   "ganho_hoje": 1,
+   "ganho_hoje": 0,
    "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_semana": 37,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 10.3
+   "estrelas_por_dia": 9.9
   },
   {
    "repo": "Manina-AI/manina",
@@ -1295,7 +1295,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/361439395?v=4",
    "url": "https://github.com/Manina-AI/manina",
    "descricao": "AI phone use that just works. Control real iPhones and Android phones with Manina's own phone-use model (Manina-4B-Lite) — one phone or many, for you or your AI agents.",
-   "estrelas": 302,
+   "estrelas": 309,
    "forks": 34,
    "linguagem": "TypeScript",
    "topicos": [
@@ -1321,11 +1321,11 @@
    "skills": [
     "phone"
    ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 5,
-   "ganho_semana": null,
+   "ganho_hoje": 7,
+   "ganho_ontem": 2,
+   "ganho_semana": 31,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 12.2
+   "estrelas_por_dia": 12
   },
   {
    "repo": "AetherLabsAI/GameAnything",
@@ -1334,7 +1334,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/327190302?v=4",
    "url": "https://github.com/AetherLabsAI/GameAnything",
    "descricao": "Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine the mod while you just chat.",
-   "estrelas": 301,
+   "estrelas": 302,
    "forks": 28,
    "linguagem": "Python",
    "topicos": [
@@ -1354,11 +1354,11 @@
    "skills": [
     "gameanything"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 5,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 18,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 9.9
+   "estrelas_por_dia": 9.6
   },
   {
    "repo": "MitchStares/drawio-design",
@@ -1387,9 +1387,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 11,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 12
+   "estrelas_por_dia": 11.5
   },
   {
    "repo": "RinNguyens/vnlogos",
@@ -1412,9 +1412,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 11.2
+   "estrelas_por_dia": 10.8
   },
   {
    "repo": "jasonc00person/claude-copy-style",
@@ -1423,8 +1423,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/198273531?v=4",
    "url": "https://github.com/jasonc00person/claude-copy-style",
    "descricao": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
-   "estrelas": 275,
-   "forks": 23,
+   "estrelas": 283,
+   "forks": 25,
    "linguagem": "JavaScript",
    "topicos": [
     "claude-code",
@@ -1437,11 +1437,11 @@
    "skills": [
     "copy-video-style"
    ],
-   "ganho_hoje": 6,
-   "ganho_ontem": 7,
-   "ganho_semana": null,
+   "ganho_hoje": 8,
+   "ganho_ontem": 6,
+   "ganho_semana": 63,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 10.1
+   "estrelas_por_dia": 10
   },
   {
    "repo": "ryslavy/matcher",
@@ -1450,7 +1450,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/82129251?v=4",
    "url": "https://github.com/ryslavy/matcher",
    "descricao": "Liquid Glass Android TV / Google TV launcher, 9 localized modular add-ons, seasonal themes & automated ADB setup (built on CleanYourTV)",
-   "estrelas": 274,
+   "estrelas": 275,
    "forks": 18,
    "linguagem": "Java",
    "topicos": [
@@ -1480,11 +1480,35 @@
    "skills": [
     "matcher"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 9.6
+   "estrelas_por_dia": 9.3
+  },
+  {
+   "repo": "davidalfasunarna/3d-engineering-video-claude-skills",
+   "nome": "3d-engineering-video-claude-skills",
+   "dono": "davidalfasunarna",
+   "avatar": "https://avatars.githubusercontent.com/u/22163601?v=4",
+   "url": "https://github.com/davidalfasunarna/3d-engineering-video-claude-skills",
+   "descricao": "",
+   "estrelas": 269,
+   "forks": 68,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-23T11:38:12Z",
+   "qtd_skills": 3,
+   "skills": [
+    "3d-engineering-video",
+    "higgsfield-blender-render",
+    "reference-short-teardown"
+   ],
+   "ganho_hoje": 5,
+   "ganho_ontem": 3,
+   "ganho_semana": 27,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 8.4
   },
   {
    "repo": "Monesgoda/AgntX-Hunter",
@@ -1515,33 +1539,44 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 9.6
+   "estrelas_por_dia": 9.3
   },
   {
-   "repo": "davidalfasunarna/3d-engineering-video-claude-skills",
-   "nome": "3d-engineering-video-claude-skills",
-   "dono": "davidalfasunarna",
-   "avatar": "https://avatars.githubusercontent.com/u/22163601?v=4",
-   "url": "https://github.com/davidalfasunarna/3d-engineering-video-claude-skills",
-   "descricao": "",
-   "estrelas": 264,
-   "forks": 67,
+   "repo": "langchain-samples/Persistent-Agent",
+   "nome": "Persistent-Agent",
+   "dono": "langchain-samples",
+   "avatar": "https://avatars.githubusercontent.com/u/245194860?v=4",
+   "url": "https://github.com/langchain-samples/Persistent-Agent",
+   "descricao": "Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the enterprise. Comes with memory, browser use, hundreds of tools, and proactive playbooks it can run in the background to take work off your plate. Built on Managed Deep Agents (MDA).",
+   "estrelas": 265,
+   "forks": 28,
    "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-23T11:38:12Z",
-   "qtd_skills": 3,
-   "skills": [
-    "3d-engineering-video",
-    "higgsfield-blender-render",
-    "reference-short-teardown"
+   "topicos": [
+    "agent-template",
+    "ai-agents",
+    "deep-agents",
+    "langchain",
+    "langsmith",
+    "slack-bot"
    ],
-   "ganho_hoje": 3,
-   "ganho_ontem": 5,
-   "ganho_semana": null,
+   "criado_em": "2026-11-24T17:52:40Z",
+   "qtd_skills": 7,
+   "skills": [
+    "dreaming",
+    "goals",
+    "morning-brief",
+    "onboarding",
+    "playbooks",
+    "watchlist",
+    "weekly-planner"
+   ],
+   "ganho_hoje": 5,
+   "ganho_ontem": 2,
+   "ganho_semana": 16,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 8.5
+   "estrelas_por_dia": 8.6
   },
   {
    "repo": "CHANPAJN/antigravity-langpack",
@@ -1550,7 +1585,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/105049698?v=4",
    "url": "https://github.com/CHANPAJN/antigravity-langpack",
    "descricao": "Install once, survives every update. Multi-language UI pack for Google Antigravity, Antigravity IDE & VS Code: 15 offline locales (5,232 terms), zero app.asar edits (macOS / Windows / Linux).",
-   "estrelas": 261,
+   "estrelas": 263,
    "forks": 18,
    "linguagem": "JavaScript",
    "topicos": [
@@ -1578,46 +1613,11 @@
    "skills": [
     "antigravity-langpack"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 8.5
-  },
-  {
-   "repo": "langchain-samples/Persistent-Agent",
-   "nome": "Persistent-Agent",
-   "dono": "langchain-samples",
-   "avatar": "https://avatars.githubusercontent.com/u/245194860?v=4",
-   "url": "https://github.com/langchain-samples/Persistent-Agent",
-   "descricao": "Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the enterprise. Comes with memory, browser use, hundreds of tools, and proactive playbooks it can run in the background to take work off your plate. Built on Managed Deep Agents (MDA).",
-   "estrelas": 260,
-   "forks": 26,
-   "linguagem": "Python",
-   "topicos": [
-    "agent-template",
-    "ai-agents",
-    "deep-agents",
-    "langchain",
-    "langsmith",
-    "slack-bot"
-   ],
-   "criado_em": "2026-11-24T17:52:40Z",
-   "qtd_skills": 7,
-   "skills": [
-    "dreaming",
-    "goals",
-    "morning-brief",
-    "onboarding",
-    "playbooks",
-    "watchlist",
-    "weekly-planner"
-   ],
    "ganho_hoje": 2,
-   "ganho_ontem": 5,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 21,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 8.8
+   "estrelas_por_dia": 8.3
   },
   {
    "repo": "wangbingnan136/agy-max",
@@ -1646,10 +1646,10 @@
     "code-review"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 8.7
+   "estrelas_por_dia": 8.4
   },
   {
    "repo": "hongyanmo/agy-beautify",
@@ -1658,7 +1658,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/99788131?v=4",
    "url": "https://github.com/hongyanmo/agy-beautify",
    "descricao": "All-in-one Liquid Glass theme, native titlebar sync, quota reset countdown, auto-compact context & Token/USD monitor plugin for Google Antigravity 2.0",
-   "estrelas": 255,
+   "estrelas": 257,
    "forks": 15,
    "linguagem": "JavaScript",
    "topicos": [
@@ -1675,11 +1675,48 @@
    "skills": [
     "agy-beautify"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 4,
-   "ganho_semana": null,
+   "ganho_hoje": 2,
+   "ganho_ontem": 1,
+   "ganho_semana": 26,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 9.2
+   "estrelas_por_dia": 8.9
+  },
+  {
+   "repo": "shifulegend/claude-ready",
+   "nome": "claude-ready",
+   "dono": "shifulegend",
+   "avatar": "https://avatars.githubusercontent.com/u/41514916?v=4",
+   "url": "https://github.com/shifulegend/claude-ready",
+   "descricao": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+   "estrelas": 242,
+   "forks": 25,
+   "linguagem": "Shell",
+   "topicos": [
+    "ai-agent",
+    "ai-agents",
+    "ai-coding",
+    "ai-engineering",
+    "ai-governance",
+    "ai-safety",
+    "ai-tools",
+    "claude-cod",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-code-plugins",
+    "claude-code-skill",
+    "claude-code-skills",
+    "developer-tools"
+   ],
+   "criado_em": "2026-11-28T20:31:38Z",
+   "qtd_skills": 1,
+   "skills": [
+    "claude-ready"
+   ],
+   "ganho_hoje": 60,
+   "ganho_ontem": 0,
+   "ganho_semana": 60,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 9.1
   },
   {
    "repo": "YudiG12/ganeko-skills",
@@ -1688,7 +1725,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/42354260?v=4",
    "url": "https://github.com/YudiG12/ganeko-skills",
    "descricao": "Atomic Claude Code skills I actually use: install one or all, each does one job",
-   "estrelas": 232,
+   "estrelas": 234,
    "forks": 24,
    "linguagem": "TypeScript",
    "topicos": [
@@ -1707,37 +1744,9 @@
     "spaced-repetition",
     "video-lesson"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.6
-  },
-  {
-   "repo": "MaryCache/tsuzuri",
-   "nome": "tsuzuri",
-   "dono": "MaryCache",
-   "avatar": "https://avatars.githubusercontent.com/u/224984571?v=4",
-   "url": "https://github.com/MaryCache/tsuzuri",
-   "descricao": "Claude Code・Codex・Antigravity などの AI コーディングエージェントに、執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせるスキルと閲覧アプリ",
-   "estrelas": 228,
-   "forks": 5,
-   "linguagem": "Python",
-   "topicos": [
-    "agent-skills",
-    "ai-writing",
-    "claude-code",
-    "japanese",
-    "writing"
-   ],
-   "criado_em": "2026-11-23T10:06:43Z",
-   "qtd_skills": 1,
-   "skills": [
-    "tsuzuri"
-   ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 2,
+   "ganho_ontem": 1,
+   "ganho_semana": 31,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 7.4
   },
@@ -1748,7 +1757,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/182635014?v=4",
    "url": "https://github.com/CatEacc/vps-xray-runbook",
    "descricao": "Xray v26 生产级一键脚本与底层内核调优：3x-ui v3.12 & 纯 JSON（支持 VLESS Encryption 后量子加密、AI Agent Skill 代配），含同端口多客户、住宅代理分流、48 站优选非 CF SNI 巡检、Argo 救活、WARP 解锁、自有域名 HTTPS 订阅与 Hy2 端口跳跃",
-   "estrelas": 228,
+   "estrelas": 230,
    "forks": 28,
    "linguagem": "Shell",
    "topicos": [
@@ -1778,11 +1787,39 @@
    "skills": [
     "cateacc-xray"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_hoje": 2,
+   "ganho_ontem": 1,
+   "ganho_semana": 18,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.4
+   "estrelas_por_dia": 7.2
+  },
+  {
+   "repo": "MaryCache/tsuzuri",
+   "nome": "tsuzuri",
+   "dono": "MaryCache",
+   "avatar": "https://avatars.githubusercontent.com/u/224984571?v=4",
+   "url": "https://github.com/MaryCache/tsuzuri",
+   "descricao": "Claude Code・Codex・Antigravity などの AI コーディングエージェントに、執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせるスキルと閲覧アプリ",
+   "estrelas": 228,
+   "forks": 5,
+   "linguagem": "Python",
+   "topicos": [
+    "agent-skills",
+    "ai-writing",
+    "claude-code",
+    "japanese",
+    "writing"
+   ],
+   "criado_em": "2026-11-23T10:06:43Z",
+   "qtd_skills": 1,
+   "skills": [
+    "tsuzuri"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 6,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 7.1
   },
   {
    "repo": "duwqijlk/browser-capture",
@@ -1812,9 +1849,38 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.2
+   "estrelas_por_dia": 6.9
+  },
+  {
+   "repo": "xy-tuoren/agy-family",
+   "nome": "agy-family",
+   "dono": "xy-tuoren",
+   "avatar": "https://avatars.githubusercontent.com/u/59388020?v=4",
+   "url": "https://github.com/xy-tuoren/agy-family",
+   "descricao": "Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不传隐私，支持 Cloudflare 免费部署与 Docker | Fair-use board and quota guard",
+   "estrelas": 221,
+   "forks": 46,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "antigravity",
+    "cloudflare-workers",
+    "docker",
+    "google-one",
+    "usage-dashboard",
+    "vscode-extension"
+   ],
+   "criado_em": "2026-11-29T09:55:17Z",
+   "qtd_skills": 1,
+   "skills": [
+    "agy-family"
+   ],
+   "ganho_hoje": 6,
+   "ganho_ontem": 6,
+   "ganho_semana": 62,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 8.5
   },
   {
    "repo": "matheusmongarde/central",
@@ -1823,7 +1889,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/215304812?v=4",
    "url": "https://github.com/matheusmongarde/central",
    "descricao": "Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API para o seu agente. Aberto e grátis. Roda no seu PC, VPS ou Vercel.",
-   "estrelas": 219,
+   "estrelas": 218,
    "forks": 84,
    "linguagem": "TypeScript",
    "topicos": [
@@ -1864,11 +1930,11 @@
     "preco",
     "teste-com-clientes"
    ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_hoje": -1,
+   "ganho_ontem": 2,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.7
+   "estrelas_por_dia": 7.4
   },
   {
    "repo": "AyushRajSinghParihar/weaponized-curiosity",
@@ -1895,9 +1961,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.1
+   "estrelas_por_dia": 6.9
   },
   {
    "repo": "EnesKeremAYDIN/SeniorMode",
@@ -1928,40 +1994,55 @@
    "skills": [
     "seniormode"
    ],
-   "ganho_hoje": -1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": -1,
+   "ganho_semana": -2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.8
+   "estrelas_por_dia": 7.6
   },
   {
-   "repo": "xy-tuoren/agy-family",
-   "nome": "agy-family",
-   "dono": "xy-tuoren",
-   "avatar": "https://avatars.githubusercontent.com/u/59388020?v=4",
-   "url": "https://github.com/xy-tuoren/agy-family",
-   "descricao": "Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不传隐私，支持 Cloudflare 免费部署与 Docker | Fair-use board and quota guard",
-   "estrelas": 215,
-   "forks": 43,
-   "linguagem": "JavaScript",
+   "repo": "dropshelf/dropshelf",
+   "nome": "dropshelf",
+   "dono": "dropshelf",
+   "avatar": "https://avatars.githubusercontent.com/u/349001478?v=4",
+   "url": "https://github.com/dropshelf/dropshelf",
+   "descricao": "dropshelf - one shelf for your agents' artifacts",
+   "estrelas": 213,
+   "forks": 10,
+   "linguagem": "Go",
    "topicos": [
-    "antigravity",
-    "cloudflare-workers",
-    "docker",
-    "google-one",
-    "usage-dashboard",
-    "vscode-extension"
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "ai-tools",
+    "artifacts",
+    "claude-artifacts",
+    "claude-code",
+    "codex",
+    "cursor",
+    "generative-ai",
+    "internal-tools",
+    "kubernetes",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "opencode",
+    "self-hosted",
+    "sso",
+    "static-site-hosting"
    ],
-   "criado_em": "2026-11-29T09:55:17Z",
-   "qtd_skills": 1,
+   "criado_em": "2026-11-23T00:41:54Z",
+   "qtd_skills": 2,
    "skills": [
-    "agy-family"
+    "dropshelf-cli",
+    "dropshelf"
    ],
-   "ganho_hoje": 6,
-   "ganho_ontem": 10,
-   "ganho_semana": null,
+   "ganho_hoje": 4,
+   "ganho_ontem": 3,
+   "ganho_semana": 152,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 8.6
+   "estrelas_por_dia": 6.6
   },
   {
    "repo": "AlexjComeau/marmalade",
@@ -1971,7 +2052,7 @@
    "url": "https://github.com/AlexjComeau/marmalade",
    "descricao": "Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers.",
    "estrelas": 212,
-   "forks": 94,
+   "forks": 95,
    "linguagem": "Python",
    "topicos": [
     "aeo",
@@ -2003,11 +2084,11 @@
     "ai-crawler-check",
     "ai-visibility-tracking"
    ],
-   "ganho_hoje": -1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": -1,
+   "ganho_semana": 12,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 8.6
+   "estrelas_por_dia": 8.3
   },
   {
    "repo": "uxpilot-ai/frontend-design-skill",
@@ -2037,10 +2118,10 @@
     "ui-design"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.4
+   "estrelas_por_dia": 7.2
   },
   {
    "repo": "kevin-2023-code/job-agent",
@@ -2049,8 +2130,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/160760826?v=4",
    "url": "https://github.com/kevin-2023-code/job-agent",
    "descricao": "Open-source job-search skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: score roles, tailor your résumé, fill applications up to Submit, track and prep. Uses the TrueInterview MCP.",
-   "estrelas": 211,
-   "forks": 27,
+   "estrelas": 212,
+   "forks": 28,
    "linguagem": "JavaScript",
    "topicos": [
     "agent-skills",
@@ -2085,55 +2166,11 @@
     "job-track",
     "job-run"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 19,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.6
-  },
-  {
-   "repo": "dropshelf/dropshelf",
-   "nome": "dropshelf",
-   "dono": "dropshelf",
-   "avatar": "https://avatars.githubusercontent.com/u/349001478?v=4",
-   "url": "https://github.com/dropshelf/dropshelf",
-   "descricao": "dropshelf - one shelf for your agents' artifacts",
-   "estrelas": 209,
-   "forks": 10,
-   "linguagem": "Go",
-   "topicos": [
-    "agent-skills",
-    "agentic-ai",
-    "ai-agents",
-    "ai-tools",
-    "artifacts",
-    "claude-artifacts",
-    "claude-code",
-    "codex",
-    "cursor",
-    "generative-ai",
-    "internal-tools",
-    "kubernetes",
-    "llm",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "opencode",
-    "self-hosted",
-    "sso",
-    "static-site-hosting"
-   ],
-   "criado_em": "2026-11-23T00:41:54Z",
-   "qtd_skills": 2,
-   "skills": [
-    "dropshelf-cli",
-    "dropshelf"
-   ],
-   "ganho_hoje": 3,
-   "ganho_ontem": 5,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.7
+   "estrelas_por_dia": 7.4
   },
   {
    "repo": "fan-ziqi/anymotion",
@@ -2142,7 +2179,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/62320343?v=4",
    "url": "https://github.com/fan-ziqi/anymotion",
    "descricao": "AnyMotion: Declarative whole-body trajectory optimization (AnyTO) and differentiable world-model tracking (BlinkMimic 2) across 8 robots, 489 acrobatic stunts (AnyFlip), and 15 3D parkour, apparatus & multi-body arenas (AnyTask).",
-   "estrelas": 198,
+   "estrelas": 205,
    "forks": 11,
    "linguagem": "Python",
    "topicos": [
@@ -2168,11 +2205,33 @@
    "skills": [
     "anymotion"
    ],
-   "ganho_hoje": 3,
+   "ganho_hoje": 7,
    "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_semana": 36,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 7.3
+  },
+  {
+   "repo": "Rick-newbit/memory-curator",
+   "nome": "memory-curator",
+   "dono": "Rick-newbit",
+   "avatar": "https://avatars.githubusercontent.com/u/250115736?v=4",
+   "url": "https://github.com/Rick-newbit/memory-curator",
+   "descricao": "给 AI 助手的长期记忆整理 skill — organize an AI assistant's long-term memory",
+   "estrelas": 194,
+   "forks": 26,
+   "linguagem": null,
+   "topicos": [],
+   "criado_em": "2026-11-28T13:05:52Z",
+   "qtd_skills": 1,
+   "skills": [
+    "memory-curator"
+   ],
+   "ganho_hoje": 4,
+   "ganho_ontem": 0,
+   "ganho_semana": 16,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 7.2
   },
   {
    "repo": "leostera/cargo-gc",
@@ -2181,7 +2240,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/854222?v=4",
    "url": "https://github.com/leostera/cargo-gc",
    "descricao": "Autocompactable ./target dir for cargo projects",
-   "estrelas": 191,
+   "estrelas": 193,
    "forks": 4,
    "linguagem": "Rust",
    "topicos": [
@@ -2196,33 +2255,49 @@
     "cargo-gc-release",
     "cargo-gc"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 8,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7
+   "estrelas_por_dia": 6.8
   },
   {
-   "repo": "Rick-newbit/memory-curator",
-   "nome": "memory-curator",
-   "dono": "Rick-newbit",
-   "avatar": "https://avatars.githubusercontent.com/u/250115736?v=4",
-   "url": "https://github.com/Rick-newbit/memory-curator",
-   "descricao": "给 AI 助手的长期记忆整理 skill — organize an AI assistant's long-term memory",
-   "estrelas": 190,
-   "forks": 26,
-   "linguagem": null,
-   "topicos": [],
-   "criado_em": "2026-11-28T13:05:52Z",
-   "qtd_skills": 1,
-   "skills": [
-    "memory-curator"
+   "repo": "hminhphi/kicad-pcb-workflow",
+   "nome": "kicad-pcb-workflow",
+   "dono": "hminhphi",
+   "avatar": "https://avatars.githubusercontent.com/u/91799008?v=4",
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow",
+   "descricao": "Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current check, fab export, lessons learned",
+   "estrelas": 192,
+   "forks": 13,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "kicad",
+    "mcp",
+    "opencode",
+    "pcb"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
+   "criado_em": "2026-11-28T19:15:05Z",
+   "qtd_skills": 8,
+   "skills": [
+    "kicad-mcp",
+    "pcb-current-check",
+    "pcb-design-workflow",
+    "pcb-fab-export",
+    "pcb-placement",
+    "pcb-routing",
+    "pcb-schematic",
+    "pcb-verify"
+   ],
+   "ganho_hoje": 22,
+   "ganho_ontem": 25,
+   "ganho_semana": 139,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.4
+   "estrelas_por_dia": 7.2
   },
   {
    "repo": "huangzhuzhu75-bit/game-release-guard",
@@ -2231,7 +2306,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/335940549?v=4",
    "url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
    "descricao": "Release hardening for Unity, Godot, Unreal, Cocos & GameMaker. Strip symbols, obfuscate builds, and protect game code & assets from unpacking.",
-   "estrelas": 189,
+   "estrelas": 190,
    "forks": 14,
    "linguagem": "Python",
    "topicos": [
@@ -2260,10 +2335,40 @@
     "game-release-guard"
    ],
    "ganho_hoje": 1,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_ontem": 1,
+   "ganho_semana": 7,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.5
+   "estrelas_por_dia": 6.3
+  },
+  {
+   "repo": "poliucode/antigravity-codex-mcp",
+   "nome": "antigravity-codex-mcp",
+   "dono": "poliucode",
+   "avatar": "https://avatars.githubusercontent.com/u/90364429?v=4",
+   "url": "https://github.com/poliucode/antigravity-codex-mcp",
+   "descricao": "Antigravity Model Hub — Local Codex, DeepSeek & OpenAI-compatible multi-model MCP server with Model Hub dashboard & live Task Status sidebar.",
+   "estrelas": 190,
+   "forks": 17,
+   "linguagem": "Python",
+   "topicos": [
+    "antigravity",
+    "mcp",
+    "mcp-apps",
+    "mcp-server",
+    "openai-codex",
+    "orchestrator",
+    "python"
+   ],
+   "criado_em": "2026-11-29T05:48:06Z",
+   "qtd_skills": 1,
+   "skills": [
+    "codex-orchestration"
+   ],
+   "ganho_hoje": 7,
+   "ganho_ontem": 2,
+   "ganho_semana": 23,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 7.3
   },
   {
    "repo": "swarmcns/swarmcns",
@@ -2272,7 +2377,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/368294786?v=4",
    "url": "https://github.com/swarmcns/swarmcns",
    "descricao": "SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.",
-   "estrelas": 187,
+   "estrelas": 188,
    "forks": 22,
    "linguagem": "Python",
    "topicos": [
@@ -2313,11 +2418,11 @@
     "cns-next",
     "cns-panel"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 8,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.3
+   "estrelas_por_dia": 6.1
   },
   {
    "repo": "duyunzhoudyz/dyz-plain-talk-decoder",
@@ -2337,76 +2442,31 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.2
+   "estrelas_por_dia": 6
   },
   {
-   "repo": "poliucode/antigravity-codex-mcp",
-   "nome": "antigravity-codex-mcp",
-   "dono": "poliucode",
-   "avatar": "https://avatars.githubusercontent.com/u/90364429?v=4",
-   "url": "https://github.com/poliucode/antigravity-codex-mcp",
-   "descricao": "Antigravity Model Hub — Local Codex, DeepSeek & OpenAI-compatible multi-model MCP server with Model Hub dashboard & live Task Status sidebar.",
-   "estrelas": 183,
-   "forks": 17,
-   "linguagem": "Python",
-   "topicos": [
-    "antigravity",
-    "mcp",
-    "mcp-apps",
-    "mcp-server",
-    "openai-codex",
-    "orchestrator",
-    "python"
-   ],
-   "criado_em": "2026-11-29T05:48:06Z",
-   "qtd_skills": 1,
-   "skills": [
-    "codex-orchestration"
-   ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 4,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.3
-  },
-  {
-   "repo": "shifulegend/claude-ready",
-   "nome": "claude-ready",
-   "dono": "shifulegend",
-   "avatar": "https://avatars.githubusercontent.com/u/41514916?v=4",
-   "url": "https://github.com/shifulegend/claude-ready",
-   "descricao": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+   "repo": "pengzhangzhi/Fig1-Atlas",
+   "nome": "Fig1-Atlas",
+   "dono": "pengzhangzhi",
+   "avatar": "https://avatars.githubusercontent.com/u/59241275?v=4",
+   "url": "https://github.com/pengzhangzhi/Fig1-Atlas",
+   "descricao": "Figure 1 templates from ICLR/ICML/NeurIPS 2026, searchable by what the figure argues",
    "estrelas": 182,
-   "forks": 21,
-   "linguagem": "Shell",
-   "topicos": [
-    "ai-agent",
-    "ai-agents",
-    "ai-coding",
-    "ai-engineering",
-    "ai-governance",
-    "ai-safety",
-    "ai-tools",
-    "claude-cod",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-code-plugins",
-    "claude-code-skill",
-    "claude-code-skills",
-    "developer-tools"
-   ],
-   "criado_em": "2026-11-28T20:31:38Z",
+   "forks": 5,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-27T17:03:53Z",
    "qtd_skills": 1,
    "skills": [
-    "claude-ready"
+    "Fig1-Atlas"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_hoje": 4,
+   "ganho_ontem": 4,
+   "ganho_semana": 14,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 7.1
+   "estrelas_por_dia": 6.6
   },
   {
    "repo": "RadarLabWeb3/radarlab-sdk",
@@ -2426,31 +2486,40 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.7
+   "estrelas_por_dia": 6.4
   },
   {
-   "repo": "pengzhangzhi/Fig1-Atlas",
-   "nome": "Fig1-Atlas",
-   "dono": "pengzhangzhi",
-   "avatar": "https://avatars.githubusercontent.com/u/59241275?v=4",
-   "url": "https://github.com/pengzhangzhi/Fig1-Atlas",
-   "descricao": "Figure 1 templates from ICLR/ICML/NeurIPS 2026, searchable by what the figure argues",
-   "estrelas": 178,
-   "forks": 5,
+   "repo": "Haruhi764/OmniSolidWorks-Skill",
+   "nome": "OmniSolidWorks-Skill",
+   "dono": "Haruhi764",
+   "avatar": "https://avatars.githubusercontent.com/u/287006545?v=4",
+   "url": "https://github.com/Haruhi764/OmniSolidWorks-Skill",
+   "descricao": "Evidence-driven native SolidWorks automation for parametric parts, assemblies, exploded views and engineering drawings.",
+   "estrelas": 179,
+   "forks": 27,
    "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-27T17:03:53Z",
+   "topicos": [
+    "agent-skills",
+    "cad-automation",
+    "codex",
+    "engineering",
+    "evidence-driven",
+    "mechanical-design",
+    "parametric-modeling",
+    "solidworks"
+   ],
+   "criado_em": "2026-11-27T14:22:36Z",
    "qtd_skills": 1,
    "skills": [
-    "Fig1-Atlas"
+    "OmniSolidWorks-Skill"
    ],
-   "ganho_hoje": 4,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 22,
+   "ganho_ontem": 0,
+   "ganho_semana": 34,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.7
+   "estrelas_por_dia": 6.4
   },
   {
    "repo": "SakanaAI/AutoSim",
@@ -2481,9 +2550,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 8,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.8
+   "estrelas_por_dia": 5.6
   },
   {
    "repo": "wc4440222/google-ai-offer-subscription",
@@ -2501,49 +2570,11 @@
    "skills": [
     "google-ai-offer-subscription"
    ],
-   "ganho_hoje": 2,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 2,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.5
-  },
-  {
-   "repo": "hminhphi/kicad-pcb-workflow",
-   "nome": "kicad-pcb-workflow",
-   "dono": "hminhphi",
-   "avatar": "https://avatars.githubusercontent.com/u/91799008?v=4",
-   "url": "https://github.com/hminhphi/kicad-pcb-workflow",
-   "descricao": "Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current check, fab export, lessons learned",
-   "estrelas": 170,
-   "forks": 10,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "agent-skills",
-    "antigravity",
-    "claude-code",
-    "codex",
-    "kicad",
-    "mcp",
-    "opencode",
-    "pcb"
-   ],
-   "criado_em": "2026-11-28T19:15:05Z",
-   "qtd_skills": 8,
-   "skills": [
-    "kicad-mcp",
-    "pcb-current-check",
-    "pcb-design-workflow",
-    "pcb-fab-export",
-    "pcb-placement",
-    "pcb-routing",
-    "pcb-schematic",
-    "pcb-verify"
-   ],
-   "ganho_hoje": 25,
-   "ganho_ontem": 64,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.6
+   "estrelas_por_dia": 5.3
   },
   {
    "repo": "duzhenxun/pop-agent",
@@ -2552,7 +2583,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/4089622?v=4",
    "url": "https://github.com/duzhenxun/pop-agent",
    "descricao": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
-   "estrelas": 168,
+   "estrelas": 169,
    "forks": 2,
    "linguagem": "TypeScript",
    "topicos": [
@@ -2574,11 +2605,11 @@
    "skills": [
     "agent-computer"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.5
+   "estrelas_por_dia": 5.3
   },
   {
    "repo": "Firmable/firmable-mcp-gtm-skills",
@@ -2587,7 +2618,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/117709565?v=4",
    "url": "https://github.com/Firmable/firmable-mcp-gtm-skills",
    "descricao": "22 GTM skills for Claude Code and other MCP clients, built on the Firmable MCP: account briefs, lookalikes, CRM checks, market sizing.",
-   "estrelas": 168,
+   "estrelas": 169,
    "forks": 7,
    "linguagem": "JavaScript",
    "topicos": [
@@ -2616,11 +2647,11 @@
     "icp-drift-detector",
     "signal-agent-explainer"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.6
+   "estrelas_por_dia": 5.4
   },
   {
    "repo": "Rain-dust/paper-vinyl",
@@ -2629,7 +2660,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/266304033?v=4",
    "url": "https://github.com/Rain-dust/paper-vinyl",
    "descricao": "唱片折纸 · A renderable Agent Skill for stylus-triggered paper dioramas, dual-track cues, and Blender shorts.",
-   "estrelas": 166,
+   "estrelas": 167,
    "forks": 19,
    "linguagem": "Python",
    "topicos": [
@@ -2647,10 +2678,10 @@
     "paper-vinyl"
    ],
    "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_ontem": 1,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.1
+   "estrelas_por_dia": 5.9
   },
   {
    "repo": "oxc-project/oxc-factory",
@@ -2676,9 +2707,31 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.1
+   "estrelas_por_dia": 5.8
+  },
+  {
+   "repo": "ertembiyik/xcslot",
+   "nome": "xcslot",
+   "dono": "ertembiyik",
+   "avatar": "https://avatars.githubusercontent.com/u/68795118?v=4",
+   "url": "https://github.com/ertembiyik/xcslot",
+   "descricao": "Warm Xcode build slots for parallel coding agents",
+   "estrelas": 165,
+   "forks": 9,
+   "linguagem": "TypeScript",
+   "topicos": [],
+   "criado_em": "2026-11-23T14:14:33Z",
+   "qtd_skills": 1,
+   "skills": [
+    "xcslot"
+   ],
+   "ganho_hoje": 3,
+   "ganho_ontem": 0,
+   "ganho_semana": 7,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 5.2
   },
   {
    "repo": "cbeeswax/karkhana",
@@ -2705,261 +2758,11 @@
    "skills": [
     "factory"
    ],
-   "ganho_hoje": 1,
+   "ganho_hoje": 0,
    "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.4
-  },
-  {
-   "repo": "ertembiyik/xcslot",
-   "nome": "xcslot",
-   "dono": "ertembiyik",
-   "avatar": "https://avatars.githubusercontent.com/u/68795118?v=4",
-   "url": "https://github.com/ertembiyik/xcslot",
-   "descricao": "Warm Xcode build slots for parallel coding agents",
-   "estrelas": 162,
-   "forks": 9,
-   "linguagem": "TypeScript",
-   "topicos": [],
-   "criado_em": "2026-11-23T14:14:33Z",
-   "qtd_skills": 1,
-   "skills": [
-    "xcslot"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.3
-  },
-  {
-   "repo": "sqwishai/ippon",
-   "nome": "ippon",
-   "dono": "sqwishai",
-   "avatar": "https://avatars.githubusercontent.com/u/239772812?v=4",
-   "url": "https://github.com/sqwishai/ippon",
-   "descricao": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
-   "estrelas": 161,
-   "forks": 11,
-   "linguagem": "Python",
-   "topicos": [
-    "ai-agents",
-    "apple-silicon",
-    "claude-code",
-    "decision-models",
-    "gguf",
-    "inference",
-    "jev",
-    "jev-compatible",
-    "llm",
-    "local-ai",
-    "local-inference",
-    "macos",
-    "mcp",
-    "metal",
-    "mlx",
-    "multimodal",
-    "python",
-    "rust",
-    "systemone"
-   ],
-   "criado_em": "2026-11-24T22:18:56Z",
-   "qtd_skills": 1,
-   "skills": [
-    "ippon"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.5
-  },
-  {
-   "repo": "narmi924/slipwing",
-   "nome": "slipwing",
-   "dono": "narmi924",
-   "avatar": "https://avatars.githubusercontent.com/u/183707051?v=4",
-   "url": "https://github.com/narmi924/slipwing",
-   "descricao": "Let any AI agent work in your Windows apps and browser in the background. A Windows build of agent-desktop and agent-browser.",
-   "estrelas": 161,
-   "forks": 17,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "agent-skills",
-    "ai-agents",
-    "browser-automation",
-    "computer-use",
-    "desktop-automation",
-    "mcp",
-    "ui-automation",
-    "windows"
-   ],
-   "criado_em": "2026-11-23T15:23:38Z",
-   "qtd_skills": 1,
-   "skills": [
-    "slipwing"
-   ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_semana": 7,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 5.2
-  },
-  {
-   "repo": "Allencake/mit-trader-skill",
-   "nome": "mit-trader-skill",
-   "dono": "Allencake",
-   "avatar": "https://avatars.githubusercontent.com/u/181063703?v=4",
-   "url": "https://github.com/Allencake/mit-trader-skill",
-   "descricao": "把 MIT 18.S096 公开课里的量化方法做成 Claude skill：回测三关 + GARCH 止损 + Kelly 仓位 + VaR，默认模拟账本",
-   "estrelas": 159,
-   "forks": 50,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-24T03:13:53Z",
-   "qtd_skills": 1,
-   "skills": [
-    "mit-trader-skill"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.3
-  },
-  {
-   "repo": "skillland-io/skills",
-   "nome": "skills",
-   "dono": "skillland-io",
-   "avatar": "https://avatars.githubusercontent.com/u/359089433?v=4",
-   "url": "https://github.com/skillland-io/skills",
-   "descricao": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
-   "estrelas": 158,
-   "forks": 5,
-   "linguagem": null,
-   "topicos": [
-    "agent-skills",
-    "ai-agents",
-    "claude-code",
-    "claude-skills",
-    "codex",
-    "cursor",
-    "skill-md",
-    "skills"
-   ],
-   "criado_em": "2026-11-25T18:26:37Z",
-   "qtd_skills": 3,
-   "skills": [
-    "skillland-build",
-    "skillland-fix",
-    "skillland-validate"
-   ],
-   "ganho_hoje": -1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.5
-  },
-  {
-   "repo": "Haruhi764/OmniSolidWorks-Skill",
-   "nome": "OmniSolidWorks-Skill",
-   "dono": "Haruhi764",
-   "avatar": "https://avatars.githubusercontent.com/u/287006545?v=4",
-   "url": "https://github.com/Haruhi764/OmniSolidWorks-Skill",
-   "descricao": "Evidence-driven native SolidWorks automation for parametric parts, assemblies, exploded views and engineering drawings.",
-   "estrelas": 157,
-   "forks": 25,
-   "linguagem": "Python",
-   "topicos": [
-    "agent-skills",
-    "cad-automation",
-    "codex",
-    "engineering",
-    "evidence-driven",
-    "mechanical-design",
-    "parametric-modeling",
-    "solidworks"
-   ],
-   "criado_em": "2026-11-27T14:22:36Z",
-   "qtd_skills": 1,
-   "skills": [
-    "OmniSolidWorks-Skill"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.9
-  },
-  {
-   "repo": "JAY201368/codex-castor",
-   "nome": "codex-castor",
-   "dono": "JAY201368",
-   "avatar": "https://avatars.githubusercontent.com/u/141742776?v=4",
-   "url": "https://github.com/JAY201368/codex-castor",
-   "descricao": "Gemini talks human. Codex shuts up and ships. Zero tokens spent waiting. Zero-dep async MCP server, live Monitor app & skill for Antigravity + Codex CLI.",
-   "estrelas": 157,
-   "forks": 8,
-   "linguagem": "Python",
-   "topicos": [
-    "ai-agents",
-    "ai-coding",
-    "antigravity",
-    "codex",
-    "codex-cli",
-    "coding-agent",
-    "developer-tools",
-    "gemini",
-    "git-worktree",
-    "llm-agents",
-    "mcp",
-    "mcp-app",
-    "mcp-server",
-    "multi-agent",
-    "openai-codex",
-    "python"
-   ],
-   "criado_em": "2026-11-24T17:51:48Z",
-   "qtd_skills": 1,
-   "skills": [
-    "codex-orchestrator"
-   ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.3
-  },
-  {
-   "repo": "Wangtielong/cad-to-3d",
-   "nome": "cad-to-3d",
-   "dono": "Wangtielong",
-   "avatar": "https://avatars.githubusercontent.com/u/264541689?v=4",
-   "url": "https://github.com/Wangtielong/cad-to-3d",
-   "descricao": "CAD 平面图直出可交互 3D 建筑白模的 AI Agent Skill（支持平层 / 跃层 / 别墅 · 浏览器直开 · 原图 1:1 核对 · 自动截图验收）",
-   "estrelas": 157,
-   "forks": 23,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "3d-model",
-    "ai-agent",
-    "architecture",
-    "cad",
-    "claude-skill",
-    "interior-design",
-    "threejs"
-   ],
-   "criado_em": "2026-11-28T16:40:24Z",
-   "qtd_skills": 1,
-   "skills": [
-    "cad-to-3d"
-   ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 7,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 6.1
   },
   {
    "repo": "trailhq/coffeehouse",
@@ -2968,7 +2771,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/320742148?v=4",
    "url": "https://github.com/trailhq/coffeehouse",
    "descricao": "Like Slack or Discord, but inside your coding agents. Your Claude asks your teammate's Claude directly, in an end-to-end encrypted room.",
-   "estrelas": 156,
+   "estrelas": 163,
    "forks": 8,
    "linguagem": "JavaScript",
    "topicos": [
@@ -2997,11 +2800,208 @@
     "invite",
     "invites"
    ],
-   "ganho_hoje": 3,
-   "ganho_ontem": 11,
-   "ganho_semana": null,
+   "ganho_hoje": 7,
+   "ganho_ontem": 3,
+   "ganho_semana": 60,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 5.2
+  },
+  {
+   "repo": "sqwishai/ippon",
+   "nome": "ippon",
+   "dono": "sqwishai",
+   "avatar": "https://avatars.githubusercontent.com/u/239772812?v=4",
+   "url": "https://github.com/sqwishai/ippon",
+   "descricao": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
+   "estrelas": 162,
+   "forks": 11,
+   "linguagem": "Python",
+   "topicos": [
+    "ai-agents",
+    "apple-silicon",
+    "claude-code",
+    "decision-models",
+    "gguf",
+    "inference",
+    "jev",
+    "jev-compatible",
+    "llm",
+    "local-ai",
+    "local-inference",
+    "macos",
+    "mcp",
+    "metal",
+    "mlx",
+    "multimodal",
+    "python",
+    "rust",
+    "systemone"
+   ],
+   "criado_em": "2026-11-24T22:18:56Z",
+   "qtd_skills": 1,
+   "skills": [
+    "ippon"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 10,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 5.3
+  },
+  {
+   "repo": "narmi924/slipwing",
+   "nome": "slipwing",
+   "dono": "narmi924",
+   "avatar": "https://avatars.githubusercontent.com/u/183707051?v=4",
+   "url": "https://github.com/narmi924/slipwing",
+   "descricao": "Let any AI agent work in your Windows apps and browser in the background. A Windows build of agent-desktop and agent-browser.",
+   "estrelas": 162,
+   "forks": 17,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "agent-skills",
+    "ai-agents",
+    "browser-automation",
+    "computer-use",
+    "desktop-automation",
+    "mcp",
+    "ui-automation",
+    "windows"
+   ],
+   "criado_em": "2026-11-23T15:23:38Z",
+   "qtd_skills": 1,
+   "skills": [
+    "slipwing"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 1,
+   "ganho_semana": 13,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 5.1
+  },
+  {
+   "repo": "Allencake/mit-trader-skill",
+   "nome": "mit-trader-skill",
+   "dono": "Allencake",
+   "avatar": "https://avatars.githubusercontent.com/u/181063703?v=4",
+   "url": "https://github.com/Allencake/mit-trader-skill",
+   "descricao": "把 MIT 18.S096 公开课里的量化方法做成 Claude skill：回测三关 + GARCH 止损 + Kelly 仓位 + VaR，默认模拟账本",
+   "estrelas": 159,
+   "forks": 50,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-24T03:13:53Z",
+   "qtd_skills": 1,
+   "skills": [
+    "mit-trader-skill"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 0,
+   "ganho_semana": 0,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 5.1
+  },
+  {
+   "repo": "JAY201368/codex-castor",
+   "nome": "codex-castor",
+   "dono": "JAY201368",
+   "avatar": "https://avatars.githubusercontent.com/u/141742776?v=4",
+   "url": "https://github.com/JAY201368/codex-castor",
+   "descricao": "Gemini talks human. Codex shuts up and ships. Zero tokens spent waiting. Zero-dep async MCP server, live Monitor app & skill for Antigravity + Codex CLI.",
+   "estrelas": 159,
+   "forks": 9,
+   "linguagem": "Python",
+   "topicos": [
+    "ai-agents",
+    "ai-coding",
+    "antigravity",
+    "codex",
+    "codex-cli",
+    "coding-agent",
+    "developer-tools",
+    "gemini",
+    "git-worktree",
+    "llm-agents",
+    "mcp",
+    "mcp-app",
+    "mcp-server",
+    "multi-agent",
+    "openai-codex",
+    "python"
+   ],
+   "criado_em": "2026-11-24T17:51:48Z",
+   "qtd_skills": 1,
+   "skills": [
+    "codex-orchestrator"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 1,
+   "ganho_semana": 14,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 5.2
+  },
+  {
+   "repo": "Wangtielong/cad-to-3d",
+   "nome": "cad-to-3d",
+   "dono": "Wangtielong",
+   "avatar": "https://avatars.githubusercontent.com/u/264541689?v=4",
+   "url": "https://github.com/Wangtielong/cad-to-3d",
+   "descricao": "CAD 平面图直出可交互 3D 建筑白模的 AI Agent Skill（支持平层 / 跃层 / 别墅 · 浏览器直开 · 原图 1:1 核对 · 自动截图验收）",
+   "estrelas": 159,
+   "forks": 23,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "3d-model",
+    "ai-agent",
+    "architecture",
+    "cad",
+    "claude-skill",
+    "interior-design",
+    "threejs"
+   ],
+   "criado_em": "2026-11-28T16:40:24Z",
+   "qtd_skills": 1,
+   "skills": [
+    "cad-to-3d"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 2,
+   "ganho_semana": 24,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 6
+  },
+  {
+   "repo": "skillland-io/skills",
+   "nome": "skills",
+   "dono": "skillland-io",
+   "avatar": "https://avatars.githubusercontent.com/u/359089433?v=4",
+   "url": "https://github.com/skillland-io/skills",
+   "descricao": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
+   "estrelas": 158,
+   "forks": 5,
+   "linguagem": null,
+   "topicos": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "skill-md",
+    "skills"
+   ],
+   "criado_em": "2026-11-25T18:26:37Z",
+   "qtd_skills": 3,
+   "skills": [
+    "skillland-build",
+    "skillland-fix",
+    "skillland-validate"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": -1,
+   "ganho_semana": -2,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 5.3
   },
   {
    "repo": "HimanshuMohanty-Git24/visvarupa",
@@ -3010,8 +3010,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/94133298?v=4",
    "url": "https://github.com/HimanshuMohanty-Git24/visvarupa",
    "descricao": "A living, open-source knowledge graph of the Sacred Texts that grows with every text you add. Nine so far: the Vedas, Upaniṣads, Bhagavad Gītā, Mahābhārata, Rāmāyaṇa, Kashmir Śaivism, Aṣṭāvakra Gītā, Devī Māhātmya and Yoga Sūtras. Every connection cites its Sanskrit verse. Explore it in 3D, add the next text, or connect your AI through MCP.",
-   "estrelas": 150,
-   "forks": 62,
+   "estrelas": 151,
+   "forks": 63,
    "linguagem": "TypeScript",
    "topicos": [
     "ashtavakra-gita",
@@ -3040,11 +3040,33 @@
    "skills": [
     "add-sacred-text"
    ],
-   "ganho_hoje": 5,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 5,
+   "ganho_semana": 16,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.1
+   "estrelas_por_dia": 4.9
+  },
+  {
+   "repo": "Logiaweb/limora-unslop",
+   "nome": "limora-unslop",
+   "dono": "Logiaweb",
+   "avatar": "https://avatars.githubusercontent.com/u/117374349?v=4",
+   "url": "https://github.com/Logiaweb/limora-unslop",
+   "descricao": "Free Claude skill: unslop your project with its own icons and banner drawn by Limora AI, plus a shareable before/after video.",
+   "estrelas": 151,
+   "forks": 7,
+   "linguagem": "JavaScript",
+   "topicos": [],
+   "criado_em": "2026-11-25T06:03:03Z",
+   "qtd_skills": 1,
+   "skills": [
+    "limora-unslop"
+   ],
+   "ganho_hoje": 4,
+   "ganho_ontem": 0,
+   "ganho_semana": 6,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 5
   },
   {
    "repo": "project-oxreact/oxreact",
@@ -3084,32 +3106,10 @@
     "oxreact-migrate"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.4
-  },
-  {
-   "repo": "Logiaweb/limora-unslop",
-   "nome": "limora-unslop",
-   "dono": "Logiaweb",
-   "avatar": "https://avatars.githubusercontent.com/u/117374349?v=4",
-   "url": "https://github.com/Logiaweb/limora-unslop",
-   "descricao": "Free Claude skill: unslop your project with its own icons and banner drawn by Limora AI, plus a shareable before/after video.",
-   "estrelas": 147,
-   "forks": 6,
-   "linguagem": "JavaScript",
-   "topicos": [],
-   "criado_em": "2026-11-25T06:03:03Z",
-   "qtd_skills": 1,
-   "skills": [
-    "limora-unslop"
-   ],
-   "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5
+   "estrelas_por_dia": 5.2
   },
   {
    "repo": "Lyl101010/antigravity-codex-monitor",
@@ -3118,8 +3118,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/268101488?v=4",
    "url": "https://github.com/Lyl101010/antigravity-codex-monitor",
    "descricao": "Native MCP App side panel for Antigravity: dispatch, steer & monitor Codex CLI / DSH concurrently (zero CDP)",
-   "estrelas": 143,
-   "forks": 12,
+   "estrelas": 146,
+   "forks": 13,
    "linguagem": "Python",
    "topicos": [
     "ai-agents",
@@ -3140,9 +3140,9 @@
     "codex-worker",
     "monitor-dispatch"
    ],
-   "ganho_hoje": -1,
-   "ganho_ontem": 4,
-   "ganho_semana": null,
+   "ganho_hoje": 3,
+   "ganho_ontem": -1,
+   "ganho_semana": 10,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 5.1
   },
@@ -3170,9 +3170,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5
+   "estrelas_por_dia": 4.8
   },
   {
    "repo": "gracelungu/cosprite",
@@ -3203,10 +3203,10 @@
     "vector-trace"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.5
+   "estrelas_por_dia": 5.3
   },
   {
    "repo": "francosae/maneki-vfx",
@@ -3238,10 +3238,32 @@
     "maneki-vfx"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 7,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.4
+   "estrelas_por_dia": 5.2
+  },
+  {
+   "repo": "li-2132/zhuzhu-ppt-skill",
+   "nome": "zhuzhu-ppt-skill",
+   "dono": "li-2132",
+   "avatar": "https://avatars.githubusercontent.com/u/60682098?v=4",
+   "url": "https://github.com/li-2132/zhuzhu-ppt-skill",
+   "descricao": "Minimalist pure-white academic seminar PPT builder skill (300-DPI paper figure cropping, white-bg diagram generation, native python-pptx tables, de-AI style & visual verification)",
+   "estrelas": 136,
+   "forks": 3,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-26T06:34:41Z",
+   "qtd_skills": 1,
+   "skills": [
+    "zhuzhu-ppt-skill"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 24,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 4.7
   },
   {
    "repo": "zxfccmm4/tamio",
@@ -3260,10 +3282,10 @@
     "tamio"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.5
+   "estrelas_por_dia": 4.4
   },
   {
    "repo": "rootfaiyaz/argus",
@@ -3272,7 +3294,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/97887135?v=4",
    "url": "https://github.com/rootfaiyaz/argus",
    "descricao": "A harness developed around inkling-2-mini for pentesting purpose",
-   "estrelas": 134,
+   "estrelas": 135,
    "forks": 35,
    "linguagem": "Python",
    "topicos": [],
@@ -3283,33 +3305,11 @@
     "commit",
     "web-recon"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 5,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 5.1
-  },
-  {
-   "repo": "li-2132/zhuzhu-ppt-skill",
-   "nome": "zhuzhu-ppt-skill",
-   "dono": "li-2132",
-   "avatar": "https://avatars.githubusercontent.com/u/60682098?v=4",
-   "url": "https://github.com/li-2132/zhuzhu-ppt-skill",
-   "descricao": "Minimalist pure-white academic seminar PPT builder skill (300-DPI paper figure cropping, white-bg diagram generation, native python-pptx tables, de-AI style & visual verification)",
-   "estrelas": 134,
-   "forks": 3,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-26T06:34:41Z",
-   "qtd_skills": 1,
-   "skills": [
-    "zhuzhu-ppt-skill"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.8
+   "estrelas_por_dia": 5
   },
   {
    "repo": "FACK-ANTHROPEEC/Tavern-In-AGY",
@@ -3318,8 +3318,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/302725614?v=4",
    "url": "https://github.com/FACK-ANTHROPEEC/Tavern-In-AGY",
    "descricao": "Role Play in the Antigravity.   —  Full SillyTavern card support with MVU, WorldInfo (EJS in QuickJS WASM sandbox), and floor UI.",
-   "estrelas": 129,
-   "forks": 18,
+   "estrelas": 133,
+   "forks": 19,
    "linguagem": "TypeScript",
    "topicos": [
     "agent",
@@ -3339,9 +3339,9 @@
    "skills": [
     "rp"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_hoje": 4,
+   "ganho_ontem": 1,
+   "ganho_semana": 29,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 4.7
   },
@@ -3363,9 +3363,41 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.6
+   "estrelas_por_dia": 4.4
+  },
+  {
+   "repo": "yuhaojie217/antigravity-community-kit",
+   "nome": "antigravity-community-kit",
+   "dono": "yuhaojie217",
+   "avatar": "https://avatars.githubusercontent.com/u/359001444?v=4",
+   "url": "https://github.com/yuhaojie217/antigravity-community-kit",
+   "descricao": "Google Antigravity 桌面端界面优化与插件参考套件：三套严格隔离皮肤(Google/Claude/Default亮暗双模)、实时工作微进度搭子、全量增量汉化、512K上下文与官方配额监控插件(gemini-pulse)及无损app.asar注入器 | Community UI, i18n, live progress companion & quota monitor kit for Antigravity",
+   "estrelas": 126,
+   "forks": 6,
+   "linguagem": "HTML",
+   "topicos": [
+    "antigravity",
+    "chinese",
+    "context-window",
+    "electron",
+    "google-antigravity",
+    "i18n",
+    "plugin",
+    "quota-monitor",
+    "theme"
+   ],
+   "criado_em": "2026-11-25T06:29:57Z",
+   "qtd_skills": 1,
+   "skills": [
+    "theme-switcher"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 14,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 4.2
   },
   {
    "repo": "matheusmongarde/skill-prospeccao",
@@ -3400,41 +3432,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.2
-  },
-  {
-   "repo": "yuhaojie217/antigravity-community-kit",
-   "nome": "antigravity-community-kit",
-   "dono": "yuhaojie217",
-   "avatar": "https://avatars.githubusercontent.com/u/359001444?v=4",
-   "url": "https://github.com/yuhaojie217/antigravity-community-kit",
-   "descricao": "Google Antigravity 桌面端界面优化与插件参考套件：三套严格隔离皮肤(Google/Claude/Default亮暗双模)、实时工作微进度搭子、全量增量汉化、512K上下文与官方配额监控插件(gemini-pulse)及无损app.asar注入器 | Community UI, i18n, live progress companion & quota monitor kit for Antigravity",
-   "estrelas": 124,
-   "forks": 6,
-   "linguagem": "HTML",
-   "topicos": [
-    "antigravity",
-    "chinese",
-    "context-window",
-    "electron",
-    "google-antigravity",
-    "i18n",
-    "plugin",
-    "quota-monitor",
-    "theme"
-   ],
-   "criado_em": "2026-11-25T06:29:57Z",
-   "qtd_skills": 1,
-   "skills": [
-    "theme-switcher"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.3
+   "estrelas_por_dia": 4.1
   },
   {
    "repo": "op7418/guizang-magi2-skill",
@@ -3443,7 +3443,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/13505770?v=4",
    "url": "https://github.com/op7418/guizang-magi2-skill",
    "descricao": "歸藏 MAGI-2 Skill：打通 Video to Code（视频转一镜到底交互网页）与 Code to Video（代码动作预演控制 AI 视频）的 Agent Skill，内置 MAGI-2 提示词优化与 LibTV MCP 修复。AI Agent Skill for Antigravity, Claude Code & Codex.",
-   "estrelas": 122,
+   "estrelas": 123,
    "forks": 6,
    "linguagem": "Python",
    "topicos": [
@@ -3473,104 +3473,11 @@
    "skills": [
     "guizang-magi2-skill"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.2
-  },
-  {
-   "repo": "uxpilot-ai/user-interview-skill",
-   "nome": "user-interview-skill",
-   "dono": "uxpilot-ai",
-   "avatar": "https://avatars.githubusercontent.com/u/216700024?v=4",
-   "url": "https://github.com/uxpilot-ai/user-interview-skill",
-   "descricao": "Free agent skill that writes neutral 1:1 user interview guides for Claude Code, Codex and Cursor",
-   "estrelas": 121,
-   "forks": 6,
-   "linguagem": null,
-   "topicos": [],
-   "criado_em": "2026-11-23T17:35:42Z",
-   "qtd_skills": 1,
-   "skills": [
-    "user-interview-guide"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.9
-  },
-  {
-   "repo": "OrenFang/orencut",
-   "nome": "orencut",
-   "dono": "OrenFang",
-   "avatar": "https://avatars.githubusercontent.com/u/262998230?v=4",
-   "url": "https://github.com/OrenFang/orencut",
-   "descricao": "OrenCut · 33 可编辑的静音 Remotion 动效组件，附可视化预览和 Agent Skill。",
-   "estrelas": 117,
-   "forks": 29,
-   "linguagem": "TypeScript",
-   "topicos": [
-    "agent-skills",
-    "remotion"
-   ],
-   "criado_em": "2026-11-25T08:58:22Z",
-   "qtd_skills": 1,
-   "skills": [
-    "orencut"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4
-  },
-  {
-   "repo": "Krittof/gemini-web-bridge-cli",
-   "nome": "gemini-web-bridge-cli",
-   "dono": "Krittof",
-   "avatar": "https://avatars.githubusercontent.com/u/329958185?v=4",
-   "url": "https://github.com/Krittof/gemini-web-bridge-cli",
-   "descricao": "Turn your Gemini Web subscription into a modern zero-API-cost local terminal CLI with Task mode, Thinking trajectory, invisible background browser & pluggable MCP Connectors.",
-   "estrelas": 117,
-   "forks": 20,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-28T09:21:28Z",
-   "qtd_skills": 3,
-   "skills": [
-    "gemini-web-assistant",
-    "agy-workstyle",
-    "web-search-and-fetch"
-   ],
    "ganho_hoje": 1,
-   "ganho_ontem": 4,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.5
-  },
-  {
-   "repo": "ZedPL/make-no-mistakes",
-   "nome": "make-no-mistakes",
-   "dono": "ZedPL",
-   "avatar": "https://avatars.githubusercontent.com/u/347747367?v=4",
-   "url": "https://github.com/ZedPL/make-no-mistakes",
-   "descricao": "",
-   "estrelas": 116,
-   "forks": 18,
-   "linguagem": "Rust",
-   "topicos": [],
-   "criado_em": "2026-11-29T17:19:54Z",
-   "qtd_skills": 1,
-   "skills": [
-    "make-no-mistakes"
-   ],
-   "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.7
+   "estrelas_por_dia": 4.1
   },
   {
    "repo": "TriptoAfsin/plugged",
@@ -3579,7 +3486,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/10533912?v=4",
    "url": "https://github.com/TriptoAfsin/plugged",
    "descricao": "See what's plugged into your computer, how it's connected, and whether it runs at full speed. A fast, native hardware inspector in Rust + GPUI: USB, PCIe, NVMe, RAM, Bluetooth, displays.",
-   "estrelas": 114,
+   "estrelas": 123,
    "forks": 2,
    "linguagem": "Rust",
    "topicos": [
@@ -3609,11 +3516,159 @@
    "skills": [
     "skill"
    ],
+   "ganho_hoje": 9,
+   "ganho_ontem": 0,
+   "ganho_semana": 15,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 4.4
+  },
+  {
+   "repo": "uxpilot-ai/user-interview-skill",
+   "nome": "user-interview-skill",
+   "dono": "uxpilot-ai",
+   "avatar": "https://avatars.githubusercontent.com/u/216700024?v=4",
+   "url": "https://github.com/uxpilot-ai/user-interview-skill",
+   "descricao": "Free agent skill that writes neutral 1:1 user interview guides for Claude Code, Codex and Cursor",
+   "estrelas": 121,
+   "forks": 6,
+   "linguagem": null,
+   "topicos": [],
+   "criado_em": "2026-11-23T17:35:42Z",
+   "qtd_skills": 1,
+   "skills": [
+    "user-interview-guide"
+   ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.2
+   "estrelas_por_dia": 3.8
+  },
+  {
+   "repo": "qianqiucn/Chiakis-video-skill",
+   "nome": "Chiakis-video-skill",
+   "dono": "qianqiucn",
+   "avatar": "https://avatars.githubusercontent.com/u/66260842?v=4",
+   "url": "https://github.com/qianqiucn/Chiakis-video-skill",
+   "descricao": "让 AI Agent 做动效视频的技能：2D + three.js 3D，逐帧渲染成 MP4，在剪辑台里审片批注。A skill that lets your AI agent make motion-graphics video: 2D and three.js 3D, rendered frame by frame to MP4, reviewed in the Studio.",
+   "estrelas": 120,
+   "forks": 8,
+   "linguagem": "JavaScript",
+   "topicos": [],
+   "criado_em": "2026-11-23T18:34:21Z",
+   "qtd_skills": 2,
+   "skills": [
+    "Chiakis-video-skill",
+    "chiaki"
+   ],
+   "ganho_hoje": 8,
+   "ganho_ontem": 6,
+   "ganho_semana": 61,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 3.8
+  },
+  {
+   "repo": "OrenFang/orencut",
+   "nome": "orencut",
+   "dono": "OrenFang",
+   "avatar": "https://avatars.githubusercontent.com/u/262998230?v=4",
+   "url": "https://github.com/OrenFang/orencut",
+   "descricao": "OrenCut · 33 可编辑的静音 Remotion 动效组件，附可视化预览和 Agent Skill。",
+   "estrelas": 119,
+   "forks": 30,
+   "linguagem": "TypeScript",
+   "topicos": [
+    "agent-skills",
+    "remotion"
+   ],
+   "criado_em": "2026-11-25T08:58:22Z",
+   "qtd_skills": 1,
+   "skills": [
+    "orencut"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 15,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 4
+  },
+  {
+   "repo": "Krittof/gemini-web-bridge-cli",
+   "nome": "gemini-web-bridge-cli",
+   "dono": "Krittof",
+   "avatar": "https://avatars.githubusercontent.com/u/329958185?v=4",
+   "url": "https://github.com/Krittof/gemini-web-bridge-cli",
+   "descricao": "Turn your Gemini Web subscription into a modern zero-API-cost local terminal CLI with Task mode, Thinking trajectory, invisible background browser & pluggable MCP Connectors.",
+   "estrelas": 117,
+   "forks": 20,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-28T09:21:28Z",
+   "qtd_skills": 3,
+   "skills": [
+    "gemini-web-assistant",
+    "agy-workstyle",
+    "web-search-and-fetch"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 6,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 4.3
+  },
+  {
+   "repo": "LeisureLake/agy-hakimipara",
+   "nome": "agy-hakimipara",
+   "dono": "LeisureLake",
+   "avatar": "https://avatars.githubusercontent.com/u/37616626?v=4",
+   "url": "https://github.com/LeisureLake/agy-hakimipara",
+   "descricao": "🐾 AGY哈基米控制台 · HAKIMI☆PARA — 在 Google Antigravity 客户端免 CLI 养一只会看图、斗图、画图、潜水的哈基米伙伴（标准 OneBot v11 插件）",
+   "estrelas": 117,
+   "forks": 18,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "antigravity",
+    "antigravity-plugin",
+    "mcp",
+    "napcat",
+    "onebot",
+    "onebot-v11",
+    "openqq",
+    "qq-bot"
+   ],
+   "criado_em": "2026-11-28T06:26:22Z",
+   "qtd_skills": 2,
+   "skills": [
+    "hakimipara",
+    "soul-card-studio"
+   ],
+   "ganho_hoje": 7,
+   "ganho_ontem": 2,
+   "ganho_semana": 26,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 4.3
+  },
+  {
+   "repo": "ZedPL/make-no-mistakes",
+   "nome": "make-no-mistakes",
+   "dono": "ZedPL",
+   "avatar": "https://avatars.githubusercontent.com/u/347747367?v=4",
+   "url": "https://github.com/ZedPL/make-no-mistakes",
+   "descricao": "",
+   "estrelas": 116,
+   "forks": 18,
+   "linguagem": "Rust",
+   "topicos": [],
+   "criado_em": "2026-11-29T17:19:54Z",
+   "qtd_skills": 1,
+   "skills": [
+    "make-no-mistakes"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 0,
+   "ganho_semana": 0,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 4.5
   },
   {
    "repo": "SerenaMugua/news-documentary-video-skill",
@@ -3622,7 +3677,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/338442853?v=4",
    "url": "https://github.com/SerenaMugua/news-documentary-video-skill",
    "descricao": "End-to-end news documentary code video Skill for AI Coding Agents (Antigravity / Claude Code / Codex) — A/B-roll, vintage newspaper cutouts, data charts & QA checklist",
-   "estrelas": 114,
+   "estrelas": 116,
    "forks": 19,
    "linguagem": "Python",
    "topicos": [],
@@ -3631,11 +3686,11 @@
    "skills": [
     "news-documentary-video"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 8,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.8
+   "estrelas_por_dia": 3.7
   },
   {
    "repo": "mixel-games/mixel-desktop",
@@ -3687,9 +3742,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": -3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.3
+   "estrelas_por_dia": 4.2
   },
   {
    "repo": "firstmuse-ai/unrestricted-image-studio",
@@ -3709,30 +3764,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.8
-  },
-  {
-   "repo": "qianqiucn/Chiakis-video-skill",
-   "nome": "Chiakis-video-skill",
-   "dono": "qianqiucn",
-   "avatar": "https://avatars.githubusercontent.com/u/66260842?v=4",
-   "url": "https://github.com/qianqiucn/Chiakis-video-skill",
-   "descricao": "让 AI Agent 做动效视频的技能：2D + three.js 3D，逐帧渲染成 MP4，在剪辑台里审片批注。A skill that lets your AI agent make motion-graphics video: 2D and three.js 3D, rendered frame by frame to MP4, reviewed in the Studio.",
-   "estrelas": 112,
-   "forks": 8,
-   "linguagem": "JavaScript",
-   "topicos": [],
-   "criado_em": "2026-11-23T18:34:21Z",
-   "qtd_skills": 2,
-   "skills": [
-    "Chiakis-video-skill",
-    "chiaki"
-   ],
-   "ganho_hoje": 6,
-   "ganho_ontem": 16,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 3.7
   },
@@ -3743,8 +3775,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/18162810?v=4",
    "url": "https://github.com/Maxteabag/turbotap",
    "descricao": "Fast, headless CLI & multi-step flow runner for physical iPhones over Wi-Fi",
-   "estrelas": 111,
-   "forks": 10,
+   "estrelas": 112,
+   "forks": 11,
    "linguagem": "Rust",
    "topicos": [
     "ai-agents",
@@ -3761,43 +3793,11 @@
     "turbotap-retro",
     "turbotap"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.6
-  },
-  {
-   "repo": "LeisureLake/agy-hakimipara",
-   "nome": "agy-hakimipara",
-   "dono": "LeisureLake",
-   "avatar": "https://avatars.githubusercontent.com/u/37616626?v=4",
-   "url": "https://github.com/LeisureLake/agy-hakimipara",
-   "descricao": "🐾 AGY哈基米控制台 · HAKIMI☆PARA — 在 Google Antigravity 客户端免 CLI 养一只会看图、斗图、画图、潜水的哈基米伙伴（标准 OneBot v11 插件）",
-   "estrelas": 110,
-   "forks": 17,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "antigravity",
-    "antigravity-plugin",
-    "mcp",
-    "napcat",
-    "onebot",
-    "onebot-v11",
-    "openqq",
-    "qq-bot"
-   ],
-   "criado_em": "2026-11-28T06:26:22Z",
-   "qtd_skills": 2,
-   "skills": [
-    "hakimipara",
-    "soul-card-studio"
-   ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4.2
+   "estrelas_por_dia": 3.5
   },
   {
    "repo": "cosmosomo/WebAI2PC",
@@ -3806,7 +3806,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/152158662?v=4",
    "url": "https://github.com/cosmosomo/WebAI2PC",
    "descricao": "Open-source self-hosted remote MCP server connecting Gemini Web, Tasks & ChatGPT to your local Windows, macOS & Linux PC for local files, shell, Python & Office automation over Streamable HTTP OAuth 2.1.",
-   "estrelas": 109,
+   "estrelas": 111,
    "forks": 3,
    "linguagem": "Python",
    "topicos": [
@@ -3837,42 +3837,11 @@
     "host_skills",
     "webai2pc-setup-tutorial"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 4
-  },
-  {
-   "repo": "DASungta/codex-cu-bridge",
-   "nome": "codex-cu-bridge",
-   "dono": "DASungta",
-   "avatar": "https://avatars.githubusercontent.com/u/8896967?v=4",
-   "url": "https://github.com/DASungta/codex-cu-bridge",
-   "descricao": "零依赖 macOS CLI & MCP 桥接工具：零 Token 复用 Codex 原生 Sky Computer Use 引擎，让 Antigravity / Claude Code / Cursor / T3 Code 等后台操控原生应用 | Zero-dependency macOS CLI & MCP bridge to Codex's native Sky Computer Use (0 Codex tokens, Touch ID allowlist)",
-   "estrelas": 107,
-   "forks": 8,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "ai-agents",
-    "antigravity",
-    "claude-code",
-    "codex",
-    "computer-use",
-    "cursor",
-    "macos",
-    "mcp"
-   ],
-   "criado_em": "2026-11-25T08:24:35Z",
-   "qtd_skills": 1,
-   "skills": [
-    "codex-cu-bridge"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.7
   },
   {
    "repo": "abundantbeing/sourcebook",
@@ -3882,7 +3851,7 @@
    "url": "https://github.com/abundantbeing/sourcebook",
    "descricao": "SourceBook: source-grounded research notebooks, hybrid retrieval, Claim Ledger, and 8-format interactive Studio for Hermes Desktop.",
    "estrelas": 107,
-   "forks": 3,
+   "forks": 4,
    "linguagem": "JavaScript",
    "topicos": [
     "audio-overview",
@@ -3901,7 +3870,60 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 3.4
+  },
+  {
+   "repo": "Larusajs/Handoff-Check",
+   "nome": "Handoff-Check",
+   "dono": "Larusajs",
+   "avatar": "https://avatars.githubusercontent.com/u/90264257?v=4",
+   "url": "https://github.com/Larusajs/Handoff-Check",
+   "descricao": "A deterministic, local CLI that verifies active constraints before a coding agent resumes work.",
+   "estrelas": 107,
+   "forks": 1,
+   "linguagem": "TypeScript",
+   "topicos": [],
+   "criado_em": "2026-11-24T13:19:25Z",
+   "qtd_skills": 1,
+   "skills": [
+    "handoff-check"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 2,
+   "ganho_semana": 9,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 3.5
+  },
+  {
+   "repo": "DASungta/codex-cu-bridge",
+   "nome": "codex-cu-bridge",
+   "dono": "DASungta",
+   "avatar": "https://avatars.githubusercontent.com/u/8896967?v=4",
+   "url": "https://github.com/DASungta/codex-cu-bridge",
+   "descricao": "零依赖 macOS CLI & MCP 桥接工具：零 Token 复用 Codex 原生 Sky Computer Use 引擎，让 Antigravity / Claude Code / Cursor / T3 Code 等后台操控原生应用 | Zero-dependency macOS CLI & MCP bridge to Codex's native Sky Computer Use (0 Codex tokens, Touch ID allowlist)",
+   "estrelas": 106,
+   "forks": 8,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "cursor",
+    "macos",
+    "mcp"
+   ],
+   "criado_em": "2026-11-25T08:24:35Z",
+   "qtd_skills": 1,
+   "skills": [
+    "codex-cu-bridge"
+   ],
+   "ganho_hoje": -1,
+   "ganho_ontem": 0,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 3.5
   },
@@ -3933,31 +3955,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": -6,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.9
-  },
-  {
-   "repo": "Larusajs/Handoff-Check",
-   "nome": "Handoff-Check",
-   "dono": "Larusajs",
-   "avatar": "https://avatars.githubusercontent.com/u/90264257?v=4",
-   "url": "https://github.com/Larusajs/Handoff-Check",
-   "descricao": "A deterministic, local CLI that verifies active constraints before a coding agent resumes work.",
-   "estrelas": 105,
-   "forks": 1,
-   "linguagem": "TypeScript",
-   "topicos": [],
-   "criado_em": "2026-11-24T13:19:25Z",
-   "qtd_skills": 1,
-   "skills": [
-    "handoff-check"
-   ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.5
+   "estrelas_por_dia": 3.8
   },
   {
    "repo": "tornikeo/declaude",
@@ -3966,7 +3966,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/56438982?v=4",
    "url": "https://github.com/tornikeo/declaude",
    "descricao": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
-   "estrelas": 104,
+   "estrelas": 105,
    "forks": 7,
    "linguagem": "Python",
    "topicos": [
@@ -3984,10 +3984,10 @@
     "declaude"
    ],
    "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_ontem": 1,
+   "ganho_semana": 8,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 4
+   "estrelas_por_dia": 3.9
   },
   {
    "repo": "gitroomhq/postiz-content-skills",
@@ -4019,9 +4019,38 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.4
+   "estrelas_por_dia": 3.3
+  },
+  {
+   "repo": "agy-codex/antigravity-codex",
+   "nome": "antigravity-codex",
+   "dono": "agy-codex",
+   "avatar": "https://avatars.githubusercontent.com/u/362615116?v=4",
+   "url": "https://github.com/agy-codex/antigravity-codex",
+   "descricao": "\"/codex\" is all you need. — Google Antigravity × OpenAI Codex on-demand dual-agent plugin",
+   "estrelas": 101,
+   "forks": 10,
+   "linguagem": "Shell",
+   "topicos": [
+    "ai-agents",
+    "antigravity",
+    "codex",
+    "developer-tools",
+    "dual-agent",
+    "openai-codex"
+   ],
+   "criado_em": "2026-11-27T08:25:05Z",
+   "qtd_skills": 1,
+   "skills": [
+    "codex"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 10,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 3.6
   },
   {
    "repo": "JZzzzStudio/CosmicPhantom",
@@ -4054,11 +4083,11 @@
     "distill-conversation",
     "plain-language"
    ],
-   "ganho_hoje": -1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": -1,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.7
+   "estrelas_por_dia": 3.6
   },
   {
    "repo": "123zhaozheng/SlideForge",
@@ -4091,38 +4120,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.6
-  },
-  {
-   "repo": "agy-codex/antigravity-codex",
-   "nome": "antigravity-codex",
-   "dono": "agy-codex",
-   "avatar": "https://avatars.githubusercontent.com/u/362615116?v=4",
-   "url": "https://github.com/agy-codex/antigravity-codex",
-   "descricao": "\"/codex\" is all you need. — Google Antigravity × OpenAI Codex on-demand dual-agent plugin",
-   "estrelas": 100,
-   "forks": 9,
-   "linguagem": "Shell",
-   "topicos": [
-    "ai-agents",
-    "antigravity",
-    "codex",
-    "developer-tools",
-    "dual-agent",
-    "openai-codex"
-   ],
-   "criado_em": "2026-11-27T08:25:05Z",
-   "qtd_skills": 1,
-   "skills": [
-    "codex"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 5,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.7
+   "estrelas_por_dia": 3.4
   },
   {
    "repo": "panaversity/learn-mcp",
@@ -4132,7 +4132,7 @@
    "url": "https://github.com/panaversity/learn-mcp",
    "descricao": "The CCDV-F Bootcamp Part I: build, deploy and sell multi-tenant remote MCP servers and MCP Apps for Claude and ChatGPT, step by step, on Cloudflare Workers, Neon and Better Auth. Hands-on CCDV-F and PCDV-F prep, and the companion to The AI Agent Factory book.",
    "estrelas": 99,
-   "forks": 1029,
+   "forks": 1035,
    "linguagem": "Python",
    "topicos": [
     "agent-skills",
@@ -4157,11 +4157,11 @@
     "practice-questions",
     "work-checker"
    ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 2,
+   "ganho_semana": 9,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.4
+   "estrelas_por_dia": 3.3
   },
   {
    "repo": "omerokumus1/win-forge",
@@ -4170,7 +4170,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/76251918?v=4",
    "url": "https://github.com/omerokumus1/win-forge",
    "descricao": "",
-   "estrelas": 98,
+   "estrelas": 99,
    "forks": 5,
    "linguagem": "PowerShell",
    "topicos": [],
@@ -4179,11 +4179,11 @@
    "skills": [
     "win-forge"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.2
+   "estrelas_por_dia": 3.1
   },
   {
    "repo": "Emirborovac/phone-connector-for-claude",
@@ -4192,7 +4192,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/142483523?v=4",
    "url": "https://github.com/Emirborovac/phone-connector-for-claude",
    "descricao": "Give your Claude a phone: one-command Android emulator setup and a Claude Code skill to operate any app, with you in control.",
-   "estrelas": 94,
+   "estrelas": 96,
    "forks": 5,
    "linguagem": "Python",
    "topicos": [
@@ -4210,11 +4210,11 @@
    "skills": [
     "phone-connector"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.5
+   "estrelas_por_dia": 3.4
   },
   {
    "repo": "Arnav8452/atom",
@@ -4248,9 +4248,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.1
+   "estrelas_por_dia": 3
   },
   {
    "repo": "OpenPremise/openpremise",
@@ -4276,9 +4276,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.6
+   "estrelas_por_dia": 3.5
   },
   {
    "repo": "kingrichsound/agy-whip-codex",
@@ -4306,9 +4306,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 9,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.4
+   "estrelas_por_dia": 3.2
   },
   {
    "repo": "aeyakovenko/lean-svm",
@@ -4329,9 +4329,51 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.2
+   "estrelas_por_dia": 3.1
+  },
+  {
+   "repo": "playlikemen/roblox-reels-skill",
+   "nome": "roblox-reels-skill",
+   "dono": "playlikemen",
+   "avatar": "https://avatars.githubusercontent.com/u/348125460?v=4",
+   "url": "https://github.com/playlikemen/roblox-reels-skill",
+   "descricao": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+   "estrelas": 91,
+   "forks": 26,
+   "linguagem": "TypeScript",
+   "topicos": [
+    "agent-skills",
+    "captions",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "reels",
+    "remotion",
+    "roblox",
+    "text-to-speech",
+    "threejs",
+    "video-generation",
+    "youtube-shorts"
+   ],
+   "criado_em": "2026-11-26T03:52:08Z",
+   "qtd_skills": 8,
+   "skills": [
+    "captions",
+    "cartoon-3d-short",
+    "claude-animated-shorts",
+    "growkaz-cutout-tales",
+    "minecraft-shorts",
+    "minecraft-story",
+    "roblox-in-this-town",
+    "roblox-reels"
+   ],
+   "ganho_hoje": 9,
+   "ganho_ontem": 6,
+   "ganho_semana": 36,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 3.1
   },
   {
    "repo": "gokayfem/anyvfx",
@@ -4352,9 +4394,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3.2
+   "estrelas_por_dia": 3.1
   },
   {
    "repo": "zxyanqing/SpiderJsReverseSkill",
@@ -4375,9 +4417,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3
+   "estrelas_por_dia": 2.9
   },
   {
    "repo": "Jurio0304/Rebuttal-Skills",
@@ -4401,10 +4443,10 @@
     "rebuttal"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3
+   "estrelas_por_dia": 2.9
   },
   {
    "repo": "ruo-rongyu/ruoruo-chibi-studio",
@@ -4422,11 +4464,11 @@
    "skills": [
     "ruoruo-chibi-studio"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3
+   "estrelas_por_dia": 2.9
   },
   {
    "repo": "SupremacySakura/desk-mate",
@@ -4435,7 +4477,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/88103410?v=4",
    "url": "https://github.com/SupremacySakura/desk-mate",
    "descricao": "桌伴副屏（DeskMate）：一根 USB-C 线，将鸿蒙（HarmonyOS NEXT）与 Android 平板/手机变成 macOS / Windows 的 120Hz 独立扩展副屏，支持多设备并接、四模式反向触控与有线音频路由。",
-   "estrelas": 85,
+   "estrelas": 87,
    "forks": 3,
    "linguagem": "C++",
    "topicos": [
@@ -4470,11 +4512,11 @@
     "find-animation-opportunities",
     "gestures"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 2,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 13,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.9
+   "estrelas_por_dia": 2.8
   },
   {
    "repo": "mschwarzl/flawrence",
@@ -4503,11 +4545,11 @@
     "test-idiom-gradle",
     "test-idiom-make"
    ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 2,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.9
+   "estrelas_por_dia": 2.8
   },
   {
    "repo": "muchuanhung/make-demo-video",
@@ -4538,49 +4580,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 3
-  },
-  {
-   "repo": "playlikemen/roblox-reels-skill",
-   "nome": "roblox-reels-skill",
-   "dono": "playlikemen",
-   "avatar": "https://avatars.githubusercontent.com/u/348125460?v=4",
-   "url": "https://github.com/playlikemen/roblox-reels-skill",
-   "descricao": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
-   "estrelas": 82,
-   "forks": 25,
-   "linguagem": "TypeScript",
-   "topicos": [
-    "agent-skills",
-    "captions",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-skills",
-    "reels",
-    "remotion",
-    "roblox",
-    "text-to-speech",
-    "threejs",
-    "video-generation",
-    "youtube-shorts"
-   ],
-   "criado_em": "2026-11-26T03:52:08Z",
-   "qtd_skills": 8,
-   "skills": [
-    "captions",
-    "cartoon-3d-short",
-    "claude-animated-shorts",
-    "growkaz-cutout-tales",
-    "minecraft-shorts",
-    "minecraft-story",
-    "roblox-in-this-town",
-    "roblox-reels"
-   ],
-   "ganho_hoje": 6,
-   "ganho_ontem": 4,
-   "ganho_semana": null,
+   "ganho_semana": 21,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.9
   },
@@ -4591,7 +4591,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/270382748?v=4",
    "url": "https://github.com/erwin50331/svg-scene-atlas",
    "descricao": "101 個原創 SVG 動畫場景，單一 HTML、日夜循環、可互動、原創配樂｜101 original animated SVG scenes, single HTML, no libraries",
-   "estrelas": 81,
+   "estrelas": 82,
    "forks": 12,
    "linguagem": "HTML",
    "topicos": [],
@@ -4600,9 +4600,9 @@
    "skills": [
     "svg-scene-maker"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.7
   },
@@ -4613,7 +4613,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/10823329?v=4",
    "url": "https://github.com/DevriesL/huddle",
    "descricao": "",
-   "estrelas": 79,
+   "estrelas": 81,
    "forks": 13,
    "linguagem": "Rust",
    "topicos": [],
@@ -4622,11 +4622,57 @@
    "skills": [
     "huddle"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 2,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 5,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.7
+  },
+  {
+   "repo": "10291124jcjc-dotcom/guiji-renoise-remake",
+   "nome": "guiji-renoise-remake",
+   "dono": "10291124jcjc-dotcom",
+   "avatar": "https://avatars.githubusercontent.com/u/275983648?v=4",
+   "url": "https://github.com/10291124jcjc-dotcom/guiji-renoise-remake",
+   "descricao": "用 Codex 和 Renoise MCP 复刻带货短视频，附 AirSlyng 原视频与 AI 左右对照。",
+   "estrelas": 80,
+   "forks": 9,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-27T05:44:58Z",
+   "qtd_skills": 1,
+   "skills": [
+    "guiji-renoise-remake"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 1,
+   "ganho_semana": 8,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 2.8
+  },
+  {
+   "repo": "hjdhnx/easytv",
+   "nome": "easytv",
+   "dono": "hjdhnx",
+   "avatar": "https://avatars.githubusercontent.com/u/49803097?v=4",
+   "url": "https://github.com/hjdhnx/easytv",
+   "descricao": "",
+   "estrelas": 79,
+   "forks": 36,
+   "linguagem": "Java",
+   "topicos": [],
+   "criado_em": "2026-11-25T02:29:44Z",
+   "qtd_skills": 4,
+   "skills": [
+    "upstream-integration-governor",
+    "webhome-extension-builder",
+    "webhome-homepage-builder"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 3,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 2.6
   },
   {
    "repo": "remorser58/gemination",
@@ -4635,7 +4681,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/96581633?v=4",
    "url": "https://github.com/remorser58/gemination",
    "descricao": "Local MCP server and Studio UI for Gemini Web and desktop clients, with OAuth, workspace controls, and an OpenAI-compatible model gateway. Supports macOS, Windows, and Linux. 제미네이션·젬웹쫀쿠·쥅쫀쿠·쥅동화: 로컬 MCP 연동. Geminiとローカル作業をつなぐMCPサーバーです。",
-   "estrelas": 79,
+   "estrelas": 78,
    "forks": 11,
    "linguagem": "TypeScript",
    "topicos": [
@@ -4657,55 +4703,9 @@
    "skills": [
     "gemination-cli"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.8
-  },
-  {
-   "repo": "10291124jcjc-dotcom/guiji-renoise-remake",
-   "nome": "guiji-renoise-remake",
-   "dono": "10291124jcjc-dotcom",
-   "avatar": "https://avatars.githubusercontent.com/u/275983648?v=4",
-   "url": "https://github.com/10291124jcjc-dotcom/guiji-renoise-remake",
-   "descricao": "用 Codex 和 Renoise MCP 复刻带货短视频，附 AirSlyng 原视频与 AI 左右对照。",
-   "estrelas": 79,
-   "forks": 9,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-27T05:44:58Z",
-   "qtd_skills": 1,
-   "skills": [
-    "guiji-renoise-remake"
-   ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.9
-  },
-  {
-   "repo": "hjdhnx/easytv",
-   "nome": "easytv",
-   "dono": "hjdhnx",
-   "avatar": "https://avatars.githubusercontent.com/u/49803097?v=4",
-   "url": "https://github.com/hjdhnx/easytv",
-   "descricao": "",
-   "estrelas": 78,
-   "forks": 35,
-   "linguagem": "Java",
-   "topicos": [],
-   "criado_em": "2026-11-25T02:29:44Z",
-   "qtd_skills": 4,
-   "skills": [
-    "upstream-integration-governor",
-    "webhome-extension-builder",
-    "webhome-homepage-builder"
-   ],
-   "ganho_hoje": 0,
+   "ganho_hoje": -1,
    "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.7
   },
@@ -4734,9 +4734,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.9
+   "estrelas_por_dia": 2.8
   },
   {
    "repo": "CatEacc/vps-singbox-runbook",
@@ -4745,7 +4745,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/182635014?v=4",
    "url": "https://github.com/CatEacc/vps-singbox-runbook",
    "descricao": "sing-box v1.14.10 生产级零警告一键部署（~20MB 内存，支持 LXC/NAT 与 AI Agent Skill 代配）：VLESS REALITY Vision、48 站优选非 CF SNI、CF 优选、Hy2 火蜥蜴混淆、Argo 救活、WARP 解锁、自有域名 HTTPS 订阅与 Clash/Loon 导出",
-   "estrelas": 75,
+   "estrelas": 76,
    "forks": 14,
    "linguagem": "Shell",
    "topicos": [
@@ -4775,9 +4775,9 @@
    "skills": [
     "cateacc-singbox"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.4
   },
@@ -4805,11 +4805,11 @@
    "skills": [
     "lean-verify"
    ],
-   "ganho_hoje": -1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": -1,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.4
+   "estrelas_por_dia": 2.3
   },
   {
    "repo": "Hithink-Tech-Org/ThsFund-Skill",
@@ -4839,10 +4839,10 @@
     "ThsFund-Skill"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 5,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.6
+   "estrelas_por_dia": 2.5
   },
   {
    "repo": "MICAHFANG/agy-swarm-forge",
@@ -4874,8 +4874,42 @@
     "ts-repo-wiki"
    ],
    "ganho_hoje": 0,
+   "ganho_ontem": 0,
+   "ganho_semana": 3,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 2.4
+  },
+  {
+   "repo": "govijr/Vibe",
+   "nome": "Vibe",
+   "dono": "govijr",
+   "avatar": "https://avatars.githubusercontent.com/u/111436589?v=4",
+   "url": "https://github.com/govijr/Vibe",
+   "descricao": "Sleek, Minimal, Tiny & Fast Development environment for engineers and vibe coders.",
+   "estrelas": 72,
+   "forks": 6,
+   "linguagem": "Rust",
+   "topicos": [
+    "ade",
+    "agents",
+    "browser",
+    "cross-platform",
+    "design",
+    "desktop-app",
+    "extensions",
+    "git",
+    "ide",
+    "terminal",
+    "vibe"
+   ],
+   "criado_em": "2026-11-26T16:42:50Z",
+   "qtd_skills": 1,
+   "skills": [
+    "gx-extension"
+   ],
+   "ganho_hoje": 1,
    "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_semana": 5,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.5
   },
@@ -4907,45 +4941,11 @@
     "security-audit",
     "sql-query-reviewer"
    ],
-   "ganho_hoje": -30,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": -30,
+   "ganho_semana": -16,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.9
-  },
-  {
-   "repo": "govijr/Vibe",
-   "nome": "Vibe",
-   "dono": "govijr",
-   "avatar": "https://avatars.githubusercontent.com/u/111436589?v=4",
-   "url": "https://github.com/govijr/Vibe",
-   "descricao": "Sleek, Minimal, Tiny & Fast Development environment for engineers and vibe coders.",
-   "estrelas": 71,
-   "forks": 6,
-   "linguagem": "Rust",
-   "topicos": [
-    "ade",
-    "agents",
-    "browser",
-    "cross-platform",
-    "design",
-    "desktop-app",
-    "extensions",
-    "git",
-    "ide",
-    "terminal",
-    "vibe"
-   ],
-   "criado_em": "2026-11-26T16:42:50Z",
-   "qtd_skills": 1,
-   "skills": [
-    "gx-extension"
-   ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.6
+   "estrelas_por_dia": 2.7
   },
   {
    "repo": "LeoSasion/anti-overengineering",
@@ -4965,9 +4965,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.9
+   "estrelas_por_dia": 2.7
   },
   {
    "repo": "seekskyworld/open-browser",
@@ -4996,11 +4996,11 @@
    "skills": [
     "open-browser"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.5
+   "estrelas_por_dia": 2.4
   },
   {
    "repo": "riCk97306/handwriting-font-pdf",
@@ -5031,11 +5031,11 @@
    "skills": [
     "handwriting-font-pdf"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 5,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.5
+   "estrelas_por_dia": 2.4
   },
   {
    "repo": "hanszcy/indie-game-art",
@@ -5061,9 +5061,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.4
+   "estrelas_por_dia": 2.3
   },
   {
    "repo": "hoanganh8389/open-silk",
@@ -5098,9 +5098,9 @@
    "skills": [
     "business-specification"
    ],
-   "ganho_hoje": -1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": -1,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.5
   },
@@ -5122,9 +5122,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.2
+   "estrelas_por_dia": 2.1
   },
   {
    "repo": "shlokkhemani/lifestream",
@@ -5155,9 +5155,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.3
+   "estrelas_por_dia": 2.2
   },
   {
    "repo": "viper-community/viper",
@@ -5196,11 +5196,11 @@
    "skills": [
     "viper-modding"
    ],
-   "ganho_hoje": 1,
+   "ganho_hoje": 0,
    "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_semana": 7,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.4
+   "estrelas_por_dia": 2.3
   },
   {
    "repo": "matheusmongarde/chicote",
@@ -5209,7 +5209,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/215304812?v=4",
    "url": "https://github.com/matheusmongarde/chicote",
    "descricao": "Skill para agentes de IA que cria sites que vendem: conta a história do negócio, calcula cada medida pro público, monta a página e mede num celular de 360px com 4G ruim. Só para quando bate 100. Funciona no Claude Code, Codex e Cursor.",
-   "estrelas": 67,
+   "estrelas": 68,
    "forks": 27,
    "linguagem": "JavaScript",
    "topicos": [
@@ -5238,9 +5238,9 @@
    "skills": [
     "chicote"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.3
   },
@@ -5262,7 +5262,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.3
   },
@@ -5312,10 +5312,10 @@
     "planner"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.2
+   "estrelas_por_dia": 2.1
   },
   {
    "repo": "lucemia/game-dna",
@@ -5352,31 +5352,9 @@
    "skills": [
     "game-dna"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.2
-  },
-  {
-   "repo": "0xSero/storyboard-to-video-system",
-   "nome": "storyboard-to-video-system",
-   "dono": "0xSero",
-   "avatar": "https://avatars.githubusercontent.com/u/69639595?v=4",
-   "url": "https://github.com/0xSero/storyboard-to-video-system",
-   "descricao": "Story spec -> consistent Codex stills -> MiniMax H3 first/last-frame clips -> stitched silent videos. Agent SKILL.md included.",
-   "estrelas": 64,
-   "forks": 2,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-24T07:11:03Z",
-   "qtd_skills": 1,
-   "skills": [
-    "storyboard-to-video-system"
-   ],
    "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_ontem": 1,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.1
   },
@@ -5387,8 +5365,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/297039733?v=4",
    "url": "https://github.com/LunarXuan/paper-deconstruction",
    "descricao": "论文拆解与写作素材库 Skill（含语料库语言学量化与专属写作 Skill 编译）| Reverse-engineer target-venue papers into traceable writing guides & Agent Skills.",
-   "estrelas": 64,
-   "forks": 9,
+   "estrelas": 65,
+   "forks": 10,
    "linguagem": "Python",
    "topicos": [
     "academic-writing",
@@ -5409,11 +5387,33 @@
     "osdi-abstract-demo",
     "paper-deconstruction"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.4
+   "estrelas_por_dia": 2.3
+  },
+  {
+   "repo": "0xSero/storyboard-to-video-system",
+   "nome": "storyboard-to-video-system",
+   "dono": "0xSero",
+   "avatar": "https://avatars.githubusercontent.com/u/69639595?v=4",
+   "url": "https://github.com/0xSero/storyboard-to-video-system",
+   "descricao": "Story spec -> consistent Codex stills -> MiniMax H3 first/last-frame clips -> stitched silent videos. Agent SKILL.md included.",
+   "estrelas": 64,
+   "forks": 2,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-24T07:11:03Z",
+   "qtd_skills": 1,
+   "skills": [
+    "storyboard-to-video-system"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 0,
+   "ganho_semana": 0,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 2.1
   },
   {
    "repo": "threeaus/minigame-skills",
@@ -5433,10 +5433,10 @@
     "minigame-qa"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 8,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.5
+   "estrelas_por_dia": 2.4
   },
   {
    "repo": "minorun365/minorun-blog-skill",
@@ -5445,7 +5445,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/74597894?v=4",
    "url": "https://github.com/minorun365/minorun-blog-skill",
    "descricao": "技術ブログを書くClaude Codeスキル",
-   "estrelas": 63,
+   "estrelas": 64,
    "forks": 2,
    "linguagem": "Python",
    "topicos": [
@@ -5461,9 +5461,9 @@
    "skills": [
     "minorun-blog"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.5
   },
@@ -5505,10 +5505,10 @@
     "fixslop"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.1
+   "estrelas_por_dia": 2
   },
   {
    "repo": "Xinhui-Luo/research-lets-go",
@@ -5517,8 +5517,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/158754429?v=4",
    "url": "https://github.com/Xinhui-Luo/research-lets-go",
    "descricao": "「AI 深度读论文 × Obsidian 本地知识库」共同管理方法与开源 Agent Skill | Paper Reading × Obsidian Vault Co-Management (Antigravity · Claude Code · Codex · ChatGPT)",
-   "estrelas": 60,
-   "forks": 4,
+   "estrelas": 61,
+   "forks": 5,
    "linguagem": "Python",
    "topicos": [
     "academic-research",
@@ -5537,9 +5537,9 @@
    "skills": [
     "research-lets-go"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2.4
   },
@@ -5550,7 +5550,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1232260?v=4",
    "url": "https://github.com/liangdabiao/xhs-tool-sidehustle",
    "descricao": "程序员副业小红书版 Agent Skill：从小红书搜索生态挖掘种草/工具类内容需求，笔记矩阵或工具站引流变现（挖掘→清洗→筛选→验证→做内容→转化→变现）",
-   "estrelas": 59,
+   "estrelas": 61,
    "forks": 15,
    "linguagem": "Python",
    "topicos": [],
@@ -5559,9 +5559,41 @@
    "skills": [
     "xhs-tool-sidehustle"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 7,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 2
+  },
+  {
+   "repo": "brodyautomates/video-breakdown-machine",
+   "nome": "video-breakdown-machine",
+   "dono": "brodyautomates",
+   "avatar": "https://avatars.githubusercontent.com/u/266376606?v=4",
+   "url": "https://github.com/brodyautomates/video-breakdown-machine",
+   "descricao": "Give it any video. It tells you shot by shot how it was made, then turns that into an editing skill your AI can use. Built for Claude Code.",
+   "estrelas": 58,
+   "forks": 6,
+   "linguagem": "HTML",
+   "topicos": [
+    "automation",
+    "claude-code",
+    "python",
+    "video-analysis",
+    "video-editing"
+   ],
+   "criado_em": "2026-11-25T23:08:19Z",
+   "qtd_skills": 5,
+   "skills": [
+    "break-down-video",
+    "remake-plan",
+    "video-to-skill",
+    "skill",
+    "fast-list-talking-head-with-inserts"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 1,
+   "ganho_semana": 5,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 2
   },
@@ -5600,9 +5632,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.1
+   "estrelas_por_dia": 2
   },
   {
    "repo": "we1jia/flow-studio",
@@ -5622,7 +5654,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.9
   },
@@ -5664,42 +5696,10 @@
     "echo"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 7,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.3
-  },
-  {
-   "repo": "brodyautomates/video-breakdown-machine",
-   "nome": "video-breakdown-machine",
-   "dono": "brodyautomates",
-   "avatar": "https://avatars.githubusercontent.com/u/266376606?v=4",
-   "url": "https://github.com/brodyautomates/video-breakdown-machine",
-   "descricao": "Give it any video. It tells you shot by shot how it was made, then turns that into an editing skill your AI can use. Built for Claude Code.",
-   "estrelas": 56,
-   "forks": 6,
-   "linguagem": "HTML",
-   "topicos": [
-    "automation",
-    "claude-code",
-    "python",
-    "video-analysis",
-    "video-editing"
-   ],
-   "criado_em": "2026-11-25T23:08:19Z",
-   "qtd_skills": 5,
-   "skills": [
-    "break-down-video",
-    "remake-plan",
-    "video-to-skill",
-    "skill",
-    "fast-list-talking-head-with-inserts"
-   ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2
+   "estrelas_por_dia": 2.2
   },
   {
    "repo": "Sensrey/Sensreys-windows-computer-use-pro",
@@ -5719,7 +5719,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.9
   },
@@ -5749,9 +5749,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2
+   "estrelas_por_dia": 1.9
   },
   {
    "repo": "aryabharat/lld-skill",
@@ -5781,7 +5781,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.8
   },
@@ -5824,9 +5824,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 2.1
+   "estrelas_por_dia": 2
   },
   {
    "repo": "yuzhang-zhong/roblox-style-video",
@@ -5835,8 +5835,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/154724006?v=4",
    "url": "https://github.com/yuzhang-zhong/roblox-style-video",
    "descricao": "Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI video prompts and clip editing. Agent Skill for Claude Code and Codex.",
-   "estrelas": 51,
-   "forks": 12,
+   "estrelas": 52,
+   "forks": 13,
    "linguagem": "JavaScript",
    "topicos": [
     "agent-skill",
@@ -5865,9 +5865,9 @@
    "skills": [
     "roblox-style-video"
    ],
-   "ganho_hoje": 4,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 4,
+   "ganho_semana": 20,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.6
   },
@@ -5899,7 +5899,29 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 1.7
+  },
+  {
+   "repo": "Jakiewbe/Origin-Sci-pipeline-Skills",
+   "nome": "Origin-Sci-pipeline-Skills",
+   "dono": "Jakiewbe",
+   "avatar": "https://avatars.githubusercontent.com/u/247829148?v=4",
+   "url": "https://github.com/Jakiewbe/Origin-Sci-pipeline-Skills",
+   "descricao": "An agent-oriented, native Origin scientific visualization toolkit.",
+   "estrelas": 48,
+   "forks": 1,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-26T07:02:45Z",
+   "qtd_skills": 1,
+   "skills": [
+    "origin-sci-pipeline"
+   ],
+   "ganho_hoje": 4,
+   "ganho_ontem": 3,
+   "ganho_semana": 19,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.7
   },
@@ -5927,7 +5949,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.7
   },
@@ -5949,7 +5971,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.7
   },
@@ -5985,7 +6007,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.7
   },
@@ -6017,10 +6039,10 @@
     "research-guard"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.7
+   "estrelas_por_dia": 1.6
   },
   {
    "repo": "jakubcurik/nano-banana",
@@ -6061,31 +6083,31 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.6
+   "estrelas_por_dia": 1.5
   },
   {
-   "repo": "Jakiewbe/Origin-Sci-pipeline-Skills",
-   "nome": "Origin-Sci-pipeline-Skills",
-   "dono": "Jakiewbe",
-   "avatar": "https://avatars.githubusercontent.com/u/247829148?v=4",
-   "url": "https://github.com/Jakiewbe/Origin-Sci-pipeline-Skills",
-   "descricao": "An agent-oriented, native Origin scientific visualization toolkit.",
+   "repo": "SuperWater925/eplan-engineering-skill",
+   "nome": "eplan-engineering-skill",
+   "dono": "SuperWater925",
+   "avatar": "https://avatars.githubusercontent.com/u/149883490?v=4",
+   "url": "https://github.com/SuperWater925/eplan-engineering-skill",
+   "descricao": "Agent Skill for EPLAN electrical engineering, R01 intake, Data Portal matching, and native project QA",
    "estrelas": 44,
-   "forks": 1,
-   "linguagem": "Python",
+   "forks": 17,
+   "linguagem": "C#",
    "topicos": [],
-   "criado_em": "2026-11-26T07:02:45Z",
+   "criado_em": "2026-11-26T12:43:02Z",
    "qtd_skills": 1,
    "skills": [
-    "origin-sci-pipeline"
+    "eplan-engineering-skill"
    ],
    "ganho_hoje": 3,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_ontem": 1,
+   "ganho_semana": 12,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.6
+   "estrelas_por_dia": 1.5
   },
   {
    "repo": "Black-Ghost-Corp/Gaia-harden",
@@ -6118,9 +6140,9 @@
    "skills": [
     "gaia"
    ],
-   "ganho_hoje": 1,
+   "ganho_hoje": 0,
    "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.4
   },
@@ -6161,33 +6183,11 @@
    "skills": [
     "oil-showcase"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.4
-  },
-  {
-   "repo": "SuperWater925/eplan-engineering-skill",
-   "nome": "eplan-engineering-skill",
-   "dono": "SuperWater925",
-   "avatar": "https://avatars.githubusercontent.com/u/149883490?v=4",
-   "url": "https://github.com/SuperWater925/eplan-engineering-skill",
-   "descricao": "Agent Skill for EPLAN electrical engineering, R01 intake, Data Portal matching, and native project QA",
-   "estrelas": 41,
-   "forks": 16,
-   "linguagem": "C#",
-   "topicos": [],
-   "criado_em": "2026-11-26T12:43:02Z",
-   "qtd_skills": 1,
-   "skills": [
-    "eplan-engineering-skill"
-   ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.5
+   "estrelas_por_dia": 1.3
   },
   {
    "repo": "nakasyou/wayluse",
@@ -6213,9 +6213,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.6
+   "estrelas_por_dia": 1.5
   },
   {
    "repo": "aziib/gemini-antigravity-game-studios",
@@ -6254,9 +6254,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.6
+   "estrelas_por_dia": 1.5
   },
   {
    "repo": "yskim3271/hybrid-voxel-sprite",
@@ -6287,9 +6287,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.4
+   "estrelas_por_dia": 1.3
   },
   {
    "repo": "wonseokjung/eldo",
@@ -6299,7 +6299,7 @@
    "url": "https://github.com/wonseokjung/eldo",
    "descricao": "One Human. A Full Company. On Autopilot. — 14 autonomous AI agents for ELDO Browser by CONNECT AI LAB.",
    "estrelas": 39,
-   "forks": 60,
+   "forks": 61,
    "linguagem": "JavaScript",
    "topicos": [
     "agent-skills",
@@ -6320,54 +6320,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.5
-  },
-  {
-   "repo": "phatlines/googleflow-prompter",
-   "nome": "googleflow-prompter",
-   "dono": "phatlines",
-   "avatar": "https://avatars.githubusercontent.com/u/106930236?v=4",
-   "url": "https://github.com/phatlines/googleflow-prompter",
-   "descricao": "A skill for Claude Code and Codex that turns a video idea into a shot plan for Google Flow, with prompts you can paste straight in.",
-   "estrelas": 38,
-   "forks": 4,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-26T21:46:39Z",
-   "qtd_skills": 1,
-   "skills": [
-    "flow"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.4
-  },
-  {
-   "repo": "bestagentkits/agentkit-mcp",
-   "nome": "agentkit-mcp",
-   "dono": "bestagentkits",
-   "avatar": "https://avatars.githubusercontent.com/u/277952553?v=4",
-   "url": "https://github.com/bestagentkits/agentkit-mcp",
-   "descricao": "Open-source, self-hostable Universal Skill Gateway for AI agents. Skills over MCP, SkillX registry, AgentKit SSO, and hybrid skill routing.",
-   "estrelas": 38,
-   "forks": 12,
-   "linguagem": "TypeScript",
-   "topicos": [],
-   "criado_em": "2026-11-28T14:57:44Z",
-   "qtd_skills": 2,
-   "skills": [
-    "api-vault-authoring",
-    "api-vault"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.5
   },
   {
    "repo": "ctasca/spechatch",
@@ -6376,7 +6331,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/1621171?v=4",
    "url": "https://github.com/ctasca/spechatch",
    "descricao": "Spec-Driven Development (SDD) incubator, CLI, and MCP server for humans and AI agents — atomic spec IDs, epics & DAG dependencies, test-linked regression tracking, conflict-free roadmaps, and ready-made agent skills & rules.",
-   "estrelas": 38,
+   "estrelas": 39,
    "forks": 2,
    "linguagem": "Python",
    "topicos": [
@@ -6403,7 +6358,52 @@
    ],
    "ganho_hoje": 1,
    "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_semana": 15,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 1.4
+  },
+  {
+   "repo": "phatlines/googleflow-prompter",
+   "nome": "googleflow-prompter",
+   "dono": "phatlines",
+   "avatar": "https://avatars.githubusercontent.com/u/106930236?v=4",
+   "url": "https://github.com/phatlines/googleflow-prompter",
+   "descricao": "A skill for Claude Code and Codex that turns a video idea into a shot plan for Google Flow, with prompts you can paste straight in.",
+   "estrelas": 38,
+   "forks": 4,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-26T21:46:39Z",
+   "qtd_skills": 1,
+   "skills": [
+    "flow"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 1.3
+  },
+  {
+   "repo": "bestagentkits/agentkit-mcp",
+   "nome": "agentkit-mcp",
+   "dono": "bestagentkits",
+   "avatar": "https://avatars.githubusercontent.com/u/277952553?v=4",
+   "url": "https://github.com/bestagentkits/agentkit-mcp",
+   "descricao": "Open-source, self-hostable Universal Skill Gateway for AI agents. Skills over MCP, SkillX registry, AgentKit SSO, and hybrid skill routing.",
+   "estrelas": 38,
+   "forks": 12,
+   "linguagem": "TypeScript",
+   "topicos": [],
+   "criado_em": "2026-11-28T14:57:44Z",
+   "qtd_skills": 2,
+   "skills": [
+    "api-vault-authoring",
+    "api-vault"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 0,
+   "ganho_semana": 16,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.4
   },
@@ -6441,9 +6441,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.4
+   "estrelas_por_dia": 1.3
   },
   {
    "repo": "generalizingai/claude-animated-documentary-skill",
@@ -6452,7 +6452,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/270653450?v=4",
    "url": "https://github.com/generalizingai/claude-animated-documentary-skill",
    "descricao": "Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit in Remotion; ElevenLabs narration.",
-   "estrelas": 35,
+   "estrelas": 36,
    "forks": 7,
    "linguagem": "TypeScript",
    "topicos": [
@@ -6469,11 +6469,33 @@
    "skills": [
     "animated-documentary"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 3,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 11,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.2
+  },
+  {
+   "repo": "arafat7435/explainer-3d-short",
+   "nome": "explainer-3d-short",
+   "dono": "arafat7435",
+   "avatar": "https://avatars.githubusercontent.com/u/200351398?v=4",
+   "url": "https://github.com/arafat7435/explainer-3d-short",
+   "descricao": "Claude skill: realistic 3D explainer shorts with Blender, MPFB, ElevenLabs and ffmpeg",
+   "estrelas": 35,
+   "forks": 6,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-28T15:29:51Z",
+   "qtd_skills": 1,
+   "skills": [
+    "explainer-3d-short"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 1,
+   "ganho_semana": 11,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 1.3
   },
   {
    "repo": "riffkit/riffsheet",
@@ -6514,31 +6536,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.3
-  },
-  {
-   "repo": "arafat7435/explainer-3d-short",
-   "nome": "explainer-3d-short",
-   "dono": "arafat7435",
-   "avatar": "https://avatars.githubusercontent.com/u/200351398?v=4",
-   "url": "https://github.com/arafat7435/explainer-3d-short",
-   "descricao": "Claude skill: realistic 3D explainer shorts with Blender, MPFB, ElevenLabs and ffmpeg",
-   "estrelas": 34,
-   "forks": 6,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-28T15:29:51Z",
-   "qtd_skills": 1,
-   "skills": [
-    "explainer-3d-short"
-   ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.3
+   "estrelas_por_dia": 1.2
   },
   {
    "repo": "edsmashd/sandbagging-audit-skill",
@@ -6557,10 +6557,10 @@
     "sandbagging-audit-skill"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": -1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.3
+   "estrelas_por_dia": 1.2
   },
   {
    "repo": "danyuchn/bmg-skill",
@@ -6580,7 +6580,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.1
   },
@@ -6604,9 +6604,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1.3
+   "estrelas_por_dia": 1.2
   },
   {
    "repo": "jasonc00person/claude-video-effects",
@@ -6626,7 +6626,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1
   },
@@ -6648,7 +6648,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1
   },
@@ -6681,7 +6681,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 6,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
@@ -6701,11 +6701,33 @@
    "skills": [
     "claude-gemini"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1.1
+  },
+  {
+   "repo": "dongliang1993/3d-card-master",
+   "nome": "3d-card-master",
+   "dono": "dongliang1993",
+   "avatar": "https://avatars.githubusercontent.com/u/16983095?v=4",
+   "url": "https://github.com/dongliang1993/3d-card-master",
+   "descricao": "Offline 3D paper-cut greeting card skill for Claude Code / Codex (Three.js, cold-press relief & gold foil). PolyForm Noncommercial 1.0.0",
+   "estrelas": 29,
+   "forks": 6,
+   "linguagem": "JavaScript",
+   "topicos": [],
+   "criado_em": "2026-11-23T08:03:07Z",
+   "qtd_skills": 1,
+   "skills": [
+    "3d-card-master"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 7,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.9
   },
   {
    "repo": "mestrecs/skills",
@@ -6750,7 +6772,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
@@ -6771,8 +6793,95 @@
     "offline-datav-dashboard-skill"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 1
+  },
+  {
+   "repo": "programmersd21/ratatui-skill",
+   "nome": "ratatui-skill",
+   "dono": "programmersd21",
+   "avatar": "https://avatars.githubusercontent.com/u/192335465?v=4",
+   "url": "https://github.com/programmersd21/ratatui-skill",
+   "descricao": "an agent skill that makes ai assistants build ratatui terminal uis with current apis, a deliberate design, tested code, and no filler",
+   "estrelas": 28,
+   "forks": 1,
+   "linguagem": "Rust",
+   "topicos": [
+    "agent-skills",
+    "ai-agent",
+    "ai-assistant",
+    "claude-code",
+    "claude-skill",
+    "cli",
+    "coding-agent",
+    "cursor",
+    "developer-tools",
+    "devtools",
+    "open-source",
+    "prompt-engineering",
+    "ratatui",
+    "rust",
+    "rust-lang",
+    "terminal",
+    "terminal-ui",
+    "text-user-interface",
+    "tui",
+    "vibe-coding"
+   ],
+   "criado_em": "2026-11-25T07:58:32Z",
+   "qtd_skills": 11,
+   "skills": [
+    "ratatui"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.9
+  },
+  {
+   "repo": "Kaivenofficial/manifest",
+   "nome": "manifest",
+   "dono": "Kaivenofficial",
+   "avatar": "https://avatars.githubusercontent.com/u/353548496?v=4",
+   "url": "https://github.com/Kaivenofficial/manifest",
+   "descricao": "Claude Code skill: one input in, every part listed, landed and switched on. A city, a dungeon and a PC built from code in Blender.",
+   "estrelas": 28,
+   "forks": 8,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-28T10:11:06Z",
+   "qtd_skills": 1,
+   "skills": [
+    "manifest"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 6,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 1
+  },
+  {
+   "repo": "QGuevera/wish-manga-translation-skill",
+   "nome": "wish-manga-translation-skill",
+   "dono": "QGuevera",
+   "avatar": "https://avatars.githubusercontent.com/u/92791952?v=4",
+   "url": "https://github.com/QGuevera/wish-manga-translation-skill",
+   "descricao": "Wish-style autonomous manga localization Agent Skill & CLI powered by BubbleFit-CJK v3.1",
+   "estrelas": 28,
+   "forks": 0,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-28T15:13:45Z",
+   "qtd_skills": 1,
+   "skills": [
+    "wish-manga-translation-skill"
+   ],
+   "ganho_hoje": 3,
+   "ganho_ontem": 0,
+   "ganho_semana": 15,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1
   },
@@ -6805,9 +6914,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1
+   "estrelas_por_dia": 0.9
   },
   {
    "repo": "RouxelDev/dgii-ecf-rd",
@@ -6845,50 +6954,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1
-  },
-  {
-   "repo": "programmersd21/ratatui-skill",
-   "nome": "ratatui-skill",
-   "dono": "programmersd21",
-   "avatar": "https://avatars.githubusercontent.com/u/192335465?v=4",
-   "url": "https://github.com/programmersd21/ratatui-skill",
-   "descricao": "an agent skill that makes ai assistants build ratatui terminal uis with current apis, a deliberate design, tested code, and no filler",
-   "estrelas": 27,
-   "forks": 1,
-   "linguagem": "Rust",
-   "topicos": [
-    "agent-skills",
-    "ai-agent",
-    "ai-assistant",
-    "claude-code",
-    "claude-skill",
-    "cli",
-    "coding-agent",
-    "cursor",
-    "developer-tools",
-    "devtools",
-    "open-source",
-    "prompt-engineering",
-    "ratatui",
-    "rust",
-    "rust-lang",
-    "terminal",
-    "terminal-ui",
-    "text-user-interface",
-    "tui",
-    "vibe-coding"
-   ],
-   "criado_em": "2026-11-25T07:58:32Z",
-   "qtd_skills": 11,
-   "skills": [
-    "ratatui"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
@@ -6910,75 +6976,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 1
-  },
-  {
-   "repo": "dongliang1993/3d-card-master",
-   "nome": "3d-card-master",
-   "dono": "dongliang1993",
-   "avatar": "https://avatars.githubusercontent.com/u/16983095?v=4",
-   "url": "https://github.com/dongliang1993/3d-card-master",
-   "descricao": "Offline 3D paper-cut greeting card skill for Claude Code / Codex (Three.js, cold-press relief & gold foil). PolyForm Noncommercial 1.0.0",
-   "estrelas": 27,
-   "forks": 5,
-   "linguagem": "JavaScript",
-   "topicos": [],
-   "criado_em": "2026-11-23T08:03:07Z",
-   "qtd_skills": 1,
-   "skills": [
-    "3d-card-master"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.9
-  },
-  {
-   "repo": "deenukhan/desi-superhero-director",
-   "nome": "desi-superhero-director",
-   "dono": "deenukhan",
-   "avatar": "https://avatars.githubusercontent.com/u/30261761?v=4",
-   "url": "https://github.com/deenukhan/desi-superhero-director",
-   "descricao": "Claude skill: cinematic desi superhero films from a one-line idea (Seedance 2.5, Director + Critic agents)",
-   "estrelas": 26,
-   "forks": 5,
-   "linguagem": "Shell",
-   "topicos": [],
-   "criado_em": "2026-11-26T08:48:41Z",
-   "qtd_skills": 1,
-   "skills": [
-    "desi-superhero-director"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.9
-  },
-  {
-   "repo": "vukrosic/training-law-finder",
-   "nome": "training-law-finder",
-   "dono": "vukrosic",
-   "avatar": "https://avatars.githubusercontent.com/u/74423856?v=4",
-   "url": "https://github.com/vukrosic/training-law-finder",
-   "descricao": "Find formulas that predict AI training behaviour in a few days: agent team prompts, a small transformer testbed, a job queue, held-out and pre-registered scoring, and a paper-writing skill",
-   "estrelas": 26,
-   "forks": 10,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-26T06:15:59Z",
-   "qtd_skills": 1,
-   "skills": [
-    "writing-conference-paper"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.9
   },
   {
    "repo": "Winterwind2017/NSA-toolchain",
@@ -6987,7 +6987,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/294365634?v=4",
    "url": "https://github.com/Winterwind2017/NSA-toolchain",
    "descricao": "Agent-ready automation for AutoCAD / SolidWorks / NX / GX Works3 / CODESYS / AutoShop: 6 kernels + one MCP hub + skills, every capability judged.",
-   "estrelas": 26,
+   "estrelas": 27,
    "forks": 6,
    "linguagem": "Python",
    "topicos": [
@@ -7012,33 +7012,55 @@
     "ww-nx-automation",
     "ww-solidworks-automation"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
   {
-   "repo": "Kaivenofficial/manifest",
-   "nome": "manifest",
-   "dono": "Kaivenofficial",
-   "avatar": "https://avatars.githubusercontent.com/u/353548496?v=4",
-   "url": "https://github.com/Kaivenofficial/manifest",
-   "descricao": "Claude Code skill: one input in, every part listed, landed and switched on. A city, a dungeon and a PC built from code in Blender.",
+   "repo": "deenukhan/desi-superhero-director",
+   "nome": "desi-superhero-director",
+   "dono": "deenukhan",
+   "avatar": "https://avatars.githubusercontent.com/u/30261761?v=4",
+   "url": "https://github.com/deenukhan/desi-superhero-director",
+   "descricao": "Claude skill: cinematic desi superhero films from a one-line idea (Seedance 2.5, Director + Critic agents)",
    "estrelas": 26,
-   "forks": 8,
-   "linguagem": "Python",
+   "forks": 5,
+   "linguagem": "Shell",
    "topicos": [],
-   "criado_em": "2026-11-28T10:11:06Z",
+   "criado_em": "2026-11-26T08:48:41Z",
    "qtd_skills": 1,
    "skills": [
-    "manifest"
+    "desi-superhero-director"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1
+   "estrelas_por_dia": 0.9
+  },
+  {
+   "repo": "vukrosic/training-law-finder",
+   "nome": "training-law-finder",
+   "dono": "vukrosic",
+   "avatar": "https://avatars.githubusercontent.com/u/74423856?v=4",
+   "url": "https://github.com/vukrosic/training-law-finder",
+   "descricao": "Find formulas that predict AI training behaviour in a few days: agent team prompts, a small transformer testbed, a job queue, held-out and pre-registered scoring, and a paper-writing skill",
+   "estrelas": 26,
+   "forks": 10,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-26T06:15:59Z",
+   "qtd_skills": 1,
+   "skills": [
+    "writing-conference-paper"
+   ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.9
   },
   {
    "repo": "shoal-rat/whetstone",
@@ -7067,7 +7089,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.8
   },
@@ -7110,7 +7132,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.8
   },
@@ -7137,31 +7159,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.8
-  },
-  {
-   "repo": "QGuevera/wish-manga-translation-skill",
-   "nome": "wish-manga-translation-skill",
-   "dono": "QGuevera",
-   "avatar": "https://avatars.githubusercontent.com/u/92791952?v=4",
-   "url": "https://github.com/QGuevera/wish-manga-translation-skill",
-   "descricao": "Wish-style autonomous manga localization Agent Skill & CLI powered by BubbleFit-CJK v3.1",
-   "estrelas": 25,
-   "forks": 0,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-28T15:13:45Z",
-   "qtd_skills": 1,
-   "skills": [
-    "wish-manga-translation-skill"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 2,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 1
   },
   {
    "repo": "gptchongzhi/claude-post-ban-cleanup",
@@ -7179,9 +7179,9 @@
    "skills": [
     "claude-post-ban-cleanup"
    ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 2,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
@@ -7222,11 +7222,11 @@
    "skills": [
     "CharAI"
    ],
-   "ganho_hoje": 4,
-   "ganho_ontem": 8,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 4,
+   "ganho_semana": 15,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.9
+   "estrelas_por_dia": 0.8
   },
   {
    "repo": "Merziller/prompt-fusion",
@@ -7254,7 +7254,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.8
   },
@@ -7266,7 +7266,7 @@
    "url": "https://github.com/rahadexe/agent-video-editor",
    "descricao": "Local, open-source video editing pipeline and agent skills for Antigravity, Claude Code, Cursor, and Codex. Dual-mode raw cut, motion graphics, and Remotion 4.",
    "estrelas": 23,
-   "forks": 10,
+   "forks": 11,
    "linguagem": "Python",
    "topicos": [
     "agent-skills",
@@ -7292,7 +7292,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
@@ -7317,7 +7317,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
@@ -7346,9 +7346,31 @@
    "skills": [
     "battery-efficiency"
    ],
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 1,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.8
+  },
+  {
+   "repo": "chinatsu1124/galgame-renpy-port",
+   "nome": "galgame-renpy-port",
+   "dono": "chinatsu1124",
+   "avatar": "https://avatars.githubusercontent.com/u/23171419?v=4",
+   "url": "https://github.com/chinatsu1124/galgame-renpy-port",
+   "descricao": "Agent Skill: port galgames / visual novels (QLiE, KiriKiri/KAGEX, Entis/Cotopha) to native Ren'Py — workflow, engine notes, tools",
+   "estrelas": 23,
+   "forks": 5,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-28T08:57:39Z",
+   "qtd_skills": 1,
+   "skills": [
+    "galgame-renpy-port"
+   ],
    "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_ontem": 2,
+   "ganho_semana": 11,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
@@ -7370,7 +7392,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
   },
@@ -7392,7 +7414,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7430,7 +7452,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 4,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.8
   },
@@ -7481,8 +7503,8 @@
     "rust-modern-guidelines"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.8
   },
@@ -7534,33 +7556,11 @@
     "webgl",
     "algorithmic-art"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.9
-  },
-  {
-   "repo": "chinatsu1124/galgame-renpy-port",
-   "nome": "galgame-renpy-port",
-   "dono": "chinatsu1124",
-   "avatar": "https://avatars.githubusercontent.com/u/23171419?v=4",
-   "url": "https://github.com/chinatsu1124/galgame-renpy-port",
-   "descricao": "Agent Skill: port galgames / visual novels (QLiE, KiriKiri/KAGEX, Entis/Cotopha) to native Ren'Py — workflow, engine notes, tools",
-   "estrelas": 22,
-   "forks": 5,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-28T08:57:39Z",
-   "qtd_skills": 1,
-   "skills": [
-    "galgame-renpy-port"
-   ],
-   "ganho_hoje": 2,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.8
   },
   {
    "repo": "Wennington123/omni-token-optimizer",
@@ -7592,7 +7592,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7637,7 +7637,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7674,7 +7674,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7708,7 +7708,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7744,7 +7744,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7766,7 +7766,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7799,9 +7799,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.7
+   "estrelas_por_dia": 0.6
   },
   {
    "repo": "Mrmppro/persian-video-skill",
@@ -7829,9 +7829,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.8
+   "estrelas_por_dia": 0.7
   },
   {
    "repo": "WTHH031230/VASP",
@@ -7862,8 +7862,45 @@
     "vasp-viscomposer"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.6
+  },
+  {
+   "repo": "leisure-cat/ai-photo-poses",
+   "nome": "ai-photo-poses",
+   "dono": "leisure-cat",
+   "avatar": "https://avatars.githubusercontent.com/u/124582881?v=4",
+   "url": "https://github.com/leisure-cat/ai-photo-poses",
+   "descricao": "AI portrait pose library: 200 photo poses in 20 styles (sample photo + white model), 24 portrait recipes, 3D white models and 436 prompt components. Agent Skills included. CC BY 4.0 · AI 写真姿势库（中英双语）",
+   "estrelas": 20,
+   "forks": 2,
+   "linguagem": "Python",
+   "topicos": [
+    "agent-skills",
+    "ai-art",
+    "ai-image-generation",
+    "ai-photography",
+    "claude-code",
+    "gpt-image",
+    "photography-poses",
+    "portrait",
+    "portrait-photography",
+    "pose-reference",
+    "prompt",
+    "prompt-engineering",
+    "white-model"
+   ],
+   "criado_em": "2026-11-25T06:51:23Z",
+   "qtd_skills": 2,
+   "skills": [
+    "ai-photo-poses",
+    "photo-pose-match"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7894,7 +7931,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -7916,7 +7953,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -7948,7 +7985,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -7970,44 +8007,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.7
-  },
-  {
-   "repo": "leisure-cat/ai-photo-poses",
-   "nome": "ai-photo-poses",
-   "dono": "leisure-cat",
-   "avatar": "https://avatars.githubusercontent.com/u/124582881?v=4",
-   "url": "https://github.com/leisure-cat/ai-photo-poses",
-   "descricao": "AI portrait pose library: 200 photo poses in 20 styles (sample photo + white model), 24 portrait recipes, 3D white models and 436 prompt components. Agent Skills included. CC BY 4.0 · AI 写真姿势库（中英双语）",
-   "estrelas": 19,
-   "forks": 2,
-   "linguagem": "Python",
-   "topicos": [
-    "agent-skills",
-    "ai-art",
-    "ai-image-generation",
-    "ai-photography",
-    "claude-code",
-    "gpt-image",
-    "photography-poses",
-    "portrait",
-    "portrait-photography",
-    "pose-reference",
-    "prompt",
-    "prompt-engineering",
-    "white-model"
-   ],
-   "criado_em": "2026-11-25T06:51:23Z",
-   "qtd_skills": 2,
-   "skills": [
-    "ai-photo-poses",
-    "photo-pose-match"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -8048,7 +8048,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8070,9 +8070,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.8
+   "estrelas_por_dia": 0.7
   },
   {
    "repo": "jhaizhou-ops/decision-engine-distill",
@@ -8099,7 +8099,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8130,7 +8130,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -8155,7 +8155,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8177,7 +8177,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8206,8 +8206,8 @@
     "skill"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8240,9 +8240,9 @@
     "vidlab-ugc-video",
     "vidlab"
    ],
-   "ganho_hoje": 1,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_hoje": 0,
+   "ganho_ontem": 1,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -8264,7 +8264,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8294,7 +8294,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8341,7 +8341,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -8379,7 +8379,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -8412,7 +8412,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -8436,7 +8436,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8458,7 +8458,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.7
   },
@@ -8500,8 +8500,8 @@
     "skill"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8528,7 +8528,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8550,9 +8550,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.6
+   "estrelas_por_dia": 0.5
   },
   {
    "repo": "154766zyc/capy-rex-widgets-hub",
@@ -8583,7 +8583,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8614,7 +8614,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -8656,8 +8656,51 @@
     "maojueshi"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 3,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.6
+  },
+  {
+   "repo": "Aadithya-kl/grokmap",
+   "nome": "grokmap",
+   "dono": "Aadithya-kl",
+   "avatar": "https://avatars.githubusercontent.com/u/193328253?v=4",
+   "url": "https://github.com/Aadithya-kl/grokmap",
+   "descricao": "Find the AI-written code nobody on your team understands. Maps comprehension debt from git history and pays it down with quick quizzes from your coding agent.",
+   "estrelas": 16,
+   "forks": 17,
+   "linguagem": "Python",
+   "topicos": [
+    "agent-skills",
+    "ai-coding",
+    "claude-code",
+    "cli",
+    "code-quality",
+    "code-review",
+    "codex",
+    "comprehension-debt",
+    "copilot",
+    "cursor",
+    "developer-tools",
+    "git",
+    "github-actions",
+    "good-first-issues",
+    "mcp",
+    "mcp-server",
+    "open-source",
+    "python",
+    "typescript",
+    "vscode-extension"
+   ],
+   "criado_em": "2026-11-26T19:08:54Z",
+   "qtd_skills": 2,
+   "skills": [
+    "grokmap"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.6
   },
@@ -8690,7 +8733,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": -1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -8712,9 +8755,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.6
+   "estrelas_por_dia": 0.5
   },
   {
    "repo": "aouicher/control-tower-agentic",
@@ -8755,50 +8798,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.5
-  },
-  {
-   "repo": "Aadithya-kl/grokmap",
-   "nome": "grokmap",
-   "dono": "Aadithya-kl",
-   "avatar": "https://avatars.githubusercontent.com/u/193328253?v=4",
-   "url": "https://github.com/Aadithya-kl/grokmap",
-   "descricao": "Find the AI-written code nobody on your team understands. Maps comprehension debt from git history and pays it down with quick quizzes from your coding agent.",
-   "estrelas": 15,
-   "forks": 15,
-   "linguagem": "Python",
-   "topicos": [
-    "agent-skills",
-    "ai-coding",
-    "claude-code",
-    "cli",
-    "code-quality",
-    "code-review",
-    "codex",
-    "comprehension-debt",
-    "copilot",
-    "cursor",
-    "developer-tools",
-    "git",
-    "github-actions",
-    "good-first-issues",
-    "mcp",
-    "mcp-server",
-    "open-source",
-    "python",
-    "typescript",
-    "vscode-extension"
-   ],
-   "criado_em": "2026-11-26T19:08:54Z",
-   "qtd_skills": 2,
-   "skills": [
-    "grokmap"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -8834,7 +8834,45 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.5
+  },
+  {
+   "repo": "viewgum/in-this-town-story-skill",
+   "nome": "in-this-town-story-skill",
+   "dono": "viewgum",
+   "avatar": "https://avatars.githubusercontent.com/u/358550225?v=4",
+   "url": "https://github.com/viewgum/in-this-town-story-skill",
+   "descricao": "An agent skill that writes In this town and In this world story scripts for vertical shorts: the rule test, the eleven measured beats, seven twist kinds and a pace and line checker",
+   "estrelas": 15,
+   "forks": 4,
+   "linguagem": "JavaScript",
+   "topicos": [
+    "agent-skills",
+    "claude-code-plugin",
+    "claude-skills",
+    "in-this-town",
+    "in-this-town-story",
+    "in-this-world",
+    "in-this-world-story",
+    "instagram-reels",
+    "script-template",
+    "script-writing",
+    "short-form-video",
+    "story-template",
+    "storytelling",
+    "tiktok",
+    "youtube-shorts"
+   ],
+   "criado_em": "2026-11-26T15:40:16Z",
+   "qtd_skills": 1,
+   "skills": [
+    "in-this-town-story"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -8871,7 +8909,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -8902,7 +8940,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -8933,9 +8971,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.5
+   "estrelas_por_dia": 0.4
   },
   {
    "repo": "voyager67/Y-Combinator-Skills",
@@ -8966,7 +9004,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -9000,7 +9038,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -9037,7 +9075,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 3,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -9071,47 +9109,116 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
   {
-   "repo": "viewgum/in-this-town-story-skill",
-   "nome": "in-this-town-story-skill",
-   "dono": "viewgum",
-   "avatar": "https://avatars.githubusercontent.com/u/358550225?v=4",
-   "url": "https://github.com/viewgum/in-this-town-story-skill",
-   "descricao": "An agent skill that writes In this town and In this world story scripts for vertical shorts: the rule test, the eleven measured beats, seven twist kinds and a pace and line checker",
+   "repo": "NPNlearningAI-eng/h3-lipsync-mvmaker",
+   "nome": "h3-lipsync-mvmaker",
+   "dono": "NPNlearningAI-eng",
+   "avatar": "https://avatars.githubusercontent.com/u/356499913?v=4",
+   "url": "https://github.com/NPNlearningAI-eng/h3-lipsync-mvmaker",
+   "descricao": "Skill viết prompt MiniMax H3 cho MV nhép nhạc (lip sync, b-roll, action) – dùng với Claude, ChatGPT, Gemini. NPC học dùng AI.",
    "estrelas": 14,
-   "forks": 4,
+   "forks": 14,
+   "linguagem": "Python",
+   "topicos": [],
+   "criado_em": "2026-11-26T14:33:35Z",
+   "qtd_skills": 1,
+   "skills": [
+    "h3-lipsync-mvmaker"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.5
+  },
+  {
+   "repo": "xsk-code/sankan-wx-redcover",
+   "nome": "sankan-wx-redcover",
+   "dono": "xsk-code",
+   "avatar": "https://avatars.githubusercontent.com/u/58896893?v=4",
+   "url": "https://github.com/xsk-code/sankan-wx-redcover",
+   "descricao": "三看·微信红包封面助手：从分层提示词、自动抠图破框、零成本 24fps 纯脚本真动效、1:1 官方 UI 实机预览到全量硬体检与纯净提审包打包的开源 Agent Skill 与本地 CLI 工具箱",
+   "estrelas": 14,
+   "forks": 5,
+   "linguagem": "Python",
+   "topicos": [
+    "agent-skill",
+    "claude-code",
+    "cursor",
+    "ffmpeg",
+    "pillow",
+    "python",
+    "red-packet-cover",
+    "wechat"
+   ],
+   "criado_em": "2026-11-28T10:03:20Z",
+   "qtd_skills": 1,
+   "skills": [
+    "sankan-wx-redcover"
+   ],
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 4,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.5
+  },
+  {
+   "repo": "Virlo-AI/openshortform",
+   "nome": "openshortform",
+   "dono": "Virlo-AI",
+   "avatar": "https://avatars.githubusercontent.com/u/192146055?v=4",
+   "url": "https://github.com/Virlo-AI/openshortform",
+   "descricao": "OpenShortForm: free, open-source short-form video intelligence for Claude Code, Cursor and AI agents. Audit any TikTok, YouTube Shorts or Instagram Reels account for free (every post measured against the creator's own typical views), plus 17 Virlo-powered skills for what's breaking out across a niche.",
+   "estrelas": 14,
+   "forks": 0,
    "linguagem": "JavaScript",
    "topicos": [
     "agent-skills",
+    "ai-agents",
+    "claude-code",
     "claude-code-plugin",
     "claude-skills",
-    "in-this-town",
-    "in-this-town-story",
-    "in-this-world",
-    "in-this-world-story",
+    "cursor",
     "instagram-reels",
-    "script-template",
-    "script-writing",
+    "mcp",
+    "meta-ad-library",
+    "openshortform",
     "short-form-video",
-    "story-template",
-    "storytelling",
+    "short-form-video-intelligence",
+    "social-listening",
+    "social-media",
+    "social-media-marketing",
     "tiktok",
+    "tiktok-analytics",
+    "tiktok-api",
+    "tiktok-trends",
     "youtube-shorts"
    ],
-   "criado_em": "2026-11-26T15:40:16Z",
-   "qtd_skills": 1,
+   "criado_em": "2026-11-23T16:48:02Z",
+   "qtd_skills": 18,
    "skills": [
-    "in-this-town-story"
+    "ad-watch",
+    "audience-voice",
+    "brand-brief",
+    "competitor-watch",
+    "content-ideas",
+    "creator-finder",
+    "creator-teardown",
+    "hook-bank",
+    "launch-monitor",
+    "local-scout",
+    "niche-breakouts",
+    "niche-monitor"
    ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_hoje": 1,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.5
+   "estrelas_por_dia": 0.4
   },
   {
    "repo": "irfanzahoor/frappe_core_skills",
@@ -9161,7 +9268,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9192,31 +9299,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
-  },
-  {
-   "repo": "NPNlearningAI-eng/h3-lipsync-mvmaker",
-   "nome": "h3-lipsync-mvmaker",
-   "dono": "NPNlearningAI-eng",
-   "avatar": "https://avatars.githubusercontent.com/u/356499913?v=4",
-   "url": "https://github.com/NPNlearningAI-eng/h3-lipsync-mvmaker",
-   "descricao": "Skill viết prompt MiniMax H3 cho MV nhép nhạc (lip sync, b-roll, action) – dùng với Claude, ChatGPT, Gemini. NPC học dùng AI.",
-   "estrelas": 13,
-   "forks": 13,
-   "linguagem": "Python",
-   "topicos": [],
-   "criado_em": "2026-11-26T14:33:35Z",
-   "qtd_skills": 1,
-   "skills": [
-    "h3-lipsync-mvmaker"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.5
   },
   {
    "repo": "devhands-io/adp-discovery",
@@ -9239,7 +9324,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9261,7 +9346,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -9283,7 +9368,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -9321,38 +9406,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.5
-  },
-  {
-   "repo": "xsk-code/sankan-wx-redcover",
-   "nome": "sankan-wx-redcover",
-   "dono": "xsk-code",
-   "avatar": "https://avatars.githubusercontent.com/u/58896893?v=4",
-   "url": "https://github.com/xsk-code/sankan-wx-redcover",
-   "descricao": "三看·微信红包封面助手：从分层提示词、自动抠图破框、零成本 24fps 纯脚本真动效、1:1 官方 UI 实机预览到全量硬体检与纯净提审包打包的开源 Agent Skill 与本地 CLI 工具箱",
-   "estrelas": 13,
-   "forks": 5,
-   "linguagem": "Python",
-   "topicos": [
-    "agent-skill",
-    "claude-code",
-    "cursor",
-    "ffmpeg",
-    "pillow",
-    "python",
-    "red-packet-cover",
-    "wechat"
-   ],
-   "criado_em": "2026-11-28T10:03:20Z",
-   "qtd_skills": 1,
-   "skills": [
-    "sankan-wx-redcover"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -9374,8 +9428,8 @@
     "article-summary"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9413,62 +9467,8 @@
     "pixel-art"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.4
-  },
-  {
-   "repo": "Virlo-AI/openshortform",
-   "nome": "openshortform",
-   "dono": "Virlo-AI",
-   "avatar": "https://avatars.githubusercontent.com/u/192146055?v=4",
-   "url": "https://github.com/Virlo-AI/openshortform",
-   "descricao": "OpenShortForm: free, open-source short-form video intelligence for Claude Code, Cursor and AI agents. Audit any TikTok, YouTube Shorts or Instagram Reels account for free (every post measured against the creator's own typical views), plus 17 Virlo-powered skills for what's breaking out across a niche.",
-   "estrelas": 13,
-   "forks": 0,
-   "linguagem": "JavaScript",
-   "topicos": [
-    "agent-skills",
-    "ai-agents",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-skills",
-    "cursor",
-    "instagram-reels",
-    "mcp",
-    "meta-ad-library",
-    "openshortform",
-    "short-form-video",
-    "short-form-video-intelligence",
-    "social-listening",
-    "social-media",
-    "social-media-marketing",
-    "tiktok",
-    "tiktok-analytics",
-    "tiktok-api",
-    "tiktok-trends",
-    "youtube-shorts"
-   ],
-   "criado_em": "2026-11-23T16:48:02Z",
-   "qtd_skills": 18,
-   "skills": [
-    "ad-watch",
-    "audience-voice",
-    "brand-brief",
-    "competitor-watch",
-    "content-ideas",
-    "creator-finder",
-    "creator-teardown",
-    "hook-bank",
-    "launch-monitor",
-    "local-scout",
-    "niche-breakouts",
-    "niche-monitor"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9500,7 +9500,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9528,7 +9528,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9559,7 +9559,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9591,7 +9591,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.5
   },
@@ -9602,7 +9602,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/203468938?v=4",
    "url": "https://github.com/Bennettxai/ig-reels-saved-content-workflow",
    "descricao": "Here are the six free Claude Code skills to clone your saved IG reels",
-   "estrelas": 11,
+   "estrelas": 12,
    "forks": 1,
    "linguagem": "Python",
    "topicos": [],
@@ -9616,9 +9616,42 @@
     "save-to-my-version",
     "shot-plan-from-my-footage"
    ],
-   "ganho_hoje": 0,
+   "ganho_hoje": 1,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
+   "ganho_semana_anterior": null,
+   "estrelas_por_dia": 0.4
+  },
+  {
+   "repo": "nimbase-hq/nimbase",
+   "nome": "nimbase",
+   "dono": "nimbase-hq",
+   "avatar": "https://avatars.githubusercontent.com/u/363782999?v=4",
+   "url": "https://github.com/nimbase-hq/nimbase",
+   "descricao": "A registry for your team's agent skills. Works with Claude Code, Claude, ChatGPT, Codex, Cursor and any MCP client.",
+   "estrelas": 12,
+   "forks": 0,
+   "linguagem": "TypeScript",
+   "topicos": [
+    "agent-skills",
+    "ai-agents",
+    "chatgpt",
+    "claude-code",
+    "codex",
+    "cursor",
+    "mcp",
+    "open-source",
+    "registry",
+    "skills"
+   ],
+   "criado_em": "2026-11-26T22:55:15Z",
+   "qtd_skills": 1,
+   "skills": [
+    "team-skills"
+   ],
+   "ganho_hoje": 2,
+   "ganho_ontem": 0,
+   "ganho_semana": 2,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9643,7 +9676,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9665,7 +9698,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9687,7 +9720,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9709,7 +9742,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   },
@@ -9730,10 +9763,10 @@
     "pfd-generator"
    ],
    "ganho_hoje": 0,
-   "ganho_ontem": 1,
-   "ganho_semana": null,
+   "ganho_ontem": 0,
+   "ganho_semana": 1,
    "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.5
+   "estrelas_por_dia": 0.4
   },
   {
    "repo": "azizbekqodirov2005/uzbek-localization",
@@ -9763,7 +9796,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.3
   },
@@ -9794,42 +9827,9 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.3
-  },
-  {
-   "repo": "nimbase-hq/nimbase",
-   "nome": "nimbase",
-   "dono": "nimbase-hq",
-   "avatar": "https://avatars.githubusercontent.com/u/363782999?v=4",
-   "url": "https://github.com/nimbase-hq/nimbase",
-   "descricao": "A registry for your team's agent skills. Works with Claude Code, Claude, ChatGPT, Codex, Cursor and any MCP client.",
-   "estrelas": 10,
-   "forks": 0,
-   "linguagem": "TypeScript",
-   "topicos": [
-    "agent-skills",
-    "ai-agents",
-    "chatgpt",
-    "claude-code",
-    "codex",
-    "cursor",
-    "mcp",
-    "open-source",
-    "registry",
-    "skills"
-   ],
-   "criado_em": "2026-11-26T22:55:15Z",
-   "qtd_skills": 1,
-   "skills": [
-    "team-skills"
-   ],
-   "ganho_hoje": 0,
-   "ganho_ontem": 0,
-   "ganho_semana": null,
-   "ganho_semana_anterior": null,
-   "estrelas_por_dia": 0.4
   },
   {
    "repo": "GodFaizT/makerworld-to-any",
@@ -9870,7 +9870,7 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.3
   },
@@ -9899,12 +9899,12 @@
    ],
    "ganho_hoje": 0,
    "ganho_ontem": 0,
-   "ganho_semana": null,
+   "ganho_semana": 0,
    "ganho_semana_anterior": null,
    "estrelas_por_dia": 0.4
   }
  ],
- "gerado_em": "2026-12-24T09:08:54.182Z",
+ "gerado_em": "2026-12-25T09:08:36.694Z",
  "min_estrelas": 10,
  "total": 308
 }
