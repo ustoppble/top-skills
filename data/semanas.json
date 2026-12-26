@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-25T09:08:36.703Z",
- "fotos": 8,
+ "gerado_em": "2026-12-26T09:07:42.726Z",
+ "fotos": 9,
  "primeira_foto": "2026-12-18",
  "semanas": [
   {
@@ -8,14 +8,14 @@
    "inicio": "2026-12-21",
    "fim": "2026-12-27",
    "em_andamento": true,
-   "total": 170
+   "total": 215
   },
   {
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
    "em_andamento": false,
-   "total": 334
+   "total": 341
   },
   {
    "id": "2026-12-07",
@@ -29,7 +29,7 @@
    "inicio": "2026-11-30",
    "fim": "2026-12-06",
    "em_andamento": false,
-   "total": 321
+   "total": 320
   },
   {
    "id": "2026-11-23",
